@@ -4,48 +4,72 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Three Frogs privacy policy</title>
+    <link rel="icon" type="image/png" href="/three-frogs/assets/favicon.png">
     <style>
-      body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1f2a1f; background: #fff; }
-      main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
-      h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 0.5rem; }
-      h2 { font-size: 1.2rem; margin: 2rem 0 0.5rem; }
+      /* Nunito, as in the app, served from this site (licence: assets/Nunito-OFL.txt). */
+      @font-face { font-family: Nunito; font-weight: 400; src: url(/three-frogs/assets/Nunito_400Regular.ttf) format("truetype"); font-display: swap; }
+      @font-face { font-family: Nunito; font-weight: 400; font-style: italic; src: url(/three-frogs/assets/Nunito_400Regular_Italic.ttf) format("truetype"); font-display: swap; }
+      @font-face { font-family: Nunito; font-weight: 700; src: url(/three-frogs/assets/Nunito_700Bold.ttf) format("truetype"); font-display: swap; }
+      @font-face { font-family: Nunito; font-weight: 800; src: url(/three-frogs/assets/Nunito_800ExtraBold.ttf) format("truetype"); font-display: swap; }
+      /* The app's colours (MobileApp/src/theme.ts and the everyday pond). */
+      :root { --cream: #F7F4E8; --ink: #233D30; --muted: #6B7F66; --pond: #A9D1C9; --action: #557F35; }
+      body { margin: 0; font-family: Nunito, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--ink); background: var(--cream); }
+      header { background: linear-gradient(#E5F0F6, #CBE3EF); text-align: center; padding-top: 2.5rem; }
+      header img { width: 160px; height: auto; display: block; margin: 0 auto 0.75rem; }
+      header h1 { font-weight: 800; font-size: 2rem; line-height: 1.2; margin: 0; }
+      header .page { font-weight: 700; font-size: 1.1rem; margin: 0.25rem 0 1.5rem; }
+      .hills { display: block; width: 100%; height: 36px; }
+      .water { height: 1.5rem; background: var(--pond); }
+      main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+      .updated { color: var(--muted); font-style: italic; margin-top: 0; }
+      h2 { font-weight: 800; font-size: 1.25rem; margin: 2rem 0 0.5rem; }
       ul { padding-left: 1.25rem; }
-      a { color: #2f5f1f; }
+      a { color: var(--action); font-weight: 700; }
     </style>
   </head>
   <body>
+    <header>
+      <img src="/three-frogs/assets/three-frogs.png" alt="">
+      <h1>Three Frogs</h1>
+      <p class="page">Privacy policy</p>
+      <!-- The hills on the horizon, as on the app's pond. -->
+      <svg class="hills" viewBox="0 0 400 36" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#B7CDAE" d="M0 3 C 20 8, 38 20, 55 20 C 70 20, 82 11, 98 11 C 120 11, 140 20, 160 20 C 175 20, 182 17, 195 17 C 215 17, 228 27, 244 27 C 265 27, 285 18, 303 17 C 325 15, 345 6, 361 5 C 380 4, 392 3, 400 3 L 400 36 L 0 36 Z"/>
+        <path fill="#8FAF88" d="M0 25 C 8 23, 15 22, 22 22 C 35 22, 45 30, 60 31 C 120 32, 200 31, 255 34 C 285 35, 300 31, 322 29 C 350 27, 380 26, 400 26 L 400 36 L 0 36 Z"/>
+      </svg>
+      <div class="water"></div>
+    </header>
     <main>
-    <h1>Three Frogs privacy policy</h1>
-    <p><em>Last updated: 7 December 2026</em></p>
-    <p>Three Frogs is an app for choosing three things to do each day. It is made by Benjamin Gorman. This policy explains what the app does with your information. The short version: everything stays on your phone.</p>
-    <h2>What the app stores</h2>
-    <p>To work, Three Frogs keeps the following on your phone:</p>
-    <ul>
-      <li>the frogs you add: their names, any details you write, and the day they're planned for;</li>
-      <li>what you complete, including bonus frogs, Big Frogs and frogspawn, and when;</li>
-      <li>how often a frog has been hopped along or carried over, so Big Frogs can grow;</li>
-      <li>your settings, and your phone's time zone, so the day changes over at the right time.</li>
-    </ul>
-    <p>This information is stored only on your device, in the app's own storage.</p>
-    <h2>What the app doesn't do</h2>
-    <ul>
-      <li>It doesn't need an account, and doesn't ask for your name, email address or any other personal details.</li>
-      <li>It doesn't send your information to me or to anyone else. The app doesn't use the internet.</li>
-      <li>It doesn't contain analytics, advertising or tracking of any kind.</li>
-      <li>It doesn't sell or share your information, because it never has it.</li>
-    </ul>
-    <h2>Backups</h2>
-    <p>If backup is turned on in your phone's settings, Android may include Three Frogs' data in the backup it makes to your Google account, so your frogs can come back if you move to a new phone. That backup is made and kept by Google under your own account, not by Three Frogs, and I can't see it. You can turn backup off in your phone's settings.</p>
-    <h2>Crash reports</h2>
-    <p>If your phone shares usage and diagnostics with Google, Google Play may give me anonymous reports when the app crashes or stops responding, such as the phone model and Android version. They don't include your frogs or anything you've written. This is part of Android and Google Play, not something Three Frogs sends; you can turn it off in your phone's settings.</p>
-    <h2>Deleting your information</h2>
-    <p>You can delete any frog in the app, including from the Lake, where completed frogs are kept. To delete everything, clear the app's storage in your phone's settings, or uninstall the app.</p>
-    <h2>Children</h2>
-    <p>Three Frogs is not directed at children under 13, and doesn't knowingly collect information from anyone, of any age.</p>
-    <h2>Changes to this policy</h2>
-    <p>If this policy changes, the new version will be posted on this page with a new date. If the app ever starts collecting or sending information, this policy will say so before that happens.</p>
-    <h2>Contact</h2>
-    <p>Questions about this policy: <a href="mailto:hello@benjgorman.com">hello@benjgorman.com</a>.</p>
+      <p class="updated">Last updated: 7 December 2026</p>
+      <p>Three Frogs is an app for choosing three things to do each day. It is made by Benjamin Gorman. This policy explains what the app does with your information. The short version: everything stays on your phone.</p>
+      <h2>What the app stores</h2>
+      <p>To work, Three Frogs keeps the following on your phone:</p>
+      <ul>
+        <li>the frogs you add: their names, any details you write, and the day they're planned for;</li>
+        <li>what you complete, including bonus frogs, Big Frogs and frogspawn, and when;</li>
+        <li>how often a frog has been hopped along or carried over, so Big Frogs can grow;</li>
+        <li>your settings, and your phone's time zone, so the day changes over at the right time.</li>
+      </ul>
+      <p>This information is stored only on your device, in the app's own storage.</p>
+      <h2>What the app doesn't do</h2>
+      <ul>
+        <li>It doesn't need an account, and doesn't ask for your name, email address or any other personal details.</li>
+        <li>It doesn't send your information to me or to anyone else. The app doesn't use the internet.</li>
+        <li>It doesn't contain analytics, advertising or tracking of any kind.</li>
+        <li>It doesn't sell or share your information, because it never has it.</li>
+      </ul>
+      <h2>Backups</h2>
+      <p>If backup is turned on in your phone's settings, Android may include Three Frogs' data in the backup it makes to your Google account, so your frogs can come back if you move to a new phone. That backup is made and kept by Google under your own account, not by Three Frogs, and I can't see it. You can turn backup off in your phone's settings.</p>
+      <h2>Crash reports</h2>
+      <p>If your phone shares usage and diagnostics with Google, Google Play may give me anonymous reports when the app crashes or stops responding, such as the phone model and Android version. They don't include your frogs or anything you've written. This is part of Android and Google Play, not something Three Frogs sends; you can turn it off in your phone's settings.</p>
+      <h2>Deleting your information</h2>
+      <p>You can delete any frog in the app, including from the Lake, where completed frogs are kept. To delete everything, clear the app's storage in your phone's settings, or uninstall the app.</p>
+      <h2>Children</h2>
+      <p>Three Frogs is not directed at children under 13, and doesn't knowingly collect information from anyone, of any age.</p>
+      <h2>Changes to this policy</h2>
+      <p>If this policy changes, the new version will be posted on this page with a new date. If the app ever starts collecting or sending information, this policy will say so before that happens.</p>
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:hello@benjgorman.com">hello@benjgorman.com</a>.</p>
     </main>
   </body>
 </html>

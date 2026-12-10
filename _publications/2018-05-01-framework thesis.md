@@ -13,4 +13,7 @@ However, speechreading is a skill that takes considerable practice to acquire. P
 To address this, in this thesis I present a novel speechreading acquisition framework that can be used to design Speechreading Acquisition Tools (SATs) – a new type of technology to improve speechreading acquisition. I interviewed seven speechreading tutors and used thematic analysis to identify and organise the key elements of the framework. I evaluated the framework by using it to: 1) categorise every tutor-identified speechreading teaching technique, 2) critically evaluate existing Conversation Aids and SATs, and 3) design three new SATs.
 
 I then conducted a postal survey with 59 speechreading students to understand students’ perspectives on speechreading, and how their thoughts could influence future SATs. To further evaluate the framework’s effectiveness I then developed and evaluated two new SATs (PhonemeViz and MirrorMirror) designed using the framework. The findings from the evaluation of these two new SATs demonstrates that using the framework can help design effective tools to improve speechreading acquisition."
+short-venue: "PhD Thesis 2018"
+doodle: "📕"
+thumb: "/assets/images/publications/thesis.jpg"
 ---

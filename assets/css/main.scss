@@ -710,10 +710,52 @@ PHOTO COIN
 .coin .lo text, .coin .hi text, .coin .mid text { stroke: none; }
 .coin .line, .coin .line * { fill: none; }
 
-.teaching-card {
-  margin: 2em 0;
+.link-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2em; clear: both; margin: 2em 0; }
+.link-card, .link-card:visited, .link-card:hover, .link-card:focus { display: flex; flex-direction: column; color: inherit; text-decoration: none; text-shadow: none; }
+.link-card:hover { border-color: $main-blue; }
+.link-card:active { padding-top: 2rem; }
+.link-card:focus-visible { outline: 3px solid $main-blue; outline-offset: 4px; }
+.link-card-icon { width: 2.5rem; height: 2.5rem; color: $main-blue; margin-bottom: 1rem; }
+.link-card h3 { margin-top: 0; }
+.entry-content .link-card p { margin-bottom: 1.2rem; font-family: $font-family-sans-serif; font-weight: 400; }
+.link-card-cta { margin-top: auto; color: $main-blue; font-weight: 600; }
+
+@media only screen and (max-width: 600px) {
+  .link-cards { grid-template-columns: 1fr; }
 }
 
-.teaching-card p {
-  margin-bottom: 0;
+/*********************
+PUBLICATIONS
+*********************/
+.paper-list, .paper-picks { list-style: none; padding: 0; margin: 0; }
+.paper-list .paper { display: flex; gap: 1.5em; align-items: center; padding: .9em 0; }
+.paper-picks { display: grid; gap: 2em; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin-top: 1.5em; }
+.paper-title { font-family: Kreon, serif; font-size: 1.1rem; line-height: 1.35; margin: .35em 0; }
+.paper-authors { font-size: .9rem; color: #666; margin: 0; }
+.entry-content .paper p { margin-bottom: 0; }
+.paper-picks p { font-size: .95rem; }
+.paper-venue { display: inline-block; padding: .1em .7em; border-radius: 1em; background: #eaf2ff; color: #0b4fd6; font-size: .8rem; font-weight: 700; }
+
+.paper-cover { flex: 0 0 110px; display: block; aspect-ratio: 3 / 4; overflow: hidden; background: #fff; border: 1px solid #ddd; border-radius: 3px; box-shadow: 0 3px 8px rgba(0, 0, 0, .15); transition: transform .2s ease, box-shadow .2s ease; }
+.paper .paper-cover:hover, .paper:focus-within .paper-cover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(0, 0, 0, .22); }
+.paper-picks .paper-cover { aspect-ratio: 4 / 3; margin-bottom: 1.2em; }
+.paper-cover img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.paper-picks .paper-cover img { object-position: center; }
+.paper-blank { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .6em; width: 100%; height: 100%; background: linear-gradient(#eaf2ff, #fff); }
+.paper-doodle { font-size: 2.8rem; line-height: 1; }
+.paper-lines { width: 70%; height: 26px; background: repeating-linear-gradient(#c9d8ef 0, #c9d8ef 3px, transparent 3px, transparent 9px); }
+
+.paper-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .5em; margin-bottom: 2em; }
+.paper-jump a { padding: .25em .9em; border: 2px solid #0b66ff; border-radius: 1.5em; font-weight: 600; }
+.paper-jump span { opacity: .65; }
+
+@media only screen and (max-width: 600px) {
+  .paper-list .paper { gap: 1em; align-items: flex-start; }
+  .paper-list .paper-cover { flex-basis: 72px; }
+  .paper-list .paper-doodle { font-size: 1.8rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paper-cover { transition: none; }
+  .paper .paper-cover:hover, .paper:focus-within .paper-cover { transform: none; }
 }

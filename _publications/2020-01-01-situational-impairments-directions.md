@@ -6,4 +6,6 @@ authors: "Garreth W Tigwell, Zhanna Sarsenbayeva, Benjamin M Gorman, David R Fla
 year-published: 2020
 venue: "ACM Interactions Blog"
 link: "https://interactions.acm.org/blog/view/future-directions-for-situationally-induced-impairments-and-disabilities-re"
+short-venue: "Interactions 2020"
+doodle: "🌧️"
 ---

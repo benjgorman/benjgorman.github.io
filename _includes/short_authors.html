@@ -1,0 +1,10 @@
+{%- comment -%}Up to five authors: show them all. More than five: the first author et al.{%- endcomment -%}
+{%- assign names = include.authors | replace: ", and ", ", " | replace: " and ", ", " | split: ", " -%}
+{%- if names.size > 5 -%}
+  {%- if names[0] contains "Gorman" -%}<strong>{{ names[0] }}</strong>{%- else -%}{{ names[0] }}{%- endif %} et al.
+{%- else -%}
+  {%- for name in names -%}
+    {%- unless forloop.first -%}{%- if forloop.last %} and {% else %}, {% endif -%}{%- endunless -%}
+    {%- if name contains "Gorman" -%}<strong>{{ name }}</strong>{%- else -%}{{ name }}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}

@@ -1,0 +1,8 @@
+{% if include.item.url %}<a class="option-card link-card" href="{{ include.item.url }}">{% else %}<div class="option-card link-card">{% endif %}
+  <span class="link-card-image">
+    {% if include.item.image %}<img src="{{ include.item.image }}" alt="" loading="lazy">{% else %}<span class="paper-blank" aria-hidden="true"><span class="paper-doodle">{% if include.group == "media" %}📰{% else %}🎤{% endif %}</span><span class="paper-lines"></span></span>{% endif %}
+  </span>
+  <span class="paper-venue">{{ include.item.venue }}</span>
+  <h3>{{ include.item.title | escape }}</h3>
+  {% if include.item.note %}<p>{{ include.item.note }}</p>{% endif %}
+  {% if include.item.url %}<span class="link-card-cta">{{ include.item.cta }} <span aria-hidden="true">→</span></span></a>{% else %}</div>{% endif %}

@@ -684,7 +684,7 @@ PHOTO COIN
 *********************/
 .coin {
   display: block; width: 100%; aspect-ratio: 1; padding: 0; border: 0; border-radius: 50%; background: none;
-  cursor: pointer; perspective: 900px; touch-action: manipulation; -webkit-user-select: none; user-select: none;
+  cursor: pointer; perspective: 900px; touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
 }
 .coin:focus:not(:focus-visible) { outline: none; }
 .coin:focus-visible { outline: 3px solid $main-blue; outline-offset: 4px; }

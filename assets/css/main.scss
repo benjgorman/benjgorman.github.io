@@ -709,3 +709,11 @@ PHOTO COIN
 .coin .mid { fill: #15467f; stroke: #15467f; }
 .coin .lo text, .coin .hi text, .coin .mid text { stroke: none; }
 .coin .line, .coin .line * { fill: none; }
+
+.teaching-card {
+  margin: 2em 0;
+}
+
+.teaching-card p {
+  margin-bottom: 0;
+}

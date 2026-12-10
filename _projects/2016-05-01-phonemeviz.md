@@ -16,5 +16,5 @@ associated-publications:
   viseme-sigaccess: "Reducing viseme confusion in speech reading"
   framework-thesis: "A Framework for Speechreading Acquisition Tools (Thesis)"
 collaborators:
-  - Dr David Flalta, University of Guelph
+  - Dr David Flatla, University of Guelph
 ---

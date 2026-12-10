@@ -1,7 +1,7 @@
 ---
 layout: project
 date: 2018-03-01
-title: "Speechreading Aquisiton Tools"
+title: "Speechreading Acquisition Tools"
 image: "/assets/images/project_images/Framework.png"
 thumb_alt: "A framework is shown containing a variety of different speechreading tools."
 excerpt: "A framework to design tools to help with speechreading."
@@ -11,7 +11,7 @@ associated-publications:
   framework: "A Framework for Speechreading Acquisition Tools"
   framework-thesis: "A Framework for Speechreading Acquisition Tools (Thesis)"
 collaborators:
-  - Dr David Flalta, University of Guelph
+  - Dr David Flatla, University of Guelph
 ---
 ## Introduction
 Speechreading can dramatically improve conversational understanding. However, speechreading is a skill that can be challenging to learn. We want to design technology to help address this problem.

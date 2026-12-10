@@ -15,7 +15,7 @@ The project was created during BU C&I Research Week, where students were experim
 
 ---
 
-![Cluedeo Calls](/assets/images/project_images/cluedo-calls-weapon-view.png "Cluedo")
+![Cluedo Calls](/assets/images/project_images/cluedo-calls-weapon-view.png "Cluedo")
 
 ## What the Game Does
 
@@ -31,7 +31,7 @@ Cluedo Mystery Calls adapts the traditional deductive format into a conversation
 
 ---
 
-![Cluedeo Calls](/assets/images/project_images/CluedoGif.gif "Cluedo")
+![Cluedo Calls](/assets/images/project_images/CluedoGif.gif "Cluedo")
 
 ## Technology Overview
 

@@ -1,6 +1,6 @@
 ---
 layout: publication
-category: 'Workshop Paper'
+category: 'Workshop'
 title: "Case Studies and Challenges in Reproducibility in the Computational Sciences"
 authors: "Sylwester Arabas, Michael R. Bareford, Lakshitha R. de Silva, Ian P. Gent, Benjamin M. Gorman, Masih Hajiarabderkani, Tristan Henderson, Luke Hutton, Alexander Konovalov, Lars Kotthoff, Ciaran McCreesh, Miguel A. Nacenta, Ruma R. Paul, Karen E. J. Petrie, Abdul Razaq, Daniël Reijsbergen, and Kenji Takeda"
 venue: "First Summer School on Experimental Methodology in Computational Science Research, St Andrews, August 4-8, 2014"

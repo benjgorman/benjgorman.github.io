@@ -4,7 +4,7 @@ category: 'Thesis'
 title: "A Framework for Speechreading Acquisition Tools (Thesis)"
 authors: "Benjamin M. Gorman"
 venue: "University of Dundee"
-year-published: 2017
+year-published: 2018
 link: "https://discovery.dundee.ac.uk/files/20530956/Thesis_Gorman.pdf"
 abstract: "At least 360 million people worldwide have disabling hearing loss that frequently causes difficulties in day-to-day conversations. Hearing aids often fail to offer enough benefits and have low adoption rates. However, people with hearing loss find that speechreading can improve their understanding during conversation. Speechreading (often called lipreading) refers to using visual information about the movements of a speaker’s lips, teeth, and tongue to help understand what they are saying. Speechreading is commonly used by people with all severities of hearing loss to understand speech, and people with typical hearing also speechread (albeit subconsciously) to help them understand others.
 

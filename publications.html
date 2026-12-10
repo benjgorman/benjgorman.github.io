@@ -1,7 +1,8 @@
 ---
 layout: default
 title: Publications
-tagline: Here is what I've been publishing.
+tagline: Research and publications.
+description: "Benjamin Gorman's research on accessibility and human-computer interaction, with selected papers explained in plain English and a full list of publications."
 ---
 <article>
   <section class="entry-content cf" itemprop="articleBody">
@@ -13,6 +14,19 @@ tagline: Here is what I've been publishing.
         <p class="byline vcard">
         </p>
       </header>
+      <hr>
+      <section>
+        <h2>Selected publications</h2>
+
+        <h3 class="publication-header"><a href="/publications/party-face">Party Face Congratulations! Exploring Design Ideas to Help Sighted Users with Emoji Accessibility when Messaging with Screen Reader Users</a></h3>
+        <p>Can we help people write messages that make sense when a screen reader reads them aloud? We tried two designs with 116 sighted people, who preferred seeing a preview of what would be read out to being warned about problems.</p>
+
+        <h3 class="publication-header"><a href="/publications/adaptive-subtitles">Adaptive Subtitles: Preferences and Trade-Offs in Real-Time Media Adaption</a></h3>
+        <p>What if you could choose whose lines are subtitled while you watch? Our findings suggest that fine control, with a clear introduction to it, lets viewers make informed trade-offs and enjoy viewing more.</p>
+
+        <h3 class="publication-header"><a href="/publications/emoji-accessibility">Emoji Accessibility for Visually Impaired People</a></h3>
+        <p>Emoji are everywhere, but they can get in the way when a screen reader describes them. We surveyed and interviewed visually impaired people about the problems, and suggested better ways to use and design emoji.</p>
+      </section>
       <hr>
       <section>
         {% assign groups = site.publications | group_by: "category" | sort: "name" %}

@@ -7,6 +7,7 @@ thumb_alt: ""
 excerpt: "A React/Express Scottish chatbot, originally a teaching demo for a software engineering unit, expanded into a characterful conversational experience."
 category: "Personal Projects"
 description: "A full-stack example application where students can see how a React front-end talks to an Express back-end to power a themed Scottish chatbot — blending pedagogy, persona design, and API integration."
+technologies: "React, Express"
 ---
 
 This semantic based chatbot was created as a clear, approachable example for Level 5 Software Engineering students learning how a React front-end communicates with an Express back-end to power an AI-driven experience. Instead of a generic textbox-and-response interface, the demo centres on a friendly Scottish character who chats with students in real time.

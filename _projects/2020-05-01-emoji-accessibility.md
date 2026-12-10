@@ -12,6 +12,7 @@ associated-publications:
 collaborators:
   - Dr Garreth Tigwell, Rochester Institute of Technology
   - Dr Rachel Menzies - The University of Dundee
+role: "Co-author"
 ---
 
 ## Best Practice When Using Emoji

@@ -7,6 +7,12 @@ thumb_alt: "Adaptive Subtitles interface mockup"
 excerpt: "Investigating how real-time control over subtitles affects viewer experience, understanding, and accessibility."
 category: "Research Projects"
 description: "A study exploring how audiences personalise subtitle visibility in real-time. Through survey analysis and prototype evaluation, the research identifies how adaptive, speaker-selective subtitles can improve engagement and reduce distraction."
+role: "First author"
+associated-publications:
+  adaptive-subtitles: "Adaptive Subtitles: Preferences and Trade-Offs in Real-Time Media Adaption"
+collaborators:
+  - Michael Crabb
+  - Michael Armstrong
 ---
 
 # Adaptive Subtitles – Real-Time Control for Better Viewing Experiences

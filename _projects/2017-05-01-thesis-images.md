@@ -9,6 +9,7 @@ category: "Art"
 description:  "When writing the background chapter of my thesis, I had trouble finding freely available images to describe how our ears, hearing aids and cochlear implants work. To address this, I created some high quality vector art to use within my thesis. These are available for you to download and use, if you do use them please cite my thesis as the source."
 associated-publications:
   framework-thesis: "A Framework for Speechreading Acquisition Tools (Thesis)"
+role: "Illustrator"
 ---
 ![Diagram of Human Ear](/assets/images/project_images/HumanEar.png)
 

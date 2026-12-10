@@ -7,6 +7,11 @@ thumb_alt: "XR Subtitle Suite visual mockup"
 excerpt: "Exploring the creative potential of subtitle data for virtual production — from media segmentation to graphic-novel rendering and sentiment-driven styling."
 category: "Research Projects"
 description: "A research collaboration between Bournemouth University, University of Dundee, and ITV, supported by XR Network+, resulting in three working prototype tools that repurpose subtitle data for Virtual Production workflows."
+featured: 1
+role: "Principal investigator"
+collaborators:
+  - Michael Crabb, University of Dundee
+  - ITV (industry partner)
 ---
 
 # XR Subtitle Suite – Repurposing Subtitle Data for Virtual Production

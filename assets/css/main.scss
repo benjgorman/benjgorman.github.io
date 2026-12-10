@@ -678,3 +678,34 @@ MEDIA QUERIES
 .cta.secondary {
   background: #111;
 }
+
+/*********************
+PHOTO COIN
+*********************/
+.coin {
+  display: block; width: 100%; aspect-ratio: 1; padding: 0; border: 0; border-radius: 50%; background: none;
+  cursor: pointer; perspective: 900px; touch-action: manipulation; -webkit-user-select: none; user-select: none;
+}
+.coin:focus:not(:focus-visible) { outline: none; }
+.coin:focus-visible { outline: 3px solid $main-blue; outline-offset: 4px; }
+.coin-flip, .coin i, .coin-face { display: block; border-radius: 50%; }
+.coin-flip { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; }
+.coin i, .coin-face { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+.coin i { background: #1f5596; transform: translateZ(var(--z)); visibility: hidden; }
+.coin.is-flipping i { visibility: visible; } // the edge only shows mid-air
+.coin i:nth-child(even) { background: #3f80d0; }
+.coin-face { overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.coin-front { transform: translateZ(5px); }
+.coin-back { transform: rotateY(180deg) translateZ(5px); }
+.coin-face svg { display: block; position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.coin-front img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; }
+.coin .reed { fill: none; stroke: #1f5596; stroke-width: 7; stroke-dasharray: 1.6 2.169; }
+.coin .beads { fill: none; stroke: #1f5596; stroke-width: 2.6; stroke-linecap: round; stroke-dasharray: 0 6.52; }
+.coin text { font-family: Kreon, serif; font-weight: bold; }
+.coin .line { fill: none; stroke-width: 3.5; stroke-linecap: round; stroke-linejoin: round; }
+.coin .bold { stroke-width: 9; }
+.coin .lo { fill: #e3f0ff; stroke: #e3f0ff; }
+.coin .hi { fill: #082a54; stroke: #082a54; }
+.coin .mid { fill: #15467f; stroke: #15467f; }
+.coin .lo text, .coin .hi text, .coin .mid text { stroke: none; }
+.coin .line, .coin .line * { fill: none; }

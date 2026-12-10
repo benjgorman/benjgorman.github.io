@@ -12,6 +12,12 @@ layout: default
       <section class="container wrap">
         <h2>Description</h2>
         <p>{{ page.description }}</p>
+        {% if page.role or page.technologies %}
+        <ul class="project-facts">
+          {% if page.role %}<li><strong>My role:</strong> {{ page.role }}</li>{% endif %}
+          {% if page.technologies %}<li><strong>Built with:</strong> {{ page.technologies }}</li>{% endif %}
+        </ul>
+        {% endif %}
       </section>
       <hr>
       <section class="container wrap">

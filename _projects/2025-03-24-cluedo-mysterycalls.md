@@ -7,6 +7,8 @@ thumb_alt: ""
 excerpt: "An AI-driven Cluedo experience built around real phone interrogation, voice-acted suspects, and evidence-based deduction."
 category: "Personal Projects"
 description: "A modern reinterpretation of Cluedo built during BU C&I Research Week. Players interrogate suspects via Bland.AI voice calls, review evidence, and solve a timed murder mystery — demonstrating rapid prototyping with AI code assistance."
+featured: 3
+technologies: "React, React Router, TypeScript, Tailwind CSS, Vite, Bland.AI"
 ---
 
 **Cluedo Mystery Calls** is a modern reinterpretation of the classic Cluedo (Clue) board game, transforming static suspect cards into real-time voice interactions. Instead of reading character descriptions, players receive live phone calls from suspects, interrogate them, analyse their alibis, and attempt to solve the murder of Mr. Black.
@@ -56,12 +58,6 @@ The project is built using:
 ### Installation
 
 ```bash
-# Clone the repository
-git clone https://github.com/yourusername/cluedo-mystery-calls.git
-
-# Navigate to project directory
-cd cluedo-mystery-calls
-
 # Install dependencies
 npm install
 

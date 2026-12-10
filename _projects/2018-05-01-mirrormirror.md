@@ -12,6 +12,9 @@ associated-publications:
   framework-thesis: "A Framework for Speechreading Acquisition Tools (Thesis)"
 collaborators:
   - Dr David Flatla, University of Guelph
+featured: 2
+role: "PhD researcher and first author"
+technologies: "Android"
 ---
 ## Video Presentation
  <iframe class="wrap" width="560" height="315" src="https://www.youtube.com/embed/ldKJsMhFbwE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

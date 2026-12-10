@@ -1,10 +1,12 @@
 ---
 layout: default
 title: Projects
-tagline: Take a look at what I've been working on.
+tagline: Things I've built.
+description: "Research, software, experiments and ideas brought to life by Benjamin Gorman."
 ---
 
 {% assign sorted_projects = site.projects | sort: "date" | reverse %}
+{% assign featured_projects = site.projects | where_exp: "item", "item.featured" | sort: "featured" %}
 
 <article>
   <section class="entry-content cf" itemprop="articleBody">
@@ -13,52 +15,32 @@ tagline: Take a look at what I've been working on.
       <header class="article-header">
         <h2>{{ page.title }}</h2>
         <h1 class="headline">{{ page.tagline }}</h1>
+        <p class="text-center">A collection of research, software, experiments and ideas brought to life.</p>
       </header>
 
       <hr>
 
-      <!-- Research Projects -->
-      <h2>Research Projects</h2>
+      <h2>Featured</h2>
       <div class="row wrap px-2">
-        {% for item in sorted_projects %}
-          {% if item.category == "Research Projects" %}
-            {% include project_card.html %}
-          {% endif %}
+        {% for item in featured_projects %}
+          {% include project_card.html %}
         {% endfor %}
       </div>
-      <hr>
 
-      <!-- Personal Projects -->
-      <h2>Personal Projects</h2>
-      <div class="row wrap px-2">
-        {% for item in sorted_projects %}
-          {% if item.category == "Personal Projects" %}
-            {% include project_card.html %}
-          {% endif %}
-        {% endfor %}
-      </div>
-      <hr>
-
-      <!-- PhD Research Projects -->
-      <h2>PhD Research Projects</h2>
-      <div class="row wrap px-2">
-        {% for item in sorted_projects %}
-          {% if item.category == "PhD Research Projects" %}
-            {% include project_card.html %}
-          {% endif %}
-        {% endfor %}
-      </div>
-      <hr>
-
-      <!-- Art -->
-      <h2>Art</h2>
-      <div class="row wrap px-2">
-        {% for item in sorted_projects %}
-          {% if item.category == "Art" %}
-            {% include project_card.html %}
-          {% endif %}
-        {% endfor %}
-      </div>
+      {% comment %}Each pair is a heading and the category used in the project's front matter. Featured projects aren't listed twice.{% endcomment %}
+      {% assign sections = "Research|Research Projects;Applications and experiments|Personal Projects;PhD research|PhD Research Projects;Creative work|Art" | split: ";" %}
+      {% for section in sections %}
+        {% assign parts = section | split: "|" %}
+        <hr>
+        <h2>{{ parts[0] }}</h2>
+        <div class="row wrap px-2">
+          {% for item in sorted_projects %}
+            {% if item.category == parts[1] and item.featured == nil %}
+              {% include project_card.html %}
+            {% endif %}
+          {% endfor %}
+        </div>
+      {% endfor %}
 
     </article>
   </section>

@@ -1,0 +1,13 @@
+{% comment %}
+  An email address that is only put together in the browser, so scrapers don't find it in the page source.
+  Optional: name, domain, end (defaults to the hello@ address), label (link text), class (link classes).
+{% endcomment %}{% assign name = include.name | default: "hello" %}{% assign domain = include.domain | default: "benjgorman" %}{% assign end = include.end | default: "com" %}<span data-name="{{ name }}" data-domain="{{ domain }}" data-end="{{ end }}" data-label="{{ include.label }}" data-class="{{ include.class }}">{{ name }} at {{ domain | replace: ".", " dot " }} dot {{ end }}</span><script>
+  (function (el) {
+    var address = el.dataset.name + String.fromCharCode(64) + el.dataset.domain + '.' + el.dataset.end;
+    var link = document.createElement('a');
+    link.href = 'mail' + 'to:' + address;
+    link.textContent = el.dataset.label || address;
+    if (el.dataset.class) link.className = el.dataset.class;
+    el.replaceWith(link);
+  })(document.currentScript.previousElementSibling);
+</script>

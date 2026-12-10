@@ -711,6 +711,9 @@ PHOTO COIN
 .coin .line, .coin .line * { fill: none; }
 
 .link-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2em; clear: both; margin: 2em 0; }
+.link-cards-three { grid-template-columns: repeat(3, 1fr); gap: 1.2em; }
+.link-cards-three .link-card { padding: 1rem; }
+.link-cards-three .link-card h3 { font-size: 1.05rem; }
 .link-card, .link-card:visited, .link-card:hover, .link-card:focus { display: flex; flex-direction: column; color: inherit; text-decoration: none; text-shadow: none; }
 .link-card:hover { border-color: $main-blue; }
 .link-card:active { padding-top: 2rem; }
@@ -725,7 +728,7 @@ PHOTO COIN
 .link-card-cta { margin-top: auto; color: $main-blue; font-weight: 600; }
 
 @media only screen and (max-width: 600px) {
-  .link-cards { grid-template-columns: 1fr; }
+  .link-cards, .link-cards-three { grid-template-columns: 1fr; }
 }
 
 /*********************

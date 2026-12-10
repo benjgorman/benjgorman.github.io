@@ -48,5 +48,16 @@ title: Home
       {% endfor %}
     </div>
 
+    <h2>Recent media</h2>
+    <div class="link-cards link-cards-three">
+      {% for group in site.data.appearances %}
+        {% assign picks = group[1] | where: "home", true %}
+        {% assign group_name = group[0] %}
+        {% for item in picks %}
+          {% include appearance_card.html item=item group=group_name %}
+        {% endfor %}
+      {% endfor %}
+    </div>
+
   </section>
 </article>

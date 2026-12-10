@@ -1,6 +1,6 @@
 ---
 layout: publication
-category: 'Workshop Paper'
+category: 'Workshop'
 title: "VisAural: A Tool for Converting Audible Signals into Visual Cues"
 authors: "Benjamin M. Gorman and David R. Flatla"
 year-published: 2014

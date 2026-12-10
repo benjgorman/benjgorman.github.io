@@ -5,18 +5,19 @@ layout: default
   <section class="entry-content wrap">
     <article class="container wrap">
       <header class="article-header">
-      	<p class="post-date">{{ page.date | date_to_string }}</p>
+      	<p class="post-date">{{ page.year-published }}</p>
         <h1 class="post-title">{{ page.title }}</h1>
         <p class="post-date">{{ page.authors }}</p>
         <p class="post-date">{{ page.venue }}</p>
-        <p class="post-date">{{ page.year }}</p>
       </header>
       <hr>
+      {% if page.abstract %}
       <section class="container wrap">
         <h2>Abstract</h2>
         <p>{{ page.abstract }}</p>
       </section>
       <hr>
+      {% endif %}
       <section class="container wrap">
         {{ content }}
       </section>

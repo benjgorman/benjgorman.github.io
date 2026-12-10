@@ -12,17 +12,19 @@ title: Home
     {% include coin.html %}
 
     <article>
-      <h1 class="headline">
-        My name is Ben.</br>
-        I'm a Principal Academic in Computer Science in the School of Computing and Engineering at 
-        <a href="http://bournemouth.ac.uk" title="Bournemouth University">Bournemouth University</a>.
-      </h1>
+      <h1 class="headline">My name is Ben.</h1>
 
       <p>
-        I specialise in accessibility, HCI and UX research, with a particular interest in how people experience digital products in real contexts. I use empirical insight to translate user behaviour into better design and engineering decisions.
+        I'm a researcher, educator and developer interested in how people interact with technology.
       </p>
       <p>
-        Alongside research, I teach full-stack development and prototyping (React, Node/Express, React Native, and emerging AI-assisted workflows), supporting teams from concept through build, testing and refinement.
+        I'm a Principal Academic in Computer Science at <a href="http://bournemouth.ac.uk" title="Bournemouth University">Bournemouth University</a>, specialising in accessibility, human-computer interaction and software engineering.
+      </p>
+      <p>
+        I enjoy building things, experimenting with emerging technologies and exploring how AI is changing software development.
+      </p>
+      <p>
+        I like making technology useful, accessible and, whenever possible, a little more fun.
       </p>
     </article>
 
@@ -33,10 +35,20 @@ title: Home
         Interested in working together?
       </h3>
       <p>
-        <strong>Open to selective freelance and short consultancy projects</strong> in UX research, accessibility evaluation, prototyping, and digital product insight.
-        To discuss a project,
-        <a href="&#109;&#97;&#105;&#x6c;&#x74;&#111;&#x3a;&#x62;&#x67;&#111;&#114;&#x6d;&#x61;&#110;&#x40;&#x62;&#x6f;&#x75;&#x72;&#110;&#x65;&#109;&#111;&#x75;&#116;&#x68;&#46;&#x61;&#99;&#46;&#x75;&#107;">drop me an email</a>.
+        I'm open to collaborations, freelance projects and consultancy. If you've got something in mind, drop me an email at
+        <span id="contact-email" data-name="hello" data-domain="benjgorman" data-end="com">hello at benjgorman dot com</span>.
       </p>
+      <script>
+        // The address is only put together in the browser, so scrapers don't find it in the page source.
+        (function () {
+          var el = document.getElementById('contact-email');
+          var address = el.dataset.name + String.fromCharCode(64) + el.dataset.domain + '.' + el.dataset.end;
+          var link = document.createElement('a');
+          link.href = 'mail' + 'to:' + address;
+          link.textContent = address;
+          el.replaceWith(link);
+        })();
+      </script>
     </article>
 
     <h2>Recent Projects</h2>

@@ -3,6 +3,7 @@ layout: project
 date: 2025-03-04
 title: "Scottish Pal Chatbot"
 image: "/assets/images/project_images/scottish-pal-thumb.png"
+card_image: "/assets/images/thumbs/scottish-pal-thumb.webp"
 thumb_alt: ""
 excerpt: "A React/Express Scottish chatbot, originally a teaching demo for a software engineering unit, expanded into a characterful conversational experience."
 category: "Personal Projects"
@@ -34,7 +35,7 @@ The application was assembled quickly using React on the client side and Express
 - where validation, routing, and logging occur
 - how to iterate on prompts and behaviour without changing architecture
 
-![Scottish Chatbot](/assets/images/project_images/scottish-chatbot-gif.gif "Scottish Chatbot Gif")
+<video src="/assets/images/project_images/scottish-chatbot-gif.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Scottish Chatbot demo" style="max-width:100%;height:auto"></video>
 
 ### Exploring persona and prompt design
 

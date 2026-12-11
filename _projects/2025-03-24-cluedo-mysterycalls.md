@@ -3,6 +3,7 @@ layout: project
 date: 2025-03-04
 title: "Cluedo Mystery Calls"
 image: "/assets/images/project_images/cluedo-calls-thumb.png"
+card_image: "/assets/images/thumbs/cluedo-calls-thumb.webp"
 thumb_alt: ""
 excerpt: "An AI-driven Cluedo experience built around real phone interrogation, voice-acted suspects, and evidence-based deduction."
 category: "Personal Projects"
@@ -33,7 +34,7 @@ Cluedo Mystery Calls adapts the traditional deductive format into a conversation
 
 ---
 
-![Cluedo Calls](/assets/images/project_images/CluedoGif.gif "Cluedo")
+<video src="/assets/images/project_images/CluedoGif.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Cluedo Calls demo" style="max-width:100%;height:auto"></video>
 
 ## Technology Overview
 

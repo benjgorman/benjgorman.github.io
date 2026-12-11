@@ -3,6 +3,7 @@ layout: project
 date: 2018-03-01
 title: "Speechreading Acquisition Tools"
 image: "/assets/images/project_images/Framework.png"
+card_image: "/assets/images/thumbs/Framework.webp"
 thumb_alt: "A framework is shown containing a variety of different speechreading tools."
 excerpt: "A framework to design tools to help with speechreading."
 category: "PhD Research Projects"

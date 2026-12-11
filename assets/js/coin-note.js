@@ -1,4 +1,5 @@
 // The handwritten aside by the coin: drawn in once per visit, then it answers each toss.
+// Wide screens see it on load; phones see it once they scroll.
 (function () {
   var coin = document.getElementById('coin');
   var note = document.getElementById('coin-note');
@@ -15,14 +16,20 @@
   }
 
   // Wait until the portrait and the whole note are on screen, so the drawing is seen.
-  function onScroll() {
-    if (window.pageYOffset < 8) return;
+  function revealIfSeen() {
     var face = coin.getBoundingClientRect();
     var own = note.getBoundingClientRect();
     if (face.top + face.height / 2 > 0 && own.bottom <= window.innerHeight) reveal();
   }
 
+  function onScroll() {
+    if (window.pageYOffset >= 8) revealIfSeen();
+  }
+
   window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Matches the stylesheet's side-by-side hero.
+  if (window.matchMedia('(min-width: 701px)').matches) window.addEventListener('load', revealIfSeen);
 
   // Keyboard visitors may reach the coin without scrolling.
   coin.addEventListener('focus', function () {

@@ -916,10 +916,10 @@ a.work-card:link, a.work-card:visited, a.work-card:hover, a.work-card:active { c
 }
 
 @media only screen and (max-width: 700px) {
-  .home .home-hero { grid-template-columns: 1fr; }
+  .home .home-hero { grid-template-columns: 1fr; row-gap: .5em; margin-top: -40px; }
   .home-photo { order: -1; }
   .home-hero h1 br { display: none; }
-  .home .home-photo .coin-wrap { max-width: unquote("min(280px, 70%)"); }
+  .home .home-photo .coin-wrap { max-width: unquote("min(190px, 55%)"); }
 }
 
 @media only screen and (max-width: 500px) {
@@ -1008,8 +1008,8 @@ Marker handwriting and an arrow, drawn in once the visitor scrolls.
 
 @media only screen and (max-width: 700px) {
   /* Stacked layout: keep room under the coin so the note covers nothing. */
-  .home .home-photo { padding-bottom: 56px; }
-  .coin-note { top: auto; bottom: 0; margin-top: 0; }
+  .home .home-photo { padding-bottom: 48px; }
+  .coin-note { top: auto; bottom: 0; margin-top: 0; margin-left: -112px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

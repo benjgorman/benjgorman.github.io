@@ -263,11 +263,6 @@
 
         removeEvent(window, "resize", this, false);
         removeEvent(window, "focus", this, false);
-        removeEvent(document.body, "touchmove", this, false);
-        removeEvent(navToggle, "touchstart", this, false);
-        removeEvent(navToggle, "touchend", this, false);
-        removeEvent(navToggle, "mouseup", this, false);
-        removeEvent(navToggle, "keyup", this, false);
         removeEvent(navToggle, "click", this, false);
 
         if (!opts.customToggle) {
@@ -307,6 +302,8 @@
           addClass(navToggle, "active");
           nav.style.position = opts.openPos;
           setAttributes(nav, {"aria-hidden": "false"});
+          nav.inert = false;
+          navToggle.setAttribute("aria-expanded", "true");
           navOpen = true;
           opts.open();
         }
@@ -325,6 +322,8 @@
           removeClass(htmlEl, opts.navActiveClass);
           removeClass(navToggle, "active");
           setAttributes(nav, {"aria-hidden": "true"});
+          nav.inert = true;
+          navToggle.setAttribute("aria-expanded", "false");
 
           // If animations are enabled, wait until they finish
           if (opts.animate) {
@@ -354,6 +353,8 @@
         if (window.getComputedStyle(navToggle, null).getPropertyValue("display") !== "none") {
 
           isMobile = true;
+          // Keeps the links of a closed menu away from keyboards and screen readers
+          nav.inert = !navOpen;
           setAttributes(navToggle, {"aria-hidden": "false"});
 
           // If the navigation is hidden
@@ -367,6 +368,7 @@
         } else {
 
           isMobile = false;
+          nav.inert = false;
           setAttributes(navToggle, {"aria-hidden": "true"});
           setAttributes(nav, {"aria-hidden": "false"});
           nav.style.position = opts.openPos;
@@ -384,21 +386,15 @@
         var evt = e || window.event;
 
         switch (evt.type) {
-        case "touchstart":
-          this._onTouchStart(evt);
-          break;
-        case "touchmove":
-          this._onTouchMove(evt);
-          break;
-        case "touchend":
-        case "mouseup":
-          this._onTouchEnd(evt);
-          break;
         case "click":
           this._preventDefault(evt);
-          break;
-        case "keyup":
-          this._onKeyUp(evt);
+          if (isMobile) {
+            this.toggle();
+            // detail is 0 when a keyboard or screen reader pressed the button
+            if (navOpen && evt.detail === 0) {
+              nav.getElementsByTagName("a")[0].focus();
+            }
+          }
           break;
         case "focus":
         case "resize":
@@ -436,12 +432,15 @@
 
         addEvent(window, "resize", this, false);
         addEvent(window, "focus", this, false);
-        addEvent(document.body, "touchmove", this, false);
-        addEvent(navToggle, "touchstart", this, false);
-        addEvent(navToggle, "touchend", this, false);
-        addEvent(navToggle, "mouseup", this, false);
-        addEvent(navToggle, "keyup", this, false);
         addEvent(navToggle, "click", this, false);
+
+        // Escape closes an open menu and returns to its button
+        document.addEventListener("keydown", function (e) {
+          if (isMobile && navOpen && (e.key === "Escape" || e.key === "Esc")) {
+            self.close();
+            navToggle.focus();
+          }
+        });
 
         /**
          * Init callback here
@@ -539,82 +538,6 @@
         // This is strictly for old IE
         } else {
           e.returnValue = false;
-        }
-      },
-
-      /**
-       * On touch start we get the location of the touch.
-       *
-       * @param  {event} event
-       */
-      _onTouchStart: function (e) {
-        if (!Event.prototype.stopImmediatePropagation) {
-          this._preventDefault(e);
-        }
-        this.startX = e.touches[0].clientX;
-        this.startY = e.touches[0].clientY;
-        this.touchHasMoved = false;
-
-        /**
-         * Remove mouseup event completely here to avoid
-         * double triggering the event.
-         */
-        removeEvent(navToggle, "mouseup", this, false);
-      },
-
-      /**
-       * Check if the user is scrolling instead of tapping.
-       *
-       * @param  {event} event
-       */
-      _onTouchMove: function (e) {
-        if (Math.abs(e.touches[0].clientX - this.startX) > 10 ||
-        Math.abs(e.touches[0].clientY - this.startY) > 10) {
-          this.touchHasMoved = true;
-        }
-      },
-
-      /**
-       * On touch end toggle the navigation.
-       *
-       * @param  {event} event
-       */
-      _onTouchEnd: function (e) {
-        this._preventDefault(e);
-        if (!isMobile) {
-          return;
-        }
-
-        // If the user isn't scrolling
-        if (!this.touchHasMoved) {
-
-          // If the event type is touch
-          if (e.type === "touchend") {
-            this.toggle();
-            return;
-
-          // Event type was click, not touch
-          } else {
-            var evt = e || window.event;
-
-            // If it isn't a right click, do toggling
-            if (!(evt.which === 3 || evt.button === 2)) {
-              this.toggle();
-            }
-          }
-        }
-      },
-
-      /**
-       * For keyboard accessibility, toggle the navigation on Enter
-       * keypress too.
-       *
-       * @param  {event} event
-       */
-      _onKeyUp: function (e) {
-        var evt = e || window.event;
-        if (evt.keyCode === 13) {
-          this.toggle();
         }
       },
 

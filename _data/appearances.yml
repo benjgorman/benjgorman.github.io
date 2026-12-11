@@ -1,6 +1,7 @@
 talks:
   - title: "Mastering Google Scholar & Gemini Notebook"
-    venue: "Google for Education · 2026"
+    venue: "Google for Education · Oct 2026"
+    date: 2026-10-28
     url: "https://www.youtube.com/watch?v=An0-FrvfcAE"
     home: true
     cta: "Watch the session"
@@ -23,13 +24,21 @@ talks:
     venue: "Queen Margaret University · 2016"
     note: "Invited talk, Speech and Hearing Sciences, Edinburgh."
 media:
-  - title: "The highs and lows of AI in the tattoo industry"
-    venue: "BBC News · March 2026"
-    url: "https://www.bbc.com/news/articles/cd034dzk4p0o"
-    home: true
-    cta: "Read the article"
   - title: "Nissan Leaf drivers voice anger over app shutdown"
     venue: "The Guardian · March 2026"
+    date: 2026-03-14
     url: "https://www.theguardian.com/environment/2026/mar/14/nissan-leaf-app-shutdown-nissanconnect-ev-app"
     home: true
+    image: "/assets/images/media/guardian-nissan-leaf.jpg"
+    topic: "Connected cars & consumer tech"
+    quote: "We will see this issue more often in the coming years"
+    cta: "Read the article"
+  - title: "The highs and lows of AI in the tattoo industry"
+    venue: "BBC News · March 2026"
+    date: 2026-03-04
+    url: "https://www.bbc.com/news/articles/cd034dzk4p0o"
+    home: true
+    image: "/assets/images/media/bbc-ai-tattoo.jpg"
+    topic: "AI & creative work"
+    quote: "The human element is still in there"
     cta: "Read the article"

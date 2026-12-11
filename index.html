@@ -26,6 +26,9 @@ title: Home
       <p>
         I like making technology useful, accessible and, whenever possible, a little more fun.
       </p>
+      <p class="media-jump">
+        Looking for expert comment? <a href="#media">Media &amp; commentary <span aria-hidden="true">↓</span></a>
+      </p>
     </article>
 
     <hr>
@@ -44,18 +47,22 @@ title: Home
     <div class="row wrap">
       {% assign projects = site.projects | sort: 'date' | reverse %}
       {% for item in projects limit:3 %}
-        {% include project_card.html %}
+        {% include project_card.html home=true %}
       {% endfor %}
     </div>
 
-    <h2>Recent media</h2>
-    <div class="link-cards link-cards-three">
-      {% for group in site.data.appearances %}
-        {% assign picks = group[1] | where: "home", true %}
-        {% assign group_name = group[0] %}
-        {% for item in picks %}
-          {% include appearance_card.html item=item group=group_name %}
-        {% endfor %}
+    <h2 id="media">Media &amp; expert commentary</h2>
+    <p>
+      Available for media interviews and expert commentary on AI, higher education, consumer technology, accessibility and human–computer interaction.
+    </p>
+    <p>
+      {% include email.html label="Media enquiries →" class="media-enquiries" %}
+    </p>
+    <div class="link-cards link-cards-three media-cards">
+      {% assign all = site.data.appearances.media | concat: site.data.appearances.talks %}
+      {% assign picks = all | where: "home", true | sort: "date" | reverse %}
+      {% for item in picks %}
+        {% include appearance_card.html item=item group="media" %}
       {% endfor %}
     </div>
 

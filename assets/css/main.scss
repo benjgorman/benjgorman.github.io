@@ -968,6 +968,35 @@ PROJECT PAGES
 .paper-read { display: flex; margin: 1.2em 0 0; }
 .project-body iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0 auto 1.5em; border: 0; }
 .project-body iframe[src*="slideshare"] { aspect-ratio: 595 / 485; }
+/* The emoji screen reader demo. */
+.emoji-demo { margin: 1.5em 0; padding: 1.4em; background: #eaf2ff; border-radius: 20px; }
+.emoji-demo[hidden] { display: none; }
+.project-body .emoji-demo h2 { margin: 0; padding: 0 0 .3em; font-size: 1.6rem; }
+.demo-choice { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4em; margin: 0 1.4em .8em 0; padding: 0; border: 0; }
+.demo-choice legend { float: left; width: auto; margin: 0 .3em 0 0; font-size: .85rem; font-weight: 700; }
+.demo-choice label { position: relative; margin: 0; cursor: pointer; }
+.demo-choice input { position: absolute; opacity: 0; }
+.demo-choice span { display: block; padding: .3em .9em; border: 2px solid $main-blue; border-radius: 1.5em; background: #fff; color: darken($main-blue, 8%); font-size: .9rem; font-weight: 600; }
+.demo-choice input:checked + span { background: $main-blue; color: #fff; }
+.demo-choice input:focus-visible + span { outline: 3px solid $main-blue; outline-offset: 3px; }
+.demo-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin-bottom: 1em; }
+.demo-panel { padding: 1em; background: #fff; border-radius: 12px; }
+.emoji-demo .demo-panel h3 { margin: 0 0 .6em; padding: 0; font-size: 1rem; }
+.emoji-demo .demo-bubble { display: inline-block; margin: 0; padding: .6em .9em; background: $main-blue; color: #fff; border-radius: 18px 18px 18px 4px; font-size: 1.15rem; }
+.emoji-demo .demo-said { margin: 0; line-height: 2; }
+.demo-said span { padding: .1em .35em; border-radius: 4px; }
+.demo-said .is-emoji { border: 1px dashed $main-blue; white-space: nowrap; }
+.demo-said .is-speaking { background: #ffe58a; }
+.demo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1em; }
+.demo-actions .consult-button { min-width: 8em; justify-content: center; font: inherit; font-weight: 600; cursor: pointer; }
+.demo-actions .consult-button[hidden] { display: none; }
+.emoji-demo .demo-actions p { margin: 0; font-weight: 700; }
+.emoji-demo .demo-small { margin: .9em 0 0; font-size: .8rem; color: #555; }
+@media only screen and (max-width: 600px) {
+  .emoji-demo { padding: 1em; }
+  .demo-panels { grid-template-columns: 1fr; }
+}
+
 .project-papers h2 { padding-bottom: .4em; }
 .project-pager { display: flex; justify-content: space-between; gap: 1em; margin-top: 3em; }
 .project-pager a { display: block; flex: 0 1 48%; padding: .9em 1.1em; border: 1px solid #e3e3e3; border-radius: 8px; }

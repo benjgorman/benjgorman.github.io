@@ -16,6 +16,8 @@ collaborators:
 role: "Co-author"
 ---
 
+{% include emoji_demo.html %}
+
 ## Best Practice When Using Emoji
 People who use emoji should consider the sender, the reader or recipient, and the platform that is being used to both send and receive the emoji. Understanding the needs of the end user should be a primary consideration.
 

@@ -6,7 +6,6 @@
 
     <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}?v={{ site.time | date: '%s' }}">
     <link rel="shortcut icon" type="image/png" href="/favicon.png">
-    {% include analytics.html %}
     {% seo %}
   </head>
   <body>
@@ -19,7 +18,6 @@
       </div>
     </div>
     {% include footer.html %}
-    {% include consent.html %}
     <script>
       var nav = responsiveNav(".nav-collapse");
     </script>

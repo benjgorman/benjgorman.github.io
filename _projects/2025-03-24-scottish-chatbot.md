@@ -10,6 +10,8 @@ home_excerpt: "A characterful chatbot built as a teaching demo."
 category: "Personal Projects"
 description: "A full-stack example application where students can see how a React front-end talks to an Express back-end to power a themed Scottish chatbot — blending pedagogy, persona design, and API integration."
 technologies: "React, Express"
+intro: false
+demo: "/assets/images/project_images/scottish-chatbot-gif.mp4"
 ---
 
 This semantic based chatbot was created as a clear, approachable example for Level 5 Software Engineering students learning how a React front-end communicates with an Express back-end to power an AI-driven experience. Instead of a generic textbox-and-response interface, the demo centres on a friendly Scottish character who chats with students in real time.
@@ -17,8 +19,6 @@ This semantic based chatbot was created as a clear, approachable example for Lev
 The goal was to produce an example that is simple enough to teach in a lecture yet distinctive enough to feel like a small product. By giving the chatbot a defined persona and visual identity, the demonstration becomes more memorable and highlights how behaviour emerges from prompt design and system architecture.
 
 ---
-
-![Scottish Chatbot](/assets/images/project_images/scottish-pal-thumb.png "Scottish Chatbot")
 
 ## Why Build This?
 
@@ -35,8 +35,6 @@ The application was assembled quickly using React on the client side and Express
 - how requests travel from the interface to the server and back
 - where validation, routing, and logging occur
 - how to iterate on prompts and behaviour without changing architecture
-
-<video src="/assets/images/project_images/scottish-chatbot-gif.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Scottish Chatbot demo" style="max-width:100%;height:auto"></video>
 
 ### Exploring persona and prompt design
 
@@ -112,7 +110,7 @@ The build progressed through:
 1. Scaffolding the Express server and a basic chat endpoint
 2. Creating a minimal React chat interface
 3. Connecting the two for end-to-end communication
-4. Adding the Scottish JSON \persona and shaping its behaviour
+4. Adding the Scottish JSON persona and shaping its behaviour
 5. Introducing API mode selection and presence indicators
 6. Refining UI styling and microcopy to give the demo character and coherence
 

@@ -15,8 +15,9 @@
 	<div id="inner-header" class="wrap_nav">
     <nav class="nav-collapse">
       <ul>
+        {% assign parts = page.url | split: "/" %}{% capture section %}/{{ parts[1] }}{% endcapture %}
         {% for item in site.data.navbar %}
-        <li><a href="{{ item.link }}" data-hover="{{ item.name }}">{{ item.name }}</a></li>
+        <li><a href="{{ item.link }}" data-hover="{{ item.name }}"{% if item.link == section %} aria-current="page"{% endif %}>{{ item.name }}</a></li>
         {% endfor %}
       </ul>
     </nav>

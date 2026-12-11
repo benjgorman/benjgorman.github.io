@@ -1,46 +1,70 @@
 ---
 layout: default
 ---
-<article>
-  <section class="entry-content wrap">
-    <article class="container wrap">
-      <header class="article-header">
-      	<p class="post-date">{{ page.date | date: "%Y"}}</p>
-        <h1 class="post-title">{{ page.title }}</h1>
-      </header>
-      <hr>
-      <section class="container wrap">
-        <h2>Description</h2>
-        <p>{{ page.description }}</p>
-        {% if page.role or page.technologies %}
-        <ul class="project-facts">
-          {% if page.role %}<li><strong>My role:</strong> {{ page.role }}</li>{% endif %}
-          {% if page.technologies %}<li><strong>Built with:</strong> {{ page.technologies }}</li>{% endif %}
-        </ul>
-        {% endif %}
-      </section>
-      <hr>
-      <section class="container wrap">
+{%- comment -%}
+Optional front matter: video (embed URL) or demo (mp4) replaces the lead image, hero overrides it,
+intro: false hides the description when the body already introduces the project,
+partners and funding add to the facts panel.
+{%- endcomment -%}
+<article class="project">
+  <header class="project-header">
+    <p class="project-kicker"><a href="/projects">Projects</a> <span aria-hidden="true">/</span> {{ page.category }} · {{ page.date | date: "%Y" }}</p>
+    <h1 class="project-title">{{ page.title }}</h1>
+    <p class="project-summary">{{ page.excerpt | strip_html }}</p>
+  </header>
 
-        {{ content }}
+  <div class="project-hero{% if page.video %} project-hero-video{% endif %}">
+    {% if page.video %}
+      <iframe src="{{ page.video }}" title="{{ page.title }} video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    {% elsif page.demo %}
+      <video src="{{ page.demo }}" autoplay loop muted playsinline controls preload="metadata" aria-label="{{ page.title }} demo"></video>
+    {% else %}
+      <img src="{{ page.hero | default: page.image }}" alt="{{ page.thumb_alt }}">
+    {% endif %}
+  </div>
 
-        {% if page.associated-publications %}
-        <h2>Associated Publications</h2>
-        <ul>
-          {% for item in page.associated-publications %}
-            <li><a href="/publications/{{ item[0] }}">{{ item[1] }}</a></li>
-          {% endfor %}
-        </ul>
-        {% endif %}
+  {% if page.role or page.technologies or page.partners or page.funding or page.collaborators %}
+    <dl class="project-facts">
+      {% if page.role %}<div><dt>My role</dt><dd>{{ page.role }}</dd></div>{% endif %}
+      {% if page.technologies %}<div><dt>Built with</dt><dd>{{ page.technologies }}</dd></div>{% endif %}
+      {% if page.partners %}<div><dt>Partners</dt><dd>{{ page.partners }}</dd></div>{% endif %}
+      {% if page.funding %}<div><dt>Funded by</dt><dd>{{ page.funding }}</dd></div>{% endif %}
+      {% if page.collaborators %}<div><dt>With</dt><dd>{% for person in page.collaborators %}{{ person }}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</dd></div>{% endif %}
+    </dl>
+  {% endif %}
 
-        {% if page.collaborators %}
-        <h2>Collaborators</h2>
-        <ul>
-          {% for item in page.collaborators %}
-            <li>{{ item }}</li>
-          {% endfor %}
-        </ul>
-        {% endif %}
-      </section>
+  <section class="entry-content project-body">
+    {% unless page.intro == false %}
+      {% capture newline %}
+{% endcapture %}
+      {% assign paragraphs = page.description | split: newline %}
+      {% for paragraph in paragraphs %}{% assign text = paragraph | strip %}{% if text != "" %}<p>{{ text }}</p>{% endif %}{% endfor %}
+    {% endunless %}
+
+    {{ content }}
   </section>
+
+  {% if page.associated-publications %}
+    <section class="project-papers">
+      <h2>Read the research</h2>
+      <ul class="paper-list">
+        {% for item in page.associated-publications %}
+          {% capture paper_url %}/publications/{{ item[0] }}{% endcapture %}
+          {% assign paper = site.publications | where: "url", paper_url | first %}
+          <li class="paper">
+            {% if paper %}{% include paper_cover.html paper=paper %}{% endif %}
+            <div>
+              {% if paper.short-venue %}<span class="paper-venue">{{ paper.short-venue }}</span>{% endif %}
+              <p class="paper-title"><a href="{{ paper_url }}">{{ item[1] }}</a></p>
+            </div>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endif %}
+
+  <nav class="project-pager" aria-label="More projects">
+    {% if page.previous %}<a href="{{ page.previous.url }}"><span>← Earlier</span>{{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="project-pager-next" href="{{ page.next.url }}"><span>Later →</span>{{ page.next.title }}</a>{% endif %}
+  </nav>
 </article>

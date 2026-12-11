@@ -1,0 +1,7 @@
+<ul class="collage" aria-label="Examples of my work">
+  {% for item in site.data.collage %}
+    <li class="collage-item collage-{{ item.style | default: 'sheet' }}" style="--x: {{ item.x }}%; --y: {{ item.y }}%; --w: {{ item.w }}%; --r: {{ item.r }}deg;">
+      <a href="{{ item.url }}"><img src="/assets/images/collage/{{ item.image }}.webp" alt="{{ item.alt }}" decoding="async"></a>
+    </li>
+  {% endfor %}
+</ul>

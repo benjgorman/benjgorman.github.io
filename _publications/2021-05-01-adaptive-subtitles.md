@@ -1,6 +1,6 @@
 ---
 layout: publication
-category: 'Full Paper'
+category: 'Full Conference Paper'
 title: "Adaptive Subtitles: Preferences and Trade-Offs in Real-Time Media Adaption"
 authors: Benjamin M. Gorman, Michael Crabb, Michael Armstrong
 year-published: 2021

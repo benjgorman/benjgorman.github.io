@@ -7,6 +7,16 @@
   var text = note.querySelector('.coin-note-text');
   var status = document.getElementById('coin-status');
   var shown = false;
+  var flips = 0;
+  // Once "best of three" has run out, the aside gets chattier.
+  var more = [
+    'Next one wins.',
+    'Are you flipping out?',
+    'You need a games console.',
+    'Okay, best of five?',
+    'This is not how probability works.',
+    'I’m getting dizzy.'
+  ];
 
   function reveal() {
     if (shown) return;
@@ -38,7 +48,11 @@
 
   coin.addEventListener('coin:landed', function (e) {
     reveal();
-    var reply = e.detail.heads ? 'Well, a deal’s a deal.' : 'Best of three?';
+    flips++;
+    var reply;
+    if (e.detail.heads) reply = 'Well, a deal’s a deal.';
+    else if (flips <= 3) reply = 'Best of three?';
+    else reply = more[(flips - 4) % more.length];
     // Taking the element out and back restarts the writing animation.
     var fresh = text.cloneNode(false);
     fresh.textContent = reply;

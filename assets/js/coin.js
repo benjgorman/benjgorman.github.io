@@ -26,19 +26,23 @@
     busy = false;
     coin.classList.remove('is-flipping');
     status.textContent = message();
+    coin.dispatchEvent(new CustomEvent('coin:landed', { detail: { heads: !backUp(angle) } }));
   }
 
   // A tap tosses the coin.
   function toss() {
     if (busy) return;
     var from = angle;
-    // An odd number of half turns: photo, then a back, then the photo again.
-    angle += 180 * (5 + 2 * Math.floor(Math.random() * 2));
-    if (backUp(angle)) {
-      // The back is out of sight now, so it can change.
+    // Five to eight half turns, so heads and tails are equally likely.
+    angle += 180 * (5 + Math.floor(Math.random() * 4));
+    // A new design for the back. If the back is showing now, wait until it turns away.
+    var redesign = backUp(angle);
+    function swap() {
+      redesign = false;
       showBack(next);
       next = (next + 1) % backs.length;
     }
+    if (redesign && (!backUp(from) || calm.matches || !flipper.animate)) swap();
     flipper.style.transform = 'rotateY(' + angle + 'deg)';
     start();
     if (calm.matches || !flipper.animate) return finish();
@@ -58,6 +62,12 @@
       at(0.92, 0, angle + 5, 7),
       at(1, 0, angle, 0)
     ], { duration: 1500 }).onfinish = finish;
+    (function watch() {
+      if (!redesign || !busy) return;
+      // The matrix's m33 is positive while the photo faces the visitor.
+      if (new DOMMatrix(getComputedStyle(flipper).transform).m33 > 0.2) return swap();
+      requestAnimationFrame(watch);
+    })();
   }
 
   // Holding spins it until you let go.
@@ -72,7 +82,8 @@
       last = now;
       if (released && !slow) {
         // Coast on, further the faster it was going, and stop flat on a face.
-        var target = Math.ceil((angle + speed * 500) / 180) * 180;
+        var extra = Math.random() < 0.5 ? 180 : 0; // so letting go can't pick the side
+        var target = Math.ceil((angle + speed * 500) / 180) * 180 + extra;
         var from = angle;
         slow = { from: from, to: target, start: now, time: 2 * (target - from) / Math.max(speed, 0.3) };
       }

@@ -1,4 +1,4 @@
-<div class="col-sm-4 col-md-4 pb-4 pt-2">
+<div{% unless include.home %} class="col-sm-4 col-md-4 pb-4 pt-2"{% endunless %}>
 <a href="{{ item.url }}">
 <div class="card project-card h-100">
   <h3 class="card-header align-middle">{{ item.title }}</h3>

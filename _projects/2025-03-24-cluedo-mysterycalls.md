@@ -11,6 +11,8 @@ category: "Personal Projects"
 description: "A modern reinterpretation of Cluedo built during BU C&I Research Week. Players interrogate suspects via Bland.AI voice calls, review evidence, and solve a timed murder mystery — demonstrating rapid prototyping with AI code assistance."
 featured: 3
 technologies: "React, React Router, TypeScript, Tailwind CSS, Vite, Bland.AI"
+intro: false
+demo: "/assets/images/project_images/CluedoGif.mp4"
 ---
 
 **Cluedo Mystery Calls** is a modern reinterpretation of the classic Cluedo (Clue) board game, transforming static suspect cards into real-time voice interactions. Instead of reading character descriptions, players receive live phone calls from suspects, interrogate them, analyse their alibis, and attempt to solve the murder of Mr. Black.
@@ -34,8 +36,6 @@ Cluedo Mystery Calls adapts the traditional deductive format into a conversation
 - Noir-inspired visual design and interface styling
 
 ---
-
-<video src="/assets/images/project_images/CluedoGif.mp4" autoplay loop muted playsinline controls preload="metadata" aria-label="Cluedo Calls demo" style="max-width:100%;height:auto"></video>
 
 ## Technology Overview
 

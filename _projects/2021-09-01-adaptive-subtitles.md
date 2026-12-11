@@ -14,9 +14,8 @@ associated-publications:
 collaborators:
   - Michael Crabb
   - Michael Armstrong
+intro: false
 ---
-
-# Adaptive Subtitles – Real-Time Control for Better Viewing Experiences
 
 Subtitles are widely used to improve comprehension of media. They support language learning, assist people with hearing differences, and counter noisy viewing environments. Yet, subtitles can also divide attention. Some viewers report distraction, reduced immersion, or fatigue when reading while watching — suggesting that subtitles work best when they match individual preference, context, and cognitive load.
 

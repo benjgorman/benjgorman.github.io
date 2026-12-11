@@ -14,22 +14,19 @@ associated-publications:
 collaborators:
   - Dr David Flatla, University of Guelph
 ---
-## Introduction
-Speechreading can dramatically improve conversational understanding. However, speechreading is a skill that can be challenging to learn. We want to design technology to help address this problem.
+## Research questions
 
-In this project I developed a framework that can be used to design Speechreading Acquisition Tools – a new type of technology to improve speechreading acquisition.
+To begin with, our research questions were:
 
-To begin with our research questions were:
-
-Do tutors teach analytic or synthetic training methods?
-What do tutors consider to be the teachable unit of lipreading?
-What technology if any is currently used in teaching?
-Could lipreading as a technique be improved with new technology or training approaches?
-How do students practice when the are not in class?
+- Do tutors teach analytic or synthetic training methods?
+- What do tutors consider to be the teachable unit of lipreading?
+- What technology, if any, is currently used in teaching?
+- Could lipreading as a technique be improved with new technology or training approaches?
+- How do students practice when they are not in class?
 
 ## Method
 
-We wanted to base our framework on current practice. So I interviewed seven practicing speechreading tutors to see acquisition could be improved with technology.
+We wanted to base our framework on current practice. So I interviewed seven practicing speechreading tutors to see how acquisition could be improved with technology.
 
 ![RelatedWork](/assets/images/project_images/RelatedWork.png)
 ![Teaching](/assets/images/project_images/teaching-1.png)

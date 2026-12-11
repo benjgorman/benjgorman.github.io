@@ -14,21 +14,16 @@ featured: 1
 role: "Principal investigator"
 collaborators:
   - Michael Crabb, University of Dundee
-  - ITV (industry partner)
+intro: false
+partners: "Bournemouth University, University of Dundee, ITV"
+funding: "XR Network+ (Prototyping, Impact & Acceleration, Round 2)"
 ---
-
-# XR Subtitle Suite – Repurposing Subtitle Data for Virtual Production
-
-**Project partners:** Bournemouth University, University of Dundee, ITV  
-**Funded by:** XR Network+ (Prototyping, Impact & Acceleration – Round 2)
 
 This research project brought together Bournemouth University and the University of Dundee in collaboration with ITV to explore how subtitle data could be reconceptualised within Virtual Production (VP). Subtitles – typically viewed as an accessibility or translation asset – were reframed as a generative, structural, and editorial resource capable of shaping new forms of media interaction.
 
 The six-month project was supported by XR Network+ and aimed not only to enhance an existing prototype, but to push further into the unexplored creative value of subtitle files. Rather than being static text layers, this project treated subtitles as **narrative metadata**, offering insight into character, tone, pacing, and scene structure. Through rapid iteration, collaboration with ITV, and iterative evaluation, the research produced a suite of three fully working tools.
 
 ---
-
-![XR Network](/assets/images/project_images/xr-network-thumb.png "XR Network")
 
 ## Why Subtitles?
 

@@ -626,6 +626,12 @@ PHOTO COIN
 .entry-content .link-card p { margin-bottom: 1.2rem; font-family: $font-family-sans-serif; font-weight: 400; }
 .link-card-cta { margin-top: auto; color: $main-blue; font-weight: 600; }
 .media-cards .link-card-image { aspect-ratio: 4 / 3; }
+/* Posters are portrait: show the whole sheet. */
+.poster-tile .link-card-image { aspect-ratio: 210 / 297; }
+.poster-tile .link-card-image img { object-fit: contain; background: #fff; }
+@media only screen and (max-width: 600px) {
+  .poster-tile .link-card-image { width: 75%; align-self: center; }
+}
 .media-cards .link-card-image img { object-fit: contain; object-position: center; background: #fff; }
 .link-card-clipping { display: flex; flex-direction: column; justify-content: space-between; gap: .4em; padding: .8rem .9rem; background: #f7f9fb; border-top: 4px solid $main-blue; font-family: $font-family-sans-serif; line-height: 1.25; }
 .clipping-topic { color: #555; font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }

@@ -8,4 +8,5 @@ venue: "ACM Interactions Blog"
 link: "https://interactions.acm.org/blog/view/future-directions-for-situationally-induced-impairments-and-disabilities-re"
 short-venue: "Interactions 2020"
 doodle: "🌧️"
+thumb: "/assets/images/publications/situational-directions.jpg"
 ---

@@ -1,9 +1,2 @@
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-169272909-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-169272909-1');
-</script>
+{% comment %} Google Analytics only loads once a visitor allows it; see assets/js/consent.js. {% endcomment %}
+<script src="/assets/js/consent.js?v={{ site.time | date: '%s' }}" data-id="G-RH9M03SRM8" defer></script>

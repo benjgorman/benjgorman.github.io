@@ -7,7 +7,7 @@ layout: default
     <h1 class="project-title project-title-long"><span>{{ page.title }}</span></h1>
     {% if page.standfirst %}<p class="project-standfirst">{{ page.standfirst }}</p>{% endif %}
     <p class="paper-where">{% include reading-time.html %}</p>
-    {% if page.header_art %}{% include {{ page.header_art }} %}{% endif %}
+    {% if page.header_art == 'frog-hero.html' %}{% include frog-hero.html %}{% endif %}
   </header>
   <section class="entry-content project-body">
     {{ content }}

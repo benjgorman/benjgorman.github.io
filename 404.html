@@ -4,20 +4,19 @@ title: 404, file not found
 tagline: Sorry, that didn't work.
 permalink: /404.html
 ---
-<article>
-  <section class="entry-content cf" itemprop="articleBody">
-    <article>
 
-      <header class="article-header">
-        <h2>{{ page.tagline }} :sweat:</h2>
-      </header>
-      <hr>
-      <section>
+<article class="consult page-missing">
 
-        <h1 class="display-1">{{ page.title }}</h1>
-        <h2>If you can't find what you are looking for, please {% include email.html label="get in touch" %}.</h2>
-      </section>
-      <hr>
+<header class="consult-hero page-hero">
+  <div>
+    <p class="consult-kicker">{{ page.tagline }} :sweat:</p>
+    <h1>{{ page.title }}</h1>
+    <p class="consult-intro">If you can’t find what you are looking for, please {% include email.html label="get in touch" %}.</p>
+    <div class="home-actions">
+      <a class="consult-button consult-button-primary" href="/"><span aria-hidden="true">←</span> Back to home</a>
+      <a class="consult-button" href="/projects">Explore my work</a>
+    </div>
+  </div>
+</header>
 
-  </section>
 </article>

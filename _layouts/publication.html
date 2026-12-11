@@ -1,28 +1,19 @@
 ---
 layout: default
 ---
-<article>
-  <section class="entry-content wrap">
-    <article class="container wrap">
-      <header class="article-header">
-      	<p class="post-date">{{ page.year-published }}</p>
-        <h1 class="post-title">{{ page.title }}</h1>
-        <p class="post-date">{{ page.authors }}</p>
-        <p class="post-date">{{ page.venue }}</p>
-      </header>
-      <hr>
-      {% if page.abstract %}
-      <section class="container wrap">
-        <h2>Abstract</h2>
-        <p>{{ page.abstract }}</p>
-      </section>
-      <hr>
-      {% endif %}
-      <section class="container wrap">
-        {{ content }}
-      </section>
-      {% if page.link %}
-        <p><a href="{{ page.link }}">Read This Publication</a><p>
-      {% endif %}
+<article class="project">
+  <header class="project-header">
+    <p class="project-kicker"><a href="/publications">Publications</a> <span aria-hidden="true">/</span> {{ page.short-venue | default: page.year-published }}</p>
+    <h1 class="project-title project-title-long">{{ page.title }}</h1>
+    <p class="paper-byline">{{ page.authors }}</p>
+    <p class="paper-where">{{ page.venue }}{% if page.year-published %} · {{ page.year-published }}{% endif %}</p>
+    {% if page.link %}<p class="paper-read"><a class="consult-button consult-button-primary" href="{{ page.link }}">Read this publication <span aria-hidden="true">→</span></a></p>{% endif %}
+  </header>
+  <section class="entry-content project-body">
+    {% if page.abstract %}
+      <h2>Abstract</h2>
+      <p>{{ page.abstract }}</p>
+    {% endif %}
+    {{ content }}
   </section>
 </article>

@@ -4,37 +4,32 @@ title: UX Teardown
 tagline: Expert critique on video.
 ---
 
-<article class="page-article">
-<header class="article-header">
-  <h2>{{ page.title }}</h2>
-  <h1 class="headline">{{ page.tagline }}</h1>
-  <p class="lede">A fast usability review of your product, delivered as a concise, actionable video.</p>
+<article class="consult page-service">
+
+<header class="consult-hero page-hero">
+  <div>
+    <p class="story-back"><a href="/consultancy"><span aria-hidden="true">←</span> Consultancy</a></p>
+    <p class="consult-kicker">{{ page.title }}</p>
+    <h1>{{ page.tagline }}</h1>
+    <p class="consult-intro">A fast usability review of your product, delivered as a concise, actionable video.</p>
+  </div>
 </header>
 
-<hr/>
+<div class="page-copy">
+  <p>Get a clear read on what’s working — and what isn’t — without running a full research cycle.</p>
+  <p>You’ll receive a structured walkthrough with commentary calling out usability issues, friction points, and quick wins.</p>
+</div>
 
-<section class="entry-content cf">
+<h2 class="consult-heading">Why choose my teardown?</h2>
+<div class="page-copy">
+  <p>Because I’ve spent years teaching people how to design better interfaces. Not just presenting theory — actively critiquing work, improving thinking, and showing designers, developers, and engineers how to make products clearer, simpler, more usable.</p>
+  <p>I’ve taught thousands of students to analyse interfaces, understand users, and make evidence-based design decisions — and that experience means I see issues fast. I’m known for being direct, honest, and uncomfortably clear when something isn’t working. No ego. No sugarcoating. Just improvement.</p>
+  <p><strong>Where others point out what is wrong, I explain why — and what to do next.</strong></p>
+</div>
 
-<p>
-Get a clear read on what's working — and what isn't — without running a full research cycle.
-</p>
-<p>
-You’ll receive a structured walkthrough with commentary calling out usability issues, friction points, and quick wins.
-</p>
-
-<h3>Why Choose My Teardown?</h3>  
-<p>Because I’ve spent years teaching people how to design better interfaces.
-Not just presenting theory — actively critiquing work, improving thinking, and showing designers, developers, and engineers how to make products clearer, simpler, more usable.</p>
-
-<p>I've taught thousands of students to analyse interfaces, understand users, and make evidence-based design decisions — and that experience means I see issues fast. I’m known for being direct, honest, and uncomfortably clear when something isn’t working. No ego. No sugarcoating. Just improvement.</p>
-
-<p><strong>Where others point out what is wrong, I explain why — and what to do next.</strong></p>
-
-
-
-<section class="teardown-options">
-
-  <div class="option-card">
+<h2 class="consult-heading">Choose your teardown</h2>
+<div class="service-cards">
+  <section class="service-card price-card">
     <h3>Express Service</h3>
     <ul>
       <li>15–30 min screen-recorded teardown</li>
@@ -43,10 +38,10 @@ Not just presenting theory — actively critiquing work, improving thinking, and
       <li>Delivered in 3–5 days</li>
     </ul>
     <p class="price">£150</p>
-    {% include email.html label="Book Video Teardown" class="cta-btn cta-primary" %}
-  </div>
+    {% include email.html label="Book Video Teardown" class="consult-button consult-button-primary" %}
+  </section>
 
-  <div class="option-card">
+  <section class="service-card price-card">
     <h3>Video + Written Report</h3>
     <ul>
       <li>Everything in the Express Service</li>
@@ -55,13 +50,19 @@ Not just presenting theory — actively critiquing work, improving thinking, and
       <li>Optional accessibility notes</li>
     </ul>
     <p class="price">£300</p>
-    {% include email.html label="Book Video Teardown + Report" class="cta-btn cta-secondary" %}
+    {% include email.html label="Book Video Teardown + Report" class="consult-button" %}
+  </section>
+</div>
 
+<section class="consult-contact">
+  <svg class="consult-handshake" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v15H4zM4 10.5h16M8 3v5M16 3v5"/></svg>
+  <div class="consult-contact-copy">
+    <h2>Not sure which option fits?</h2>
+    <p>Book a free 30-minute intro call.</p>
   </div>
-
+  <div class="consult-actions">
+    <a class="consult-button consult-button-primary" href="https://calendly.com/gorman-benjamin/30min"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v15H4zM4 10.5h16M8 3v5M16 3v5"/></svg>Book a call</a>
+  </div>
 </section>
 
-<p>Not sure which option fits? Book a <a href="https://calendly.com/gorman-benjamin/30min">free 30-minute intro call</a>.</p>
-
-</section>
 </article>

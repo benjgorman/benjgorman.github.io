@@ -1,5 +1,8 @@
 /* "Behind the Frogs": an illustrated-notebook feature. Deliberately departs from the site's usual look; everything is scoped to .frog-post. */
 html:has(.frog-post) { overflow-x: hidden; }
+// The theme's .wrap is a fixed 760px inside a 730px box (15px padding each side), which leaves this
+// article's parent 15px off-centre; the full-bleed maths below assumes the parent is centred on the viewport.
+#inner-content:has(.frog-post) { width: auto; margin: 0; }
 .frog-post {
   --fp-hand: #{unquote('Kalam, "Marker Felt", "Comic Sans MS", cursive')};
   --fp-bg: #{unquote('#e7f0fb')}; --fp-bg-deep: #{unquote('#d2e3f7')}; --fp-paper: #{unquote('#fbf6e6')}; --fp-ink: #{unquote('#2e3a4d')}; --fp-pencil: #{unquote('#55627a')};

@@ -11,7 +11,9 @@ description: "Benjamin Gorman's research on accessibility and human-computer int
         <h1>{{ page.tagline }}</h1>
       </header>
 
-      {% assign groups = site.publications | group_by: "category" | sort: "name" %}
+      {% comment %}Most important first. A new category must be added here to be listed.{% endcomment %}
+      {% assign order = "Full Conference Paper|Short Paper|Workshop|Article|Thesis|Conference Proceedings" | split: "|" %}
+      {% assign by_category = site.publications | group_by: "category" %}
       <section>
         <h2 class="consult-heading">Selected publications</h2>
         {% assign selected = site.publications | where_exp: "item", "item.selected" | sort: "selected" %}
@@ -28,18 +30,18 @@ description: "Benjamin Gorman's research on accessibility and human-computer int
       </section>
 
       <nav class="paper-jump" aria-label="Publication types">
-        {% for group in groups %}
+        {% for name in order %}{% assign group = by_category | where: "name", name | first %}
           <a href="#{{ group.name | slugify }}">{{ group.name }} <span>{{ group.items.size }}</span></a>
         {% endfor %}
       </nav>
 
       <section>
-        {% for group in groups %}
+        {% for name in order %}{% assign group = by_category | where: "name", name | first %}
           <h2 class="consult-heading" id="{{ group.name | slugify }}">{{ group.name }}</h2>
           <ul class="paper-list">
             {% assign sorted_items = group.items | sort: "year-published" | reverse %}
             {% for item in sorted_items %}
-              <li class="paper">
+              <li class="paper{% if group.name == 'Thesis' %} paper-thesis{% endif %}">
                 {% include paper_cover.html paper=item %}
                 <div>
                   <span class="paper-venue">{{ item.short-venue }}</span>

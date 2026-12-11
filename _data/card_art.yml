@@ -1,0 +1,16 @@
+# How each project card's picture is shown, keyed by the card's link.
+# tint: float the picture on a coloured background (pink, purple, blue, green, teal, coral).
+# fit: contain keeps the whole picture. phones: show two phone screens instead.
+# photos: show these square pictures from images/thumbs as a pair of polaroids.
+# position: which part of the picture to keep when it is cropped.
+# A card not listed here, or with no tint, fills the frame.
+"/projects/xr-subtitle-suite": { tint: blue, position: left }
+"/projects/scottish-chatbot": { tint: teal, position: left bottom }
+"/projects/cluedo-mysterycalls": { tint: purple }
+"/projects/emoji-accessibility": { tint: pink }
+"/projects/mirrormirror": { tint: purple, phones: [mm-video, mm-words] }
+"/projects/speechreading-acqusition-tools": { tint: green, fit: contain }
+"/projects/dundee-uni-surf-club": { tint: blue, fit: contain }
+"/projects/thesis-images": { tint: coral, fit: contain }
+"/talks": { tint: blue, photos: [ai-fellowship, speaking] }
+"/teaching": { tint: coral }

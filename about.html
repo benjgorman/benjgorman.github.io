@@ -2,60 +2,40 @@
 layout: default
 title: About
 description: "Benjamin Gorman is a researcher, developer, educator and academic leader in computer science, working on accessibility and human-computer interaction."
-tagline: About me.
-second-tagline: Researcher, educator, developer and creative technologist.
+tagline: Researcher, educator, developer and creative technologist.
 ---
-<article class="page-article">
-  <header class="article-header">
-    <h1 class="headline">{{ page.tagline }}</h1>
-    <p class="text-center"><strong>{{ page.second-tagline }}</strong></p>
-  </header>
+<article class="consult about">
 
+<header class="consult-hero about-hero">
+  <div>
+    <p class="consult-kicker">About me.</p>
+    <h1>{{ page.tagline }}</h1>
+    <p class="consult-intro">I’m a Principal Academic at <a href="https://www.bournemouth.ac.uk/">Bournemouth University</a>, with a BSc and PhD from the <a href="https://www.dundee.ac.uk/">University of Dundee</a>.</p>
+    <p>I help people learn to build things (ideally things that work, eventually even on someone else’s machine).</p>
+    <p>I’m particularly interested in how we develop <em>taste, judgement and technical discernment</em> in an age of AI-accelerated creation.</p>
+  </div>
+  <img class="about-photo" src="/assets/images/Ben2025.jpeg" alt="A portrait of Benjamin Gorman wearing a dark shirt.">
+</header>
 
-  <section class="entry-content cf" itemprop="articleBody">
-
-  <p>
-  <img class="avatar" src="/assets/images/Ben2025.jpeg" alt="A portrait image of Benjamin Gorman wearing a plaid shirt.">
-<p>
-I’m a Principal Academic at <a href="https://www.bournemouth.ac.uk/">Bournemouth University</a>, with a BSc and PhD from the <a href="https://www.dundee.ac.uk/">University of Dundee</a>.
-</p>
-
-<p>
-I help people learn to build things (ideally things that work, eventually even on someone else’s machine).
-</p>
-
-<p>
-I’m particularly interested in how we develop <em>taste, judgement and technical discernment</em> in an age of AI-accelerated creation.
-</p>
-
-<ul class="roles">
-  <li><strong>Researcher.</strong> Accessibility and human-computer interaction, explained in my <a href="/publications">publications</a>.</li>
-  <li><strong>Developer.</strong> Apps, prototypes and experiments among the <a href="/projects">things I’ve built</a>.</li>
-  <li><strong>Educator.</strong> A decade of teaching people to build better software.</li>
-  <li><strong>Academic leader.</strong> Curriculum development, partnerships and educational change.</li>
-</ul>
-
-<ul class="cta-bar">
-  <li>
-  {% include email.html label="Get in touch" class="cta-btn cta-primary" %}</li>
-  <li><a href="/assets/files/BGorman_CV.pdf" class="cta-btn cta-secondary">Download my CV</a></li>
-</ul>
-
-<p>For academic matters, you can reach me at {% include email.html name="bgorman" domain="bournemouth.ac" end="uk" %}.</p>
-
-<div class="link-cards">
-  <a class="option-card link-card" href="/teaching">
-    <svg class="link-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5M22 9v6"/></svg>
-    <h3>Teaching &amp; education</h3>
-    <p>My approach to teaching computer science and preparing future software engineers.</p>
-    <span class="link-card-cta">Explore my teaching <span aria-hidden="true">→</span></span>
-  </a>
-  <a class="option-card link-card" href="/talks">
-    <svg class="link-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg>
-    <h3>Talks &amp; appearances</h3>
-    <p>Invited talks, conference presentations and media appearances.</p>
-    <span class="link-card-cta">Explore my talks <span aria-hidden="true">→</span></span>
-  </a>
-</div>
+<section class="consult-contact">
+  <svg class="consult-handshake" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+  <div class="consult-contact-copy">
+    <h2>Say hello.</h2>
+    <p>Get in touch about research, collaborations, consultancy or talks.</p>
+    <p class="consult-email">For academic matters, you can reach me at {% include email.html name="bgorman" domain="bournemouth.ac" end="uk" %}.</p>
+  </div>
+  <div class="consult-actions">
+    {% include email.html label="Get in touch" class="consult-button consult-button-primary mail-button" %}
+    <a class="consult-button" href="/assets/files/BGorman_CV.pdf">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download my CV</a>
+  </div>
 </section>
+
+<h2 class="consult-heading">Teaching and speaking</h2>
+
+<div class="service-cards">
+  {% include work_card.html url="/teaching" image="/assets/images/thumbs/teaching.webp" title="Teaching and leadership" text="A decade of teaching people to build better software, plus curriculum development, partnerships and educational change." %}
+  {% include work_card.html url="/talks" image="/assets/images/thumbs/speaking.webp" title="Talks and appearances" text="Invited talks, conference presentations and media appearances." %}
+</div>
+
 </article>

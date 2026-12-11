@@ -1,0 +1,19 @@
+{%- assign art = site.data.card_art[include.url] -%}
+<a class="service-card work-card" href="{{ include.url }}">
+  <span class="service-art{% if art.tint %} art-tint tint-{{ art.tint }}{% endif %}{% if art.phones %} art-phones{% endif %}{% if art.photos %} art-pair{% endif %}{% if art.fit == "contain" %} art-contain{% endif %}">
+    {% if art.phones %}
+      {% for phone in art.phones %}<img src="/assets/images/collage/{{ phone }}.webp" alt="" loading="lazy">{% endfor %}
+    {% elsif art.photos %}
+      {% for photo in art.photos %}<img src="/assets/images/thumbs/{{ photo }}.webp" alt="" loading="lazy">{% endfor %}
+    {% else %}
+      <img src="{{ include.image }}" alt="" style="object-position: {{ art.position | default: 'center' }}" loading="lazy">
+    {% endif %}
+  </span>
+  <span class="service-copy">
+    <h3>{{ include.title }}</h3>
+    <span class="work-card-foot">
+      <span class="work-card-text">{{ include.text }}</span>
+      <span class="work-card-arrow" aria-hidden="true">→</span>
+    </span>
+  </span>
+</a>

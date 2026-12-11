@@ -1,47 +1,79 @@
 ---
 layout: default
 title: Projects
-tagline: Things I've built.
-description: "Research, software, experiments and ideas brought to life by Benjamin Gorman."
+tagline: Accessible apps, AI prototypes and research tools.
+description: "Projects by Benjamin Gorman: speechreading and hearing tools, subtitle and media prototypes, apps built with AI, and design work."
+# The kinds of work, in the order shown. A project not listed here appears under "More".
+groups:
+  - id: apps
+    title: "Apps and AI prototypes"
+    blurb: "Mobile and web apps I design and build, including AI voice and chat experiences and apps made with AI-assisted development."
+    projects: ["/three-frogs/", "/projects/cluedo-mysterycalls", "/projects/scottish-chatbot"]
+  - id: media
+    title: "Subtitles, media and emoji"
+    blurb: "Prototypes and studies that make video and online messages work better for the people watching and reading them."
+    projects: ["/projects/xr-subtitle-suite", "/projects/adaptive-subtitles", "/projects/emoji-accessibility"]
+  - id: hearing
+    title: "Speechreading and hearing"
+    blurb: "Assistive technology for people with hearing loss, from a design framework to mobile apps and wearables."
+    projects: ["/projects/mirrormirror", "/projects/phonemeviz", "/projects/contextcueview", "/projects/speechreading-acqusition-tools", "/projects/visaural"]
+  - id: design
+    title: "Design and illustration"
+    blurb: "Logos, diagrams and other visual work."
+    projects: ["/projects/dundee-uni-surf-club", "/projects/thesis-images"]
+# Cards for work that isn't an entry in _projects.
+extra:
+  - url: "/three-frogs/"
+    title: "Three Frogs"
+    image: "/assets/images/thumbs/feature-graphic.webp"
+    text: "A playful task app built with AI-assisted development."
 ---
+<article class="consult projects">
 
-{% assign sorted_projects = site.projects | sort: "date" | reverse %}
-{% assign featured_projects = site.projects | where_exp: "item", "item.featured" | sort: "featured" %}
+<header class="projects-hero">
+  <p class="consult-kicker">{{ page.title }}</p>
+  <h1>{{ page.tagline }}</h1>
+  <p class="consult-intro">I make things that help people see, hear, read and get things done: assistive technology, subtitle tools, AI-powered apps and the research behind them.</p>
+</header>
 
-<article>
-  <section class="entry-content cf" itemprop="articleBody">
-    <article>
-
-      <header class="article-header">
-        <h2>{{ page.title }}</h2>
-        <h1 class="headline">{{ page.tagline }}</h1>
-        <p class="text-center">A collection of research, software, experiments and ideas brought to life.</p>
-      </header>
-
-      <hr>
-
-      <h2>Featured</h2>
-      <div class="row wrap px-2">
-        {% for item in featured_projects %}
-          {% include project_card.html %}
-        {% endfor %}
-      </div>
-
-      {% comment %}Each pair is a heading and the category used in the project's front matter. Featured projects aren't listed twice.{% endcomment %}
-      {% assign sections = "Research|Research Projects;Applications and experiments|Personal Projects;PhD research|PhD Research Projects;Creative work|Art" | split: ";" %}
-      {% for section in sections %}
-        {% assign parts = section | split: "|" %}
-        <hr>
-        <h2>{{ parts[0] }}</h2>
-        <div class="row wrap px-2">
-          {% for item in sorted_projects %}
-            {% if item.category == parts[1] and item.featured == nil %}
-              {% include project_card.html %}
-            {% endif %}
-          {% endfor %}
-        </div>
+{% assign listed = "" %}
+{% for group in page.groups %}
+  <section id="{{ group.id }}">
+    <h2 class="consult-heading">{{ group.title }}</h2>
+    <p class="projects-blurb">{{ group.blurb }}</p>
+    <div class="service-cards work-grid">
+      {% for url in group.projects %}
+        {% assign listed = listed | append: url | append: " " %}
+        {% assign item = site.projects | where: "url", url | first %}
+        {% if item %}
+          {% assign image = item.card_image | default: item.image %}
+          {% assign text = item.home_excerpt | default: item.excerpt | strip_html %}
+          {% include work_card.html url=item.url title=item.title image=image text=text %}
+        {% else %}
+          {% assign card = page.extra | where: "url", url | first %}
+          {% if card %}{% include work_card.html url=card.url title=card.title image=card.image text=card.text %}{% endif %}
+        {% endif %}
       {% endfor %}
-
-    </article>
+    </div>
   </section>
+{% endfor %}
+
+{% assign shown = listed | split: " " %}
+{% capture more %}
+  {% for item in site.projects %}
+    {% unless shown contains item.url %}
+      {% assign image = item.card_image | default: item.image %}
+      {% assign text = item.excerpt | strip_html %}
+      {% include work_card.html url=item.url title=item.title image=image text=text %}
+    {% endunless %}
+  {% endfor %}
+{% endcapture %}
+{% assign check = more | strip %}
+{% if check != "" %}
+  <section>
+    <h2 class="consult-heading">More</h2>
+    <div class="service-cards work-grid">{{ more }}</div>
+  </section>
+{% endif %}
+
 </article>

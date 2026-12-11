@@ -8,4 +8,5 @@ venue: "ACM SIGACCESS Accessibility and Computing, Issue 139"
 link: "https://dl.acm.org/doi/10.1145/3773967.3773978"
 short-venue: "SIGACCESS 2025"
 doodle: "💷"
+thumb: "/assets/images/publications/fintech-agenda.jpg"
 ---

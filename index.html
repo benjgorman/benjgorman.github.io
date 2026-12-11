@@ -44,7 +44,7 @@ title: Home
     </article>
 
     <h2>Recent Projects</h2>
-    <div class="row wrap">
+    <div class="link-cards link-cards-three">
       {% assign projects = site.projects | sort: 'date' | reverse %}
       {% for item in projects limit:3 %}
         {% include project_card.html home=true %}

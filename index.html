@@ -1,64 +1,72 @@
 ---
 layout: default
 title: Home
+# The three project cards, in order. Listed here so a card can point at any page.
+projects:
+  - title: "XR Subtitle Suite"
+    url: "/projects/xr-subtitle-suite"
+    image: "/assets/images/thumbs/xr-network-thumb.webp"
+    text: "Turning subtitle data into tools for virtual production."
+  - title: "Scottish Pal Chatbot"
+    url: "/projects/scottish-chatbot"
+    image: "/assets/images/thumbs/scottish-pal-thumb.webp"
+    text: "A characterful chatbot built as a teaching demo."
+  - title: "Three Frogs"
+    url: "/three-frogs/"
+    image: "/assets/images/thumbs/feature-graphic.webp"
+    text: "A playful task app built with AI-assisted development."
 ---
-<article>
-  <header class="article-header">
-    <h3 class="page-title">Hello.</h3>
-  </header>
+<article class="consult home">
 
-  <section class="entry-content cf" itemprop="articleBody">
-
-    {% include coin.html %}
-
-    <article>
-      <h1 class="headline">My name is Ben.</h1>
-
-      <p>
-        I'm a researcher, educator and developer interested in how people interact with technology.
-      </p>
-      <p>
-        I'm a Principal Academic in Computer Science at <a href="http://bournemouth.ac.uk" title="Bournemouth University">Bournemouth University</a>, specialising in accessibility, human-computer interaction and software engineering.
-      </p>
-      <p>
-        I enjoy building things, experimenting with emerging technologies and exploring how AI is changing software development.
-      </p>
-      <p>
-        I like making technology useful, accessible and, whenever possible, a little more fun.
-      </p>
-      <p class="media-jump">
-        Looking for expert comment? <a href="#media">Media &amp; commentary <span aria-hidden="true">↓</span></a>
-      </p>
-    </article>
-
-    <hr>
-
-    <article>
-      <h3 class="page-title">
-        Interested in working together?
-      </h3>
-      <p>
-        I'm open to collaborations, freelance projects and consultancy. If you've got something in mind, drop me an email at
-        {% include email.html %}.
-      </p>
-    </article>
-
-    <h2>Recent Projects</h2>
-    <div class="link-cards link-cards-three">
-      {% assign projects = site.projects | sort: 'date' | reverse %}
-      {% for item in projects limit:3 %}
-        {% include project_card.html home=true %}
-      {% endfor %}
+<header class="consult-hero home-hero">
+  <div>
+    <p class="consult-kicker">Hello, I’m Ben.</p>
+    <h1>Making technology <br>useful, accessible <br>and a little more fun.</h1>
+    <p class="consult-intro">I’m a researcher, educator and developer exploring how people interact with technology.</p>
+    <p class="home-role">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11.5V17c3.5 2.7 8.500 2.7 12 0v-5.500M22 9v6"/></svg>
+      <span>Principal Academic in Computer Science · <a href="http://bournemouth.ac.uk">Bournemouth University</a></span>
+    </p>
+    <div class="home-actions">
+      <a class="consult-button consult-button-primary" href="/projects"><span aria-hidden="true">→</span> Explore my work</a>
+      {% include email.html label="Get in touch" class="consult-button mail-button" %}
     </div>
+  </div>
+  <div class="home-photo">
+    {% include coin.html %}
+  </div>
+</header>
 
-    <h2 id="media">Media &amp; expert commentary</h2>
-    <p>
-      Available for media interviews and expert commentary on AI, higher education, consumer technology, accessibility and human–computer interaction.
-    </p>
-    <p>
-      {% include email.html label="Media enquiries →" class="media-enquiries" %}
-    </p>
-    <div class="link-cards link-cards-three media-cards">
+<div class="home-section-title">
+  <h2 class="consult-heading">Recent Projects</h2>
+  <a href="/projects">View all projects <span aria-hidden="true">→</span></a>
+</div>
+
+<div class="link-cards link-cards-three media-cards">
+  {% for item in page.projects %}
+    <a class="option-card link-card home-project" href="{{ item.url }}">
+      <span class="link-card-image"><img src="{{ item.image }}" alt="" loading="lazy"></span>
+      <h3>{{ item.title }}</h3>
+      <span class="home-project-foot">
+        <span>{{ item.text }}</span>
+        <span class="home-project-arrow" aria-hidden="true">→</span>
+      </span>
+    </a>
+  {% endfor %}
+</div>
+
+<section class="consult-contact" id="media">
+  <svg class="consult-handshake" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4l3 .5L16 19V5L6 9.500zM7 15l1.500 5h2.500l-1-4.200M19 8l2-1.500M19.500 12H22M19 16l2 1.500"/></svg>
+  <div class="consult-contact-copy">
+    <h2>Media &amp; expert commentary</h2>
+    <p>Available for interviews and expert commentary on AI, higher education, consumer technology, accessibility and human-computer interaction.</p>
+  </div>
+  <div class="consult-actions">
+    {% include email.html label="Media enquiries" class="consult-button mail-button" %}
+  </div>
+</section>
+
+<div class="link-cards link-cards-three media-cards">
       {% assign all = site.data.appearances.media | concat: site.data.appearances.talks %}
       {% assign picks = all | where: "home", true | sort: "date" | reverse %}
       {% for item in picks %}
@@ -66,5 +74,4 @@ title: Home
       {% endfor %}
     </div>
 
-  </section>
 </article>

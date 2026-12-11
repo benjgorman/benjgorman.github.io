@@ -1,0 +1,30 @@
+<section class="emoji-demo" id="emoji-demo" aria-labelledby="emoji-demo-title" hidden>
+<h2 id="emoji-demo-title">Hear what a screen reader hears</h2>
+<p>You see a picture. A screen reader says its name, every time. Pick a message, press play, then try the better version.</p>
+<fieldset class="demo-choice">
+<legend>Message</legend>
+<label><input type="radio" name="demo-message" value="laugh" checked><span>So funny</span></label>
+<label><input type="radio" name="demo-message" value="sun"><span>The weather</span></label>
+</fieldset>
+<fieldset class="demo-choice">
+<legend>Version</legend>
+<label><input type="radio" name="demo-version" value="before" checked><span>As sent</span></label>
+<label><input type="radio" name="demo-version" value="after"><span>Better</span></label>
+</fieldset>
+<div class="demo-panels">
+<div class="demo-panel">
+<h3>What you see</h3>
+<p class="demo-bubble" id="demo-seen"></p>
+</div>
+<div class="demo-panel">
+<h3>What a screen reader says</h3>
+<p class="demo-said" id="demo-said"></p>
+</div>
+</div>
+<div class="demo-actions">
+<button type="button" class="consult-button consult-button-primary" id="demo-play">Play it</button>
+<p id="demo-count" role="status"></p>
+</div>
+<p class="demo-small">A simulation using your browser’s voice. Real screen readers differ, and some group repeated emoji.</p>
+</section>
+<script src="/assets/js/emoji-demo.js?v={{ site.time | date: '%s' }}" defer></script>

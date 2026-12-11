@@ -1,0 +1,22 @@
+# Photographs behind the portrait on the About page, shown in this order, then back to the headshot.
+# Put files in assets/images/portal/. Square-ish works best, with the subject near the middle:
+# the porthole crops to a circle and trims the edges a little.
+#
+#   src:     path to the photo (required)
+#   alt:     what is in it, for screen readers (required)
+#   caption: optional handwritten line shown under the portrait while the photo is up
+- src: /assets/images/portal/snowboard.webp
+  alt: Ben in a helmet and goggles beside a green snowboard, with snow-covered pine trees behind.
+  caption: Sometimes sliding.
+- src: /assets/images/portal/bridge.webp
+  alt: A selfie of Ben winking on the walkway of the Golden Gate Bridge.
+  caption: Sometimes running.
+- src: /assets/images/portal/mountains.webp
+  alt: Ben, in a backwards cap, looking out at a rocky mountain ridge.
+  caption: Sometimes hiking.
+- src: /assets/images/portal/beach.webp
+  alt: A selfie of Ben on a sandy beach, with palm trees, a mountain and a faint rainbow behind.
+  caption: Sometimes posing.
+- src: /assets/images/portal/surf.webp
+  alt: Ben, in an orange rash vest, surfing a green wave at a wave pool.
+  caption: Sometimes surfing.

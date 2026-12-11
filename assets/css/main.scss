@@ -841,11 +841,54 @@ ABOUT
 .about .work-card .art-pair img { width: 43%; height: auto; }
 .about .work-card .art-pair img:first-child { left: 28%; top: 47%; transform: translate(-50%, -50%) rotate(-6deg); }
 .about .work-card .art-pair img:last-child { left: 72%; top: 53%; transform: translate(-50%, -50%) rotate(5deg); }
-.about-photo { width: 100%; max-width: 270px; margin: 0 auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+.about-portrait { position: relative; align-self: center; }
+.portal { position: relative; display: block; width: 100%; max-width: 270px; aspect-ratio: 1; margin: 0 auto; padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+.portal:focus:not(:focus-visible) { outline: none; }
+.portal:focus-visible { outline: 3px solid $main-blue; outline-offset: 8px; }
+.portal-hole, .portal-view, .portal-rim, .portal-window, .portal-shock { position: absolute; top: 0; right: 0; bottom: 0; left: 0; display: block; border-radius: 50%; }
+.portal-depth { display: block; width: 100%; height: 100%; }
+.portal-window { overflow: hidden; isolation: isolate; }
+.portal img { display: block; width: 100%; height: 100%; max-width: none; margin: 0; object-fit: cover; }
+
+/* The wormhole: dark at its heart, fading out to nothing so the page shows through. */
+.portal-hole { overflow: hidden; background: radial-gradient(circle closest-side, rgba(4, 21, 48, .92) 0, rgba(8, 42, 84, .6) 28%, rgba(31, 85, 150, .24) 62%, rgba(63, 128, 208, .08) 84%, rgba(63, 128, 208, 0) 100%); transform: scale(0); }
+// Three arms once every 1.2s is 2.5 passes a second: keep it under the three-flash limit.
+.portal-hole::before { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; border-radius: 50%; background: url("/assets/images/portal/swirl.svg") center / 100% 100%; opacity: .75; -webkit-mask: radial-gradient(circle closest-side, transparent 4%, #000 34%, rgba(0, 0, 0, .55) 68%, transparent 98%); mask: radial-gradient(circle closest-side, transparent 4%, #000 34%, rgba(0, 0, 0, .55) 68%, transparent 98%); animation: portal-spin 1.2s linear infinite; }
+.portal-shock { border: 3px solid $main-blue; opacity: 0; pointer-events: none; }
+
+/* Somewhere else: a porthole with the coin's beaded blue rim, and a view set back behind it. */
+.portal-rim { display: none; background: conic-gradient(#1f5596, $main-blue, #6ea3e4, $main-blue, #1f5596, $main-blue, #6ea3e4, $main-blue, #1f5596); box-shadow: 0 8px 22px rgba(30, 60, 120, .28); }
+.portal-rim::after { content: ""; position: absolute; top: 3px; right: 3px; bottom: 3px; left: 3px; border: 3px dotted #e3f0ff; border-radius: inherit; }
+.is-away .portal-rim { display: block; animation: portal-settle 4s cubic-bezier(.2, .6, .3, 1); }
+.is-away .portal-window { top: 11px; right: 11px; bottom: 11px; left: 11px; background: #041530; animation: portal-wobble 4s ease-out; }
+.is-away .portal-window::after { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; border-radius: inherit; box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 6px rgba(8, 42, 84, .55), inset 0 12px 20px 4px rgba(8, 42, 84, .45); }
+.is-away .portal-depth { transform: translate(calc(var(--lean-x, 0) * -22px), calc(var(--lean-y, 0) * -22px)); transition: transform .25s ease-out; }
+.is-away .portal img { transform: scale(1.14); animation: portal-drift 4s ease-out; }
+
+/* Arrival motion plays once and comes to rest within a few seconds. */
+@keyframes portal-spin { to { transform: rotate(360deg); } }
+@keyframes portal-settle { from { transform: rotate(-45deg); } to { transform: none; } }
+@keyframes portal-wobble {
+  0%, 100% { border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; }
+  25% { border-radius: 48% 52% 49% 51% / 51% 48% 52% 49%; }
+  55% { border-radius: 51% 49% 51% 49% / 49% 51% 49% 51%; }
+}
+@keyframes portal-drift { from { transform: scale(1.2) translate(-1.5%, 1%); } to { transform: scale(1.14); } }
+
+/* Sit a little lower than by the coin, to clear the porthole's rim and shadow. */
+.about-portrait .coin-note { margin-top: 4px; }
+/* A caption can be longer than the usual aside. */
+.coin-note .coin-note-text.is-caption { white-space: normal; }
 
 @media only screen and (max-width: 700px) {
   .about-hero { grid-template-columns: 1fr; }
-  .about-photo { order: -1; max-width: unquote("min(240px, 65%)"); }
+  .about-portrait { order: -1; padding-bottom: 66px; }
+  .portal { max-width: unquote("min(240px, 65%)"); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-away .portal-rim, .is-away .portal-window, .is-away .portal img { animation: none; }
+  .is-away .portal-depth { transform: none; transition: none; }
 }
 
 /*********************

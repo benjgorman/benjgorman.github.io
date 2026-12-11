@@ -1,6 +1,6 @@
 ---
 layout: publication
-category: 'Full Paper'
+category: 'Full Conference Paper'
 title: "Party Face Congratulations! Exploring Design Ideas to Help Sighted Users with Emoji Accessibility when Messaging with Screen Reader Users"
 authors: Carla F Griggio, Benjamin M Gorman, Garreth W Tigwell
 year-published: 2024

@@ -663,6 +663,11 @@ PUBLICATIONS
 .paper-jump a { padding: .25em .9em; border: 2px solid $main-blue; border-radius: 1.5em; font-weight: 600; }
 .paper-jump span { opacity: .65; }
 
+/* The thesis is a much bigger piece of work, so its cover is bigger too. */
+@media only screen and (min-width: 601px) {
+  .paper-list .paper-thesis .paper-cover { flex-basis: 200px; }
+}
+
 @media only screen and (max-width: 600px) {
   .paper-list .paper { gap: 1em; align-items: flex-start; }
   .paper-list .paper-cover { flex-basis: 72px; }

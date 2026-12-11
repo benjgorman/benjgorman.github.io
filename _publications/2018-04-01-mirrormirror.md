@@ -1,6 +1,6 @@
 ---
 layout: publication
-category: 'Full Paper'
+category: 'Full Conference Paper'
 title: "MirrorMirror: A Mobile Application to Improve Speechreading Acquisition"
 authors: "Benjamin M. Gorman and David R. Flatla"
 venue: "CHI '18: Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems"

@@ -1,6 +1,6 @@
 ---
 layout: publication
-category: 'Full Paper'
+category: 'Full Conference Paper'
 title: "A Framework for Speechreading Acquisition Tools"
 authors: "Benjamin M. Gorman and David R. Flatla"
 venue: "CHI '17: Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems"

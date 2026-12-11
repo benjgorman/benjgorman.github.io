@@ -1,6 +1,6 @@
 ---
 layout: publication
-category: 'Full Paper'
+category: 'Full Conference Paper'
 title: "Emoji Accessibility for Visually Impaired People"
 authors: Garreth W. Tigwell, Benjamin M. Gorman, Rachel Menzies
 year-published: 2020

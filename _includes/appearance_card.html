@@ -1,6 +1,6 @@
 {% if include.item.url %}<a class="option-card link-card" href="{{ include.item.url }}">{% else %}<div class="option-card link-card">{% endif %}
-  <span class="link-card-image">
-    {% if include.item.image %}<img src="{{ include.item.image }}" alt="" loading="lazy">{% else %}<span class="paper-blank" aria-hidden="true"><span class="paper-doodle">{% if include.group == "media" %}📰{% else %}🎤{% endif %}</span><span class="paper-lines"></span></span>{% endif %}
+  <span class="link-card-image{% if include.item.quote and include.item.image == nil %} link-card-clipping{% endif %}">
+    {% if include.item.image %}<img src="{{ include.item.image }}" alt="" loading="lazy">{% elsif include.item.quote %}<span class="clipping-topic">{{ include.item.topic }}</span><span class="clipping-quote">“{{ include.item.quote }}”</span><span class="clipping-byline">Ben Gorman, quoted</span>{% else %}<span class="paper-blank" aria-hidden="true"><span class="paper-doodle">{% if include.group == "media" %}📰{% else %}🎤{% endif %}</span><span class="paper-lines"></span></span>{% endif %}
   </span>
   <span class="paper-venue">{{ include.item.venue }}</span>
   <h3>{{ include.item.title | escape }}</h3>

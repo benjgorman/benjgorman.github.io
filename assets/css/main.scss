@@ -24,7 +24,7 @@ html {
 }
 
 body {
-  margin-bottom: 180px; /* Margin bottom by footer height */
+  margin-bottom: 240px; /* Margin bottom by footer height */
 }
 
 
@@ -289,7 +289,7 @@ FOOTERS
   position: absolute;
   bottom: 0;
   width: 100%;
-  height: 180px; /* Set the fixed height of the footer here */
+  height: 240px; /* Set the fixed height of the footer here */
   text-align: center;
   color: #f8f9fa;
   background-color: #EEE;
@@ -333,6 +333,13 @@ FOOTERS
   font-size: 14px;
   font-family: Kreon;
   color: #4A4A4A;
+}
+
+.footer-notice { max-width: 40rem; margin: 0 auto; padding-top: 0; font-size: 12px; color: #666; }
+
+@media only screen and (max-width: 480px) {
+  body { margin-bottom: 300px; }
+  .footer { height: 300px; }
 }
 
 /* line 89, ../scss/breakpoints/_base.scss */
@@ -525,6 +532,8 @@ text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.004);
   color: #4D4D4D;
   -webkit-font-smoothing: antialiased;
 }
+
+.project-thumb-square { aspect-ratio: 1; object-fit: cover; }
 
 .about-header {
   background-color: $main-blue;
@@ -726,6 +735,14 @@ PHOTO COIN
 .link-card .paper-venue { align-self: flex-start; margin-bottom: 1em; }
 .entry-content .link-card p { margin-bottom: 1.2rem; font-family: $font-family-sans-serif; font-weight: 400; }
 .link-card-cta { margin-top: auto; color: $main-blue; font-weight: 600; }
+.media-cards .link-card-image { aspect-ratio: 4 / 3; }
+.media-cards .link-card-image img { object-fit: contain; object-position: center; background: #fff; }
+.link-card-clipping { display: flex; flex-direction: column; justify-content: space-between; gap: .4em; padding: .8rem .9rem; background: #f7f9fb; border-top: 4px solid $main-blue; font-family: $font-family-sans-serif; line-height: 1.25; }
+.clipping-topic { color: #555; font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.clipping-quote { font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; color: #222; text-wrap: balance; }
+.clipping-byline { color: #555; font-size: .75rem; }
+.media-jump { font-size: .9em; }
+.media-enquiries { font-weight: 600; }
 
 @media only screen and (max-width: 600px) {
   .link-cards, .link-cards-three { grid-template-columns: 1fr; }

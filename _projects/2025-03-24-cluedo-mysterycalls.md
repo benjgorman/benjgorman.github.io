@@ -6,6 +6,7 @@ image: "/assets/images/project_images/cluedo-calls-thumb.png"
 card_image: "/assets/images/thumbs/cluedo-calls-thumb.webp"
 thumb_alt: ""
 excerpt: "An AI-driven Cluedo experience built around real phone interrogation, voice-acted suspects, and evidence-based deduction."
+home_excerpt: "Solve a murder by phoning AI-voiced suspects."
 category: "Personal Projects"
 description: "A modern reinterpretation of Cluedo built during BU C&I Research Week. Players interrogate suspects via Bland.AI voice calls, review evidence, and solve a timed murder mystery — demonstrating rapid prototyping with AI code assistance."
 featured: 3

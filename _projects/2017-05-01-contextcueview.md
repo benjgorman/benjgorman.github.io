@@ -14,5 +14,6 @@ ContextCueView would gather contextual data (e.g., GPS, date/time) to anticipate
 ContextCueView could run on a mobile device and operate like a ‘contextual phrase book’, but it is also well-suited for a glanceable display."
 associated-publications:
   framework-thesis: "A Framework for Speechreading Acquisition Tools (Thesis)"
+hero: "/assets/images/project_images/ContextCue.png"
 ---
-![ContextCueView](/assets/images/project_images/ContextCue.png)
+

@@ -1,0 +1,7 @@
+# The "pile of work" beside the consultancy headline. Later items sit on top.
+# x, y: position as a % of the banner. w: width as a %. r: tilt in degrees.
+- { image: mm-video, style: phone, x: 8, y: 3, w: 26, r: -8, url: "/projects/mirrormirror", alt: "MirrorMirror, a speechreading practice app, showing a video of a speaker" }
+- { image: xr, x: 33, y: 1, w: 48, r: -2, url: "/projects/xr-subtitle-suite", alt: "XR Subtitle Suite turning video and subtitles into comic-style pages" }
+- { image: frogs, x: 5, y: 57, w: 33, r: -6, url: "/three-frogs/", alt: "Three Frogs, a to-do app" }
+- { image: chatbot, x: 39, y: 47, w: 29, r: 3, url: "/projects/scottish-chatbot", alt: "The Scottish Pal chatbot web app" }
+- { image: emoji, x: 68, y: 24, w: 30, r: 6, url: "/projects/emoji-accessibility", alt: "Tweets full of emoji, from research on screen reader users" }

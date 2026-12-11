@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% if page.doodles %}{% include doodles.html %}{% endif %}
 <article class="project{% if page.article_class %} {{ page.article_class }}{% endif %}">
   <header class="project-header">
     <p class="project-kicker"><a href="/notebook">Notebook</a> <span aria-hidden="true">/</span> {{ page.date | date_to_string }}</p>

@@ -675,8 +675,9 @@ $pale-blue: #eaf2ff;
 .consult-button, .consult-button:visited, .consult-button:hover, .consult-button:active { display: flex; align-items: center; gap: .6em; white-space: nowrap; padding: .6em 1em; border: 2px solid $bright-blue; border-radius: 10px; background: #fff; color: $bright-blue; text-shadow: none; }
 .consult-button:hover { text-decoration: none; background: $pale-blue; color: $bright-blue; }
 .consult-button svg { width: 24px; height: 24px; }
-.consult-button-primary, .consult-button-primary:visited, .consult-button-primary:active { background: $bright-blue; border-color: $bright-blue; color: #fff; }
-.consult-button-primary:hover { background: darken($main-blue, 12%); border-color: darken($main-blue, 12%); color: #fff; }
+// Doubled class so the site-wide a:visited:hover and a:focus colours can't turn the label blue on blue.
+.consult-button.consult-button-primary { &, &:visited, &:focus, &:active { background: $bright-blue; border-color: $bright-blue; color: #fff; text-shadow: none; } }
+.consult-button.consult-button-primary:hover { background: darken($main-blue, 12%); border-color: darken($main-blue, 12%); color: #fff; }
 
 @media only screen and (max-width: 700px) {
   .consult-hero { grid-template-columns: 1fr; }

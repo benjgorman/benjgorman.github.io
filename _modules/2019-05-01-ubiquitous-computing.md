@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Ubiquitous Computing"
 layout: project
 image: "/assets/images/teaching_images/ubicomp.png"

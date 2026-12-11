@@ -3,7 +3,7 @@
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="utf-8">
-    
+
     <link rel="stylesheet" href="{{ "/assets/css/main.css" | relative_url }}?v={{ site.time | date: '%s' }}">
     <link rel="shortcut icon" type="image/png" href="/favicon.png">
     {% include analytics.html %}
@@ -13,17 +13,15 @@
     {% include navbar.html %}
     <div id="content" class="container">
       <div id="inner-content" class="wrap cf">
-          <div id="main" role="main">
-            {{ content}}
-            </div>
-          </div>
+        <div id="main" role="main">
+          {{ content }}
+        </div>
       </div>
-
-    </body>
-    {% include footer.html %}
-    <div class="push"></div>
     </div>
-  <script>
-  	var nav = responsiveNav(".nav-collapse");
-  </script>
+    {% include footer.html %}
+    {% include consent.html %}
+    <script>
+      var nav = responsiveNav(".nav-collapse");
+    </script>
+  </body>
 </html>

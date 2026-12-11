@@ -4,20 +4,16 @@ title: Publications
 tagline: Research and publications.
 description: "Benjamin Gorman's research on accessibility and human-computer interaction, with selected papers explained in plain English and a full list of publications."
 ---
-<article>
-  <section class="entry-content cf" itemprop="articleBody">
-    <article>
+<article class="consult publications">
 
-      <header class="article-header">
-        <h2>{{ page.title }}</h2>
-        <h1 class="headline">{{ page.tagline }}</h1>
-        <p class="byline vcard">
-        </p>
+      <header class="publications-hero">
+        <p class="consult-kicker">{{ page.title }}.</p>
+        <h1>{{ page.tagline }}</h1>
       </header>
-      <hr>
+
       {% assign groups = site.publications | group_by: "category" | sort: "name" %}
       <section>
-        <h2>Selected publications</h2>
+        <h2 class="consult-heading">Selected publications</h2>
         {% assign selected = site.publications | where_exp: "item", "item.selected" | sort: "selected" %}
         <ul class="paper-picks">
           {% for item in selected %}
@@ -30,7 +26,6 @@ description: "Benjamin Gorman's research on accessibility and human-computer int
           {% endfor %}
         </ul>
       </section>
-      <hr>
 
       <nav class="paper-jump" aria-label="Publication types">
         {% for group in groups %}
@@ -40,7 +35,7 @@ description: "Benjamin Gorman's research on accessibility and human-computer int
 
       <section>
         {% for group in groups %}
-          <h2 id="{{ group.name | slugify }}">{{ group.name }}</h2>
+          <h2 class="consult-heading" id="{{ group.name | slugify }}">{{ group.name }}</h2>
           <ul class="paper-list">
             {% assign sorted_items = group.items | sort: "year-published" | reverse %}
             {% for item in sorted_items %}
@@ -54,17 +49,14 @@ description: "Benjamin Gorman's research on accessibility and human-computer int
               </li>
             {% endfor %}
           </ul>
-          <hr>
-        {% endfor %}
+            {% endfor %}
     </section>
     <section>
-    <h2>Posters</h2>
+    <h2 class="consult-heading">Posters</h2>
     <div class="row wrap px-2">
     {% for poster in site.posters reversed %}
           {% include poster_card.html %}
       {% endfor %}
     </div>
     </section>
-    <hr>
-  </section>
 </article>

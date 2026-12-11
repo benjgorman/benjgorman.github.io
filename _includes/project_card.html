@@ -2,9 +2,9 @@
 <a href="{{ item.url }}">
 <div class="card project-card h-100">
   <h3 class="card-header align-middle">{{ item.title }}</h3>
-  <img class="card-img-top" src="{{ item.card_image | default: item.image }}" alt="{{ item.thumb_alt }}" loading="lazy" decoding="async">
+  <img class="card-img-top{% if include.home %} project-thumb-square{% endif %}"{% if include.home and item.thumb_position %} style="object-position: {{ item.thumb_position }}"{% endif %} src="{{ item.card_image | default: item.image }}" alt="{{ item.thumb_alt }}" loading="lazy" decoding="async">
   <div class="card-body mx-2 p-0">
-    <p class="card-text">{{ item.excerpt }}</p>
+    <p class="card-text">{% if include.home %}{{ item.home_excerpt | default: item.excerpt }}{% else %}{{ item.excerpt }}{% endif %}</p>
   </div>
   <div class="card-footer">
     <div class="icon-arrow" data-grunticon-embed></div>

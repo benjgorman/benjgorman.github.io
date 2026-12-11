@@ -3,6 +3,7 @@ title: "Context Cue View"
 date: 2017-05-01
 layout: project
 image: "/assets/images/project_images/ContextCueView_thumb.png"
+card_image: "/assets/images/thumbs/ContextCueView_thumb.webp"
 thumb_alt: "A starbucks employee is shown behind the counter. To the top right of the frame is a glancable text display showing some common phrases spoken inside a coffee shop."
 excerpt: "A concept of a contextual phrase book to aid speechreading."
 category: "PhD Research Projects"

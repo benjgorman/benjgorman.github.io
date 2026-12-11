@@ -7,4 +7,5 @@ year-published: 2024
 venue: "OCCE 2024: IFIP TC3 Open Conference on Computers in Education"
 short-venue: "OCCE 2024"
 doodle: "🏫"
+thumb: "/assets/images/publications/digital-education.jpg"
 ---

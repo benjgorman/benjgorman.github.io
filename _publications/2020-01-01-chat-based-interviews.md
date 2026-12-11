@@ -8,4 +8,5 @@ venue: "ASSETS '20: Proceedings of the 22nd International ACM SIGACCESS Conferen
 link: "https://dl.acm.org/doi/10.1145/3373625.3418000"
 short-venue: "ASSETS 2020"
 doodle: "⌨️"
+thumb: "/assets/images/publications/chat-interviews.jpg"
 ---

@@ -2,36 +2,18 @@
   <link href="https://fonts.googleapis.com/css?family=Kalam:700&display=swap" rel="stylesheet">
   <div class="footer-inner">
 
-    <div class="footer-hello">
-      <button type="button" class="cup" id="cup" aria-label="Take a sip of coffee" data-sips="0">
-        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-          <path class="cup-steam" d="M22 17c-4-4 4-6 0-11M32 17c-4-4 4-6 0-11M42 17c-4-4 4-6 0-11"/>
-          <clipPath id="cup-inside"><path d="M13 25h38v12a19 19 0 0 1-38 0z"/></clipPath>
-          <g clip-path="url(#cup-inside)">
-            <g class="cup-drink">
-              <rect class="cup-coffee" x="12" y="30" width="40" height="30"/>
-              <rect class="cup-foam" x="12" y="27" width="40" height="6"/>
-            </g>
-          </g>
-          <path class="cup-line" d="M13 25h38v12a19 19 0 0 1-38 0zM51 29h2a7 7 0 0 1 0 14h-4M8 60h48"/>
-        </svg>
-      </button>
-      <p class="footer-note">Designed by me, probably sipping a cappuccino.</p>
-      <p class="sr-only" role="status" id="cup-status"></p>
-    </div>
+    <p class="footer-note">Designed by me, probably sipping a cappuccino.</p>
 
     <nav class="footer-links" aria-label="Elsewhere">
       <ul>
-        <li>{% include email.html label="Email" %}</li>
-        <li><a href="https://www.linkedin.com/in/benjamin-m-gorman/">LinkedIn</a></li>
-        <li><a href="https://github.com/benjgorman">GitHub</a></li>
-        <li><a href="https://www.instagram.com/benjgorman">Instagram</a></li>
-        <li><a href="https://twitter.com/benjgorman">Twitter</a></li>
+        <li><a href="https://www.linkedin.com/in/benjamin-m-gorman/" title="LinkedIn"><svg viewBox="0 0 50 50" aria-hidden="true" focusable="false"><circle cx="25" cy="25" r="24.6" fill="#4990E2"/><text x="25" y="34" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#fff">in</text></svg><span class="sr-only">LinkedIn</span></a></li>
+        <li><a href="https://github.com/benjgorman" title="GitHub"><span class="icon-github" data-grunticon-embed aria-hidden="true"></span><span class="sr-only">GitHub</span></a></li>
+        <li><a href="https://www.instagram.com/benjgorman" title="Instagram"><span class="icon-instagram" data-grunticon-embed aria-hidden="true"></span><span class="sr-only">Instagram</span></a></li>
+        <li><a href="https://twitter.com/benjgorman" title="Twitter"><span class="icon-twitter" data-grunticon-embed aria-hidden="true"></span><span class="sr-only">Twitter</span></a></li>
       </ul>
     </nav>
 
     <p class="footer-small">&copy; {{ site.time | date: "%Y" }} Benjamin Gorman · Powered by <a href="https://jekyllrb.com/">Jekyll</a> · <button type="button" class="footer-cookies" id="cookie-settings">Cookie settings</button></p>
     <p class="footer-small">Third-party names, logos and images belong to their owners. Projects that use them were made for teaching and educational purposes and are not affiliated with or endorsed by those owners.</p>
   </div>
-  <script src="/assets/js/cup.js?v={{ site.time | date: '%s' }}" defer></script>
 </footer>

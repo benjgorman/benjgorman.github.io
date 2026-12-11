@@ -42,16 +42,9 @@ projects:
   <a href="/projects">View all projects <span aria-hidden="true">→</span></a>
 </div>
 
-<div class="link-cards link-cards-three media-cards">
+<div class="service-cards work-grid">
   {% for item in page.projects %}
-    <a class="option-card link-card home-project" href="{{ item.url }}">
-      <span class="link-card-image"><img src="{{ item.image }}" alt="" loading="lazy"></span>
-      <h3>{{ item.title }}</h3>
-      <span class="home-project-foot">
-        <span>{{ item.text }}</span>
-        <span class="home-project-arrow" aria-hidden="true">→</span>
-      </span>
-    </a>
+    {% include work_card.html url=item.url title=item.title image=item.image text=item.text %}
   {% endfor %}
 </div>
 

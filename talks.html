@@ -4,27 +4,56 @@ title: Talks & appearances
 tagline: Talks &amp; appearances.
 description: "Selected talks, conference presentations and media appearances from Benjamin Gorman."
 ---
-<article class="page-article">
-  <header class="article-header">
-    <h1 class="headline">{{ page.tagline }}</h1>
-    <p class="text-center">Places I’ve shared my work.</p>
-    <p><a href="/about">← Back to About</a></p>
-  </header>
-  <hr>
+<article class="consult page-story">
 
-  <section class="entry-content cf">
-    {% assign sections = "Talks|talks;In the media|media" | split: ";" %}
-    {% for section in sections %}
-      {% assign parts = section | split: "|" %}
-      <h2>{{ parts[0] }}</h2>
-      {% assign key = parts[1] %}
-      <div class="link-cards">
-        {% for item in site.data.appearances[key] %}
-          {% include appearance_card.html item=item group=key %}
-        {% endfor %}
+<header class="consult-hero story-hero">
+  <div>
+    <p class="story-back"><a href="/about"><span aria-hidden="true">←</span> About</a></p>
+    <p class="consult-kicker">{{ page.tagline }}</p>
+    <h1>Places I’ve shared my work.</h1>
+    <p class="consult-intro">Invited talks, conference presentations and media appearances.</p>
+  </div>
+  <div class="polaroids polaroids-pair tint-blue">
+    <img src="/assets/images/thumbs/ai-fellowship.webp" alt="Benjamin Gorman and a colleague at the Google for Education Higher Ed Faculty AI Fellowship.">
+    <img src="/assets/images/thumbs/speaking.webp" alt="Benjamin Gorman speaking into a microphone in front of a presentation.">
+  </div>
+</header>
+
+<h2 class="consult-heading">Talks</h2>
+<ul class="story-rows">
+  {% for item in site.data.appearances.talks %}
+    <li>
+      <span class="story-when">{{ item.when }}</span>
+      <div>
+        <h3>{{ item.title | escape }}</h3>
+        <p class="story-venue">{{ item.where }}</p>
+        {% if item.note %}<p>{{ item.note }}</p>{% endif %}
+        {% if item.url %}<a href="{{ item.url }}">{{ item.cta }} <span aria-hidden="true">→</span></a>{% endif %}
       </div>
-    {% endfor %}
+    </li>
+  {% endfor %}
+</ul>
 
-    <p><a href="/about">← Back to About</a></p>
-  </section>
+<h2 class="consult-heading">In the media</h2>
+{% for item in site.data.appearances.media %}
+  <figure class="story-quote">
+    {% if item.quote %}<blockquote>“{{ item.quote }}”</blockquote>{% endif %}
+    <figcaption>
+      <a href="{{ item.url }}">{{ item.title | escape }} <span aria-hidden="true">→</span></a>
+      <span>{{ item.venue }}</span>
+    </figcaption>
+  </figure>
+{% endfor %}
+
+<section class="consult-contact">
+  <svg class="consult-handshake" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg>
+  <div class="consult-contact-copy">
+    <h2>Invite me to speak.</h2>
+    <p>For talks, panels and media comment.</p>
+  </div>
+  <div class="consult-actions">
+    {% include email.html label="Get in touch" class="consult-button consult-button-primary mail-button" %}
+  </div>
+</section>
+
 </article>

@@ -1,5 +1,6 @@
 /*! responsive-nav.js 1.0.39 by @viljamis */
   .nav-collapse  {
+    clear: both;
     margin-bottom: 5px;
   }
 
@@ -128,6 +129,7 @@ height:50px;
 @media screen and (min-width: 40em) {
 
     .page-logos {
+    float: left;
     padding-top: 10px;
     margin-left: 1.5em;
   }
@@ -137,6 +139,7 @@ height:50px;
   }
 
   .nav-collapse  {
+    clear: none;
     float:right;
 
   }

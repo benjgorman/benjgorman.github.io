@@ -878,10 +878,29 @@ HOME
 .home-section-title .consult-heading { padding-bottom: .6em; }
 .home-section-title a { color: $main-blue; }
 
-.consult .home-project h3 { padding-bottom: .5rem; }
-.home-project-foot { display: flex; font-family: $font-family-sans-serif; font-weight: 400; align-items: flex-end; justify-content: space-between; gap: .8em; margin-top: auto; }
-.home-project-foot > span:first-child { font-size: .95rem; line-height: 1.5; }
-.home-project-arrow { flex: 0 0 34px; height: 34px; display: flex; align-items: center; justify-content: center; border: 1px solid #dde3ee; border-radius: 50%; color: $main-blue; }
+/* Same card as the consultancy services, three to a row and wholly clickable. */
+.consult .work-grid { grid-template-columns: repeat(3, 1fr); }
+a.work-card:link, a.work-card:visited, a.work-card:hover, a.work-card:active { color: inherit; text-decoration: none; text-shadow: none; font-family: $font-family-sans-serif; font-weight: 400; }
+.work-card:active { padding-top: 1rem; }
+.work-card:hover { border-color: $main-blue; }
+.work-card:focus-visible { outline: 3px solid $main-blue; outline-offset: 3px; }
+.work-card .service-art { display: block; }
+.consult .work-card h3 { font-size: 1.15rem; line-height: 1.25; margin: 0 0 .5rem; padding: 0; }
+.work-card-foot { display: flex; flex: 1; align-items: flex-end; justify-content: space-between; gap: .6em; }
+.work-card-text { align-self: flex-start; font-size: .95rem; line-height: 1.5; }
+.work-card-arrow { flex: 0 0 32px; height: 32px; display: flex; align-items: center; justify-content: center; border: 1px solid #dde3ee; border-radius: 50%; color: $main-blue; }
+
+/* Coloured picture frames, as on the consultancy service cards. */
+.service-art.art-tint { border: 0; }
+.tint-pink { background: linear-gradient(140deg, #f5b8e4, #e9ddfa); }
+.tint-purple { background: linear-gradient(140deg, #c9a9f5, #7d68d8); }
+.tint-blue { background: linear-gradient(140deg, #a8d0fa, $main-blue); }
+.tint-green { background: linear-gradient(140deg, #c6ecd0, #4fae86); }
+.tint-teal { background: linear-gradient(140deg, #b2e8ee, #2a9db0); }
+.tint-coral { background: linear-gradient(140deg, #ffd0c2, #ef7d72); }
+.art-tint:not(.art-phones) img { top: 11%; left: 9%; width: 82%; height: 78%; border: 4px solid #fff; border-radius: 4px; background: #fff; transform: rotate(-4deg); box-shadow: 0 8px 18px rgba(0, 0, 0, .25); }
+.work-card:nth-child(even) .art-tint:not(.art-phones) img { transform: rotate(3deg); }
+.art-contain img { object-fit: contain !important; }
 .home .media-cards { margin-top: 1.6em; }
 
 .home .home-hero { grid-template-columns: 8fr 5fr; padding-top: .5em; padding-bottom: 2em; }
@@ -891,6 +910,10 @@ HOME
 .home .home-actions .consult-button { min-width: 12em; padding-top: .65em; padding-bottom: .65em; }
 .home .consult-hero .consult-intro { max-width: none; }
 .home .home-photo .coin-wrap { width: 100%; max-width: 270px; }
+
+@media only screen and (max-width: 600px) {
+  .consult .work-grid { grid-template-columns: 1fr; }
+}
 
 @media only screen and (max-width: 700px) {
   .home .home-hero { grid-template-columns: 1fr; }
@@ -902,6 +925,68 @@ HOME
 @media only screen and (max-width: 500px) {
   .home-actions { gap: .8em; }
   .home .home-actions .consult-button { width: 100%; }
+}
+
+/*********************
+PROJECTS
+*********************/
+.projects-hero .consult-intro { max-width: 34em; }
+.projects-blurb { margin-bottom: 1.2em; max-width: 36em; }
+
+/*********************
+ABOUT
+*********************/
+.about-hero { grid-template-columns: 8fr 5fr; }
+.consult .about-hero h1 { font-size: unquote("clamp(1.7rem, 5vw, 2.2rem)"); line-height: 1.15; }
+.about-hero p { line-height: 1.55; margin-bottom: .9em; }
+.about-hero .consult-intro { max-width: none; }
+.about-hero .consult-kicker { margin-bottom: .6rem; line-height: 35px; }
+/* Square polaroids, one to a card or a pair. */
+.about .work-card .art-tint img { box-sizing: content-box; top: 50%; left: 50%; width: auto; height: 76%; aspect-ratio: 1; object-fit: cover; border-width: 5px 5px 18px; border-radius: 2px; transform: translate(-50%, -50%) rotate(-4deg); }
+.about .work-card .art-pair img { width: 43%; height: auto; }
+.about .work-card .art-pair img:first-child { left: 28%; top: 47%; transform: translate(-50%, -50%) rotate(-6deg); }
+.about .work-card .art-pair img:last-child { left: 72%; top: 53%; transform: translate(-50%, -50%) rotate(5deg); }
+.about-photo { width: 100%; max-width: 270px; margin: 0 auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; }
+
+@media only screen and (max-width: 700px) {
+  .about-hero { grid-template-columns: 1fr; }
+  .about-photo { order: -1; max-width: unquote("min(240px, 65%)"); }
+}
+
+/*********************
+TEACHING AND TALKS
+*********************/
+.story-hero { grid-template-columns: 1fr 1fr; }
+.consult .story-hero h1 { font-size: unquote("clamp(1.7rem, 5vw, 2.2rem)"); line-height: 1.15; }
+.story-back { font-size: .9rem; margin-bottom: 1em; }
+.polaroids { position: relative; aspect-ratio: 8 / 7; border-radius: 38% 12% 30% 16% / 30% 18% 36% 22%; }
+.polaroids img { position: absolute; top: 50%; left: 50%; width: 70%; height: auto; aspect-ratio: 1; object-fit: cover; box-sizing: content-box; border: solid #fff; border-width: 7px 7px 28px; border-radius: 2px; box-shadow: 0 10px 22px rgba(0, 0, 0, .25); transform: translate(-50%, -50%) rotate(-4deg); }
+.polaroids-pair img { width: 56%; }
+.polaroids-pair img:first-child { left: 35%; top: 39%; transform: translate(-50%, -50%) rotate(-6deg); }
+.polaroids-pair img:last-child { left: 65%; top: 62%; transform: translate(-50%, -50%) rotate(5deg); }
+
+.story-points, .story-rows, .story-panel ul { list-style: none; margin: 0; padding: 0; }
+.story-points { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6em 2em; counter-reset: point; }
+.story-points li { counter-increment: point; border-top: 3px solid $main-blue; padding-top: .8em; }
+.story-points li::before { content: counter(point, decimal-leading-zero); font-family: Kreon, serif; font-weight: 700; color: #6b7280; }
+.consult .story-points h3, .consult .story-rows h3 { font-size: 1.15rem; line-height: 1.25; margin: .2em 0 .4em; padding: 0; }
+.story-panel { margin-top: 2.5em; padding: 1.6em; background: $pale-blue; border-radius: 20px; }
+.consult .story-panel h2 { font-size: 1.5rem; padding: 0 0 .4em; }
+.story-panel ul { display: flex; flex-wrap: wrap; gap: .2em 1.6em; font-family: Kreon, serif; font-weight: 700; font-size: 1.3rem; color: $main-blue; }
+.story-rows li { display: grid; grid-template-columns: 8em 1fr; gap: 1em; padding: 1em 0; border-top: 1px solid #dde3ee; }
+.story-when { font-family: Kreon, serif; font-weight: 700; color: #6b7280; }
+.story-rows p { margin-bottom: .3em; }
+.story-venue { color: #6b7280; }
+.story-quote { margin: 0 0 2em; padding-left: 1.4em; border-left: 4px solid $main-blue; }
+.consult .story-quote blockquote { margin: 0 0 .5em; padding: 0; border: 0; background: none; text-align: left; font-family: Kreon, serif; font-weight: 700; font-size: unquote("clamp(1.4rem, 4vw, 1.9rem)"); line-height: 1.25; color: #4A4A4A; }
+.story-quote figcaption > span { display: block; color: #6b7280; font-size: .9rem; }
+
+@media only screen and (max-width: 700px) {
+  .story-hero, .story-points { grid-template-columns: 1fr; }
+}
+
+@media only screen and (max-width: 500px) {
+  .story-rows li { grid-template-columns: 1fr; gap: .2em; }
 }
 
 /*********************

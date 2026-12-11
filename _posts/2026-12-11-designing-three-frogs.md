@@ -4,6 +4,7 @@ date: "2026-12-11"
 layout: post
 article_class: frog-post
 header_art: frog-hero.html
+doodles: true
 standfirst: "A PhD, a Post-it and a deadpan frog: how a concept document turned into a working app, and the jokes, arguments and changes of mind along the way."
 categories: notebook
 published: true

@@ -1,0 +1,90 @@
+{% comment %}
+  A scripted concept of learning-aware AI help. Nothing is generated or stored.
+  Each .ld-step is shown in turn by /assets/js/learning-demo.js. Without JavaScript, all of them show.
+{% endcomment %}
+<div class="learning-demo" id="learning-demo">
+  <p class="ld-label">Concept demo · scripted</p>
+
+  <div class="ld-turn ld-student">
+    <p><strong class="ld-who">Student</strong> Can you fix this React component? The count still isn’t updating.</p>
+<pre tabindex="0"><code>const [count, setCount] = useState(0);
+
+const increment = () =&gt; {
+  count = count + 1;
+};</code></pre>
+  </div>
+
+  <div class="ld-turn ld-step" data-step="start">
+    <p><strong class="ld-who">Assistant</strong> I can help with that. We’ve worked through <strong>three similar React fixes</strong> recently. If you’re practising debugging, we could try one step together before I take over. It’s your choice: I can still show you the fix.</p>
+    <div class="ld-choices">
+      <button type="button" data-next="q1">Work through it</button>
+      <button type="button" data-next="fix">Show me the fix</button>
+    </div>
+  </div>
+
+  <div class="ld-turn ld-step" data-step="fix">
+    <p><strong class="ld-who">Assistant</strong> Here’s the fix. State has to be changed with its setter, so that React knows to draw the component again.</p>
+<pre tabindex="0"><code>const increment = () =&gt; {
+  setCount(count + 1);
+};</code></pre>
+  </div>
+
+  <div class="ld-turn ld-step" data-step="q1">
+    <p><strong class="ld-who">Assistant</strong> Start with the line inside <code>increment</code>. What does <code>count = count + 1</code> do here?</p>
+    <div class="ld-choices">
+      <button type="button" data-hint="Not quite. A plain assignment never tells React that anything changed. Look at how count was declared.">Updates the count and redraws the component</button>
+      <button type="button" data-next="q2">Tries to reassign a constant, without telling React</button>
+      <button type="button" data-hint="Not quite. It isn’t ignored: JavaScript will not let you reassign a const.">Nothing at all</button>
+    </div>
+    <p class="ld-hint" role="status"></p>
+  </div>
+
+  <div class="ld-turn ld-step" data-step="q2">
+    <p><strong class="ld-who">Assistant</strong> That’s it: <code>count</code> is a constant, so the assignment throws an error. Which line asks React for a new value?</p>
+    <div class="ld-choices">
+      <button type="button" data-hint="Not quite. count++ still tries to change the constant."><code>count++</code></button>
+      <button type="button" data-next="q3"><code>setCount(count + 1)</code></button>
+      <button type="button" data-hint="Not quite. useState sets up state when the component renders. It doesn’t update it from a click."><code>useState(count + 1)</code></button>
+    </div>
+    <p class="ld-hint" role="status"></p>
+  </div>
+
+  <div class="ld-turn ld-step" data-step="q3">
+    <p><strong class="ld-who">Assistant</strong> You fixed it. Ready for a harder one? The count is 0, and one click runs <code>setCount(count + 1)</code> twice. What is the count afterwards?</p>
+    <div class="ld-choices">
+      <button type="button" data-next="done">1</button>
+      <button type="button" data-hint="That’s the natural guess. But what is count during the second call? It hasn’t changed yet.">2</button>
+    </div>
+    <p class="ld-hint" role="status"></p>
+  </div>
+
+  <div class="ld-turn ld-step" data-step="done">
+    <p><strong class="ld-who">Assistant</strong> Right. Both calls see the same <code>count</code>, so both ask for 1. To build on the latest value, pass a function: <code>setCount(c =&gt; c + 1)</code>. You’ve gone from fixing the bug to explaining how state updates.</p>
+  </div>
+
+  <p class="ld-reset" hidden><button type="button">Start again</button></p>
+</div>
+
+<style>
+  .learning-demo { margin: 1.5em 0 2em; padding: 1.2em; background: #eaf2ff; border-radius: 20px; font-size: 1rem; }
+  .ld-label { font-family: Kreon, serif; font-weight: 700; color: #1b4f8f; }
+  .ld-turn { margin-bottom: .8em; padding: 1em; background: #fff; border-radius: 12px; }
+  .ld-student { margin-left: 8%; background: #fff; border: 2px solid #2275D3; }
+  .ld-turn:focus { outline: none; }
+  .ld-turn:focus-visible { outline: 3px solid #2275D3; outline-offset: 3px; }
+  .learning-demo p { margin: 0 0 .7em; }
+  .ld-turn > :last-child, .learning-demo .ld-reset { margin-bottom: 0; }
+  .ld-who { display: block; font-size: .85rem; color: #555; }
+  .learning-demo pre { margin: 0; padding: .8em 1em; background: #f4f6fb; border-radius: 8px; font-size: .9rem; white-space: pre; overflow-x: auto; }
+  .learning-demo pre code { color: #1f2937; background: none; }
+  .ld-choices { display: flex; flex-wrap: wrap; gap: .5em; margin-bottom: .6em; }
+  .learning-demo button { padding: .4em 1em; border: 2px solid #1b5fae; border-radius: 1.5em; background: #fff; color: #1b5fae; font-weight: 600; text-align: left; cursor: pointer; }
+  .learning-demo button code { color: inherit; }
+  .learning-demo button:hover { background: #eaf2ff; }
+  .learning-demo button:focus-visible { outline: 3px solid #2275D3; outline-offset: 3px; }
+  .learning-demo button[aria-pressed="true"] { background: #1b5fae; color: #fff; }
+  .learning-demo button:disabled { cursor: default; }
+  .learning-demo button:disabled:not([aria-pressed="true"]) { border-color: #9aa5b8; color: #6b7280; background: #fff; }
+  .learning-demo .ld-hint:empty { margin: 0; }
+  .ld-hint { font-weight: 600; color: #7a4b00; }
+</style>

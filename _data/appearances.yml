@@ -23,7 +23,8 @@ talks:
     when: "Oct 2026"
     where: "Google London · Higher Education Faculty AI Fellowship"
     note: "How can we design AI experiences that make developing understanding more rewarding than simply producing an answer? Drawing on my software engineering teaching, human-computer interaction and video game design principles, this talk explores assessment redesign and the potential for learning-aware AI assistance."
-    # When the article is published, add url and cta: "Read the post".
+    url: "/beyond-the-output/"
+    cta: "Read the post"
     slides: "/talks/slides/beyond-the-output/"
     slide_thumb: "/assets/images/talks/beyond-the-output-title.jpg"
   - title: "Accessible by Default? AI Tools and the Skills We Can’t Afford to Lose"

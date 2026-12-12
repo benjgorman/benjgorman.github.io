@@ -51,13 +51,13 @@ I will now begin to analyse my reviews as if I'm coding qualitative research dat
 
 See Figure 1 for an example of two coded extracts, and Figure 2 shows my final list of codes. At the end of this phase you'll be able to collate all extracts under the same code.
 
-![](/assets/images/post_images/Screen-Shot-2018-10-10-at-20.13.10-2.png)
+![Coded review excerpt. “I believe the interviews and their thematic analysis are the strongest contribution of this paper. The methodology is solid and the findings are interesting. I particularly enjoyed the collection of teaching techniques, but would like to know how they relate to previous research. For instance, are there any known relevant techniques that were ignored by the tutors?” The praise is coded Positive; the request is coded Negative, Minor, Missing Info. Both are coded R1 (2AC).](/assets/images/post_images/Screen-Shot-2018-10-10-at-20.13.10-2.png)
 
 **Figure 1:** An example of a coded excerpt from my [2017 CHI paper](http://benjgorman.com/publication/framework-speechreading-acquisition-tools/) reviews. The first extract is coded as "Positive". The second extract is coded as "Negative" and is about "Missing Info". I've coded it as a "Minor" point because I simply could add this in my final paper. Both extracts are coded as being written by "R1 (2AC)".
 
 When you have finishing coding your reviews, you'll be able to produce what I call _"collated comments"_. This will be a list of similar comments by different reviewers collated under each of your codes. For instance, perhaps the **2AC** and **R1** were concerned about your statistical analysis; _"Data Analysis"_ could be the code that these comments are collated under.
 
-![](/assets/images/post_images/FinalCodeSystem-2.png)
+![MAXQDA code system with 162 codings. Areas include Amount of Information (8, the most), Sign Language (5), Kinaesthetic Methods (4) and Interview Questions Narrow Scope (4). Reviewers: R1 to R5, with R3 highest (13). Negative 27, Minor 25, Major 17, Positive 18.](/assets/images/post_images/FinalCodeSystem-2.png)
 
 **Figure 2:** The final code system from my [2017 CHI paper](http://benjgorman.com/publication/framework-speechreading-acquisition-tools/) reviews. You can see "Amount of Information" was the most raised point by the reviewers. This was an important point to discuss in my rebuttal, and the reviewers were right to raise it.
 

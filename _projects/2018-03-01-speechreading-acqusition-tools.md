@@ -28,6 +28,6 @@ To begin with, our research questions were:
 
 We wanted to base our framework on current practice. So I interviewed seven practicing speechreading tutors to see how acquisition could be improved with technology.
 
-![RelatedWork](/assets/images/project_images/RelatedWork.png)
-![Teaching](/assets/images/project_images/teaching-1.png)
-![Tools](/assets/images/project_images/Tools.png)
+![Existing aids by skill type and amount of information. Analytic: high, Cued Speech and Spectrograms; low, Upton, Ebrahimi, TactileSATs, CME (A), Lip Assistant and iBaldi. Hybrid: high, subtitles and signed languages; medium, LipreadingPractice. Synthetic: medium, CME (C); low, CME (B) and DAVID. Other cells are empty.](/assets/images/project_images/RelatedWork.png)
+![Teaching techniques by skill type and amount of information (high, medium, low). Analytic: mirror practice and QREs; finger spelling of the initial letter; speech movements and lip shapes. Hybrid: word quizzes; cue recognition from body language; pair work. Synthetic: framed sentence exercises; scenarios; mystery object stories.](/assets/images/project_images/teaching-1.png)
+![The same table of existing aids with the three new tools added: ContextCueView (synthetic, high information), PhonemeViz (analytic, medium) and MirrorMirror (hybrid, low).](/assets/images/project_images/Tools.png)

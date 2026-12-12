@@ -55,7 +55,7 @@ and in 'Library Search Paths' add
 
 Here's what you should have by now:
 
-![Project Setup](/assets/images/post_images/project_setup.png)
+![Xcode’s file list for pocketSphinxSketch: the libsphinxbase, libsphinxad and libpocketsphinx dylibs, then pocketsphinx, sphinxbase, src, openFrameworks, addons and frameworks folders.](/assets/images/post_images/project_setup.png)
 
 ## Example App
 

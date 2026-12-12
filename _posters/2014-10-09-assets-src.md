@@ -1,4 +1,5 @@
 ---
+summary: "VisAural is a wearable device that turns sounds into visual cues so people with impaired hearing can locate them. A formative study with 14 participants was positive, and a study with 12 compared visual, audio and tactile feedback. Next steps were to evaluate the microphone array and then the complete device."
 layout: poster
 category: 'Poster'
 title: "VisAural: A Wearable Sound-Localisation Device for People with Impaired-Hearing"

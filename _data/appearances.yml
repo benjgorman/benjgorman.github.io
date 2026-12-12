@@ -122,9 +122,9 @@ media:
         url: "https://www.waddyado.com/blog/how-to-start-a-career-in-computer-science-ben-gorman-podcast-mm9c19cs/"
   - title: "Technology Obsolescence and Consumer Rights"
     radio: true
-    venue: "BBC Radio Solent · Two separate radio appearances · 5 March 2024"
+    venue: "BBC Radio Solent and BBC Radio Solent Dorset · Two separate radio appearances · 5 March 2024"
     date: 2024-03-05
-    note: "Expert commentary on Nissan’s withdrawal of connected vehicle services and the wider implications of manufacturers ending software support for consumer technology, including Apple and Sonos products. I appeared twice that morning, on two separate programmes: West Dorset Breakfast and Breakfast with Alun Newman."
+    note: "Expert commentary on Nissan’s withdrawal of connected vehicle services and the wider implications of manufacturers ending software support for consumer technology, including Apple and Sonos products. I appeared twice that morning, on two separate programmes: West Dorset Breakfast on BBC Radio Solent Dorset, and Breakfast with Alun Newman on BBC Radio Solent."
   - title: "Nissan 2G Leaf app stopping in UK"
     venue: "BBC News · Live international television interview · 4 March 2024"
     date: 2024-03-04
@@ -149,10 +149,12 @@ media:
     note: "Commentary on software obsolescence, backward compatibility in connected vehicles, subscription-based features and the wider industry shift towards selling hardware as a service."
     cta: "Read article"
   - title: "Exploring the Accessibility of Crypto Technologies"
-    venue: "Haptics DAO · Expert interview · January 2024"
+    podcast: true
+    venue: "Haptics DAO · Podcast interview · January 2024"
     short_venue: "Haptics DAO · January 2024"
     summary: "Produced as part of Haptics DAO’s Ethereum Foundation-funded research project."
     image: "/assets/images/media/haptics-dao-interview.jpg"
+    image_alt: "Title slide of the interview, showing Garreth Tigwell and Benjamin Gorman."
     credit: "Image: Haptics DAO"
     date: 2024-01-01
     url: "https://www.youtube.com/watch?v=OIPtsEkj6ho"

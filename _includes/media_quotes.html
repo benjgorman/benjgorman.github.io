@@ -1,4 +1,4 @@
-<div class="link-cards link-cards-three media-cards">
+<div class="link-cards media-cards">
   {% for item in site.data.appearances.media %}{% unless item.radio or item.podcast %}
     {% include appearance_card.html item=item group="media" brief=true %}
   {% endunless %}{% endfor %}

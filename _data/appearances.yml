@@ -70,6 +70,7 @@ media:
     url: "https://www.theguardian.com/environment/2026/mar/14/nissan-leaf-app-shutdown-nissanconnect-ev-app"
     home: true
     image: "/assets/images/media/guardian-nissan-leaf.jpg"
+    credit: "Screenshot © The Guardian, March 2026"
     topic: "Connected cars & consumer tech"
     quote: "We will see this issue more often in the coming years"
     cta: "Read the article"
@@ -79,13 +80,15 @@ media:
     url: "https://www.bbc.com/news/articles/cd034dzk4p0o"
     home: true
     image: "/assets/images/media/bbc-ai-tattoo.jpg"
+    credit: "Screenshot © BBC News, March 2026"
     topic: "AI & creative work"
     quote: "The human element is still in there"
     cta: "Read the article"
   - title: "Tattoo Technology"
+    radio: true
     venue: "BBC Radio Solent · Radio interview · 4 March 2026"
     date: 2026-03-04
-    note: "Expert commentary on AI and tattoo design, broadcast during the breakfast programme at approximately 08:08."
+    note: "My take on the use of AI in the creative arts more widely, and how it can support the economy, broadcast during the breakfast programme at approximately 08:08."
     resources:
       - label: "Read the related BBC News article"
         url: "https://www.bbc.com/news/articles/cd034dzk4p0o"
@@ -95,10 +98,15 @@ media:
     url: "https://podcasts.apple.com/gb/podcast/how-to-start-a-career-in-computer-science-ben-gorman/id1750447379?i=1000663316395"
     note: "A 46-minute conversation exploring the impact of AI on software development careers, pathways into the technology industry, computer science education and alternatives to traditional university degrees."
     cta: "Listen to podcast"
+    short_venue: "Waddyado · July 2024"
+    image: "/assets/images/media/waddyado-podcast-episode-07.jpg"
+    image_alt: "Waddyado episode 07 artwork: How to start a career in computer science, with Ben Gorman pictured beside the host."
+    credit: "Artwork: Waddyado Careers Podcast"
     resources:
       - label: "View on Waddyado"
         url: "https://www.waddyado.com/blog/how-to-start-a-career-in-computer-science-ben-gorman-podcast-mm9c19cs/"
   - title: "Technology Obsolescence and Consumer Rights"
+    radio: true
     venue: "BBC Radio Solent · Two radio interviews · 5 March 2024"
     date: 2024-03-05
     note: "Expert commentary on Nissan’s withdrawal of connected vehicle services and the wider implications of manufacturers ending software support for consumer technology, including Apple and Sonos products. Appeared on two separate BBC breakfast programmes: West Dorset Breakfast (07:05) and Breakfast with Alun Newman (08:25)."
@@ -106,14 +114,19 @@ media:
     venue: "BBC News · Live international television interview · 4 March 2024"
     date: 2024-03-04
     note: "Live expert commentary for an international BBC audience on connected vehicle technology, software obsolescence, backward compatibility and the implications of manufacturers withdrawing digital services. Approximately five minutes of live television commentary."
-    screenshot: "/assets/images/media/bbc-news-nissan-leaf-live-2024.jpg"
-    screenshot_alt: "Ben Gorman speaking live on BBC News from Bournemouth at 07:47, above the headline “Nissan 2G Leaf app stopping in UK”."
-    screenshot_credit: "Screenshot © BBC News, 4 March 2024"
+    short_venue: "BBC News TV · March 2024"
+    summary: "Five minutes live for an international BBC audience."
+    image: "/assets/images/media/bbc-news-nissan-leaf-live-2024.jpg"
+    image_alt: "Ben Gorman speaking live on BBC News from Bournemouth at 07:47, above the headline “Nissan 2G Leaf app stopping in UK”."
+    credit: "Screenshot © BBC News, 4 March 2024"
     resources:
       - label: "Read the related BBC News article"
         url: "https://www.bbc.co.uk/news/technology-68426263"
   - title: "Nissan accused of dumping its electric car pioneers"
     venue: "BBC News · Expert commentary · March 2024"
+    short_venue: "BBC News · March 2024"
+    image: "/assets/images/media/bbc-nissan-pioneers.jpg"
+    credit: "Screenshot © BBC News, 4 March 2024 · Photo: Getty Images"
     date: 2024-03-04
     url: "https://www.bbc.co.uk/news/technology-68426263"
     quote: "I think it’s going to be a much wider issue, because essentially, manufacturers are increasingly moving to selling hardware as a service."
@@ -121,6 +134,9 @@ media:
     cta: "Read article"
   - title: "Exploring the Accessibility of Crypto Technologies"
     venue: "Haptics DAO · Expert interview · January 2024"
+    short_venue: "Haptics DAO · January 2024"
+    image: "/assets/images/media/haptics-dao-interview.jpg"
+    credit: "Image: Haptics DAO"
     date: 2024-01-01
     url: "https://www.youtube.com/watch?v=OIPtsEkj6ho"
     note: "Invited expert interview alongside Dr Garreth Tigwell (Rochester Institute of Technology), discussing cryptocurrency accessibility, inclusive design and accessibility research. Produced as part of Haptics DAO’s Ethereum Foundation-funded research project."

@@ -1,8 +1,18 @@
-{% if include.item.url %}<a class="option-card link-card" href="{{ include.item.url }}">{% else %}<div class="option-card link-card">{% endif %}
-  <span class="link-card-image{% if include.item.quote and include.item.image == nil %} link-card-clipping{% endif %}">
-    {% if include.item.image %}<img src="{{ include.item.image }}" alt="" loading="lazy">{% elsif include.item.quote %}<span class="clipping-topic">{{ include.item.topic }}</span><span class="clipping-quote">“{{ include.item.quote }}”</span><span class="clipping-byline">Ben Gorman, quoted</span>{% else %}<span class="paper-blank" aria-hidden="true"><span class="paper-doodle">{% if include.group == "media" %}📰{% else %}🎤{% endif %}</span><span class="paper-lines"></span></span>{% endif %}
+{% comment %}
+  One link makes the whole card clickable. An item with extra resources gets a list of links instead.
+  brief=true (the Media page) uses short_venue and summary in place of the full note.
+{% endcomment %}{% assign whole = false %}{% if include.item.url and include.item.resources == nil %}{% assign whole = true %}{% endif %}
+{% assign quote = include.item.card_quote | default: include.item.quote %}
+{% if whole %}<a class="option-card link-card" href="{{ include.item.url }}">{% else %}<div class="option-card link-card">{% endif %}
+  <span class="link-card-image{% if quote and include.item.image == nil %} link-card-clipping{% endif %}">
+    {% if include.item.image %}<img src="{{ include.item.image }}" alt="{{ include.item.image_alt | escape }}" loading="lazy">{% elsif quote %}<span class="clipping-topic">{{ include.item.topic }}</span><span class="clipping-quote">“{{ quote }}”</span><span class="clipping-byline">Ben Gorman, quoted</span>{% else %}<span class="paper-blank" aria-hidden="true"><span class="paper-doodle">{% if include.item.doodle %}{{ include.item.doodle }}{% elsif include.group == "media" %}📰{% else %}🎤{% endif %}</span><span class="paper-lines"></span></span>{% endif %}
   </span>
-  <span class="paper-venue">{{ include.item.venue }}</span>
+  <span class="paper-venue">{% if include.brief %}{{ include.item.short_venue | default: include.item.venue }}{% else %}{{ include.item.venue }}{% endif %}</span>
   <h3>{{ include.item.title | escape }}</h3>
-  {% if include.item.note %}<p>{{ include.item.note }}</p>{% endif %}
-  {% if include.item.url %}<span class="link-card-cta">{{ include.item.cta }} <span aria-hidden="true">→</span></span></a>{% else %}</div>{% endif %}
+  {% if include.brief %}{% if include.item.summary %}<p>{{ include.item.summary }}</p>{% endif %}{% elsif include.item.note %}<p>{{ include.item.note }}</p>{% endif %}
+  {% if include.item.credit %}<small class="link-card-credit">{{ include.item.credit }}</small>{% endif %}
+{% if whole %}  <span class="link-card-cta">{{ include.item.cta }} <span aria-hidden="true">→</span></span></a>{% else %}
+  <span class="link-card-cta">
+    {% if include.item.url %}<a href="{{ include.item.url }}">{{ include.item.cta }}<span class="sr-only">: {{ include.item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endif %}
+    {% for resource in include.item.resources %}<a href="{{ resource.url }}">{{ resource.label }}<span class="sr-only">: {{ include.item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endfor %}
+  </span></div>{% endif %}

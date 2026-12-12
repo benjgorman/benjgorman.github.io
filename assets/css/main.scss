@@ -568,6 +568,9 @@ PHOTO COIN
 .clipping-topic { color: #555; font-size: .7rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
 .clipping-quote { font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; color: #222; text-wrap: balance; }
 .clipping-byline { color: #555; font-size: .75rem; }
+.link-card-credit { display: block; margin-bottom: .8em; color: #6b7280; }
+div.link-card .link-card-cta { display: flex; flex-direction: column; gap: .2em; }
+.media-cards .clipping-quote { font-size: .88rem; }
 .media-jump { font-size: .9em; }
 .media-enquiries { font-weight: 600; }
 
@@ -863,12 +866,6 @@ TEACHING AND TALKS
 .story-rows .talk-links li { display: block; padding: 0; border: 0; }
 .talk-with-thumb { display: flex; align-items: flex-start; justify-content: space-between; gap: 1em; }
 .talk-thumb { flex: 0 0 10em; width: 10em; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #dde3ee; border-radius: 8px; }
-.story-quote { margin: 0 0 2em; padding-left: 1.4em; border-left: 4px solid $main-blue; }
-.consult .story-quote blockquote { margin: 0 0 .5em; padding: 0; border: 0; background: none; text-align: left; font-family: Kreon, serif; font-weight: 700; font-size: unquote("clamp(1.4rem, 4vw, 1.9rem)"); line-height: 1.25; color: #4A4A4A; }
-.story-shot { display: block; width: 100%; max-width: 32em; height: auto; margin: 0 0 .6em; border-radius: 10px; }
-.story-shot-credit { display: block; color: #6b7280; }
-.story-quote-title { display: block; font-family: Kreon, serif; color: #4A4A4A; }
-.story-quote figcaption > span { display: block; color: #6b7280; font-size: .9rem; }
 .media-actions { margin-top: 1.4em; }
 .media-bio { margin: 1em 0; padding: 1em 1.2em; background: #fff; border-radius: 12px; }
 .media-bio p + p { margin-bottom: 0; margin-top: .8em; }

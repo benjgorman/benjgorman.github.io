@@ -1,24 +1,20 @@
-{% for item in site.data.appearances.media %}
-  <figure class="story-quote">
-    {% if item.quote %}<blockquote>“{{ item.quote }}”</blockquote>{% endif %}
-    {% if item.screenshot %}
-      <img class="story-shot" src="{{ item.screenshot }}" alt="{{ item.screenshot_alt | escape }}" loading="lazy">
-    {% endif %}
-    <figcaption>
-      {% if item.url %}
-        <a href="{{ item.url }}">{{ item.title | escape }} <span aria-hidden="true">→</span></a>
-      {% else %}
-        <strong class="story-quote-title">{{ item.title | escape }}</strong>
-      {% endif %}
-      <span>{{ item.venue }}</span>
-      {% if item.note %}
+<div class="link-cards link-cards-three media-cards">
+  {% for item in site.data.appearances.media %}{% unless item.radio %}
+    {% include appearance_card.html item=item group="media" brief=true %}
+  {% endunless %}{% endfor %}
+</div>
+
+<h2 class="consult-heading">On the radio</h2>
+<ul class="story-rows">
+  {% for item in site.data.appearances.media %}{% if item.radio %}
+    <li>
+      <span class="story-when">{{ item.date | date: "%b %Y" }}</span>
+      <div>
+        <h3>{{ item.title | escape }}</h3>
+        <p class="story-venue">{{ item.venue }}</p>
         <p>{{ item.note }}</p>
-        {% if item.url %}<a href="{{ item.url }}">{{ item.cta }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endif %}
-      {% endif %}
-      {% for resource in item.resources %}
-        {% if item.url or forloop.index > 1 %}<br>{% endif %}<a href="{{ resource.url }}">{{ resource.label }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>
-      {% endfor %}
-      {% if item.screenshot_credit %}<small class="story-shot-credit">{{ item.screenshot_credit }}</small>{% endif %}
-    </figcaption>
-  </figure>
-{% endfor %}
+        {% for resource in item.resources %}<a href="{{ resource.url }}">{{ resource.label }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endfor %}
+      </div>
+    </li>
+  {% endif %}{% endfor %}
+</ul>

@@ -864,6 +864,8 @@ TEACHING AND TALKS
 .story-quote figcaption > span { display: block; color: #6b7280; font-size: .9rem; }
 .media-actions { margin-top: 1.4em; }
 .media-bio { margin: 1em 0; padding: 1em 1.2em; background: #fff; border-radius: 12px; }
+.media-bio p + p { margin-bottom: 0; margin-top: .8em; }
+.media-bio p:first-child { margin-bottom: 0; }
 
 @media only screen and (max-width: 700px) {
   .story-hero, .story-points { grid-template-columns: 1fr; }

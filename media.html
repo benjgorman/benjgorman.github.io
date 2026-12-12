@@ -16,8 +16,19 @@ person_schema: true
       {% include email.html label="Media enquiries" class="consult-button consult-button-primary mail-button" %}
     </div>
   </div>
-  <div class="polaroids tint-blue">
-    <img src="/assets/images/benjamin-gorman-headshot.jpg" alt="Portrait of Dr Benjamin Gorman wearing a dark shirt.">
+  <div id="photo-flip">
+    <div class="polaroids tint-blue">
+      <div class="flip-card">
+        <div class="flip-front">
+          <img src="/assets/images/benjamin-gorman-headshot.jpg" alt="Portrait of Dr Benjamin Gorman wearing a dark shirt.">
+        </div>
+        <div class="flip-back" aria-hidden="true">
+          <p class="flip-quote">I’ll break it down and not make it super verbose or academic – promise.</p>
+          <p class="flip-name">Ben</p>
+        </div>
+      </div>
+    </div>
+    <button type="button" class="flip-button" aria-live="polite" hidden>Turn over: what I bring to a story</button>
   </div>
 </header>
 
@@ -61,5 +72,7 @@ person_schema: true
     {% include email.html label="Media enquiries" class="consult-button consult-button-primary mail-button" %}
   </div>
 </section>
+
+<script src="/assets/js/photo-flip.js?v={{ site.time | date: '%s' }}" defer></script>
 
 </article>

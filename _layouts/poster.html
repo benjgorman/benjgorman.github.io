@@ -11,5 +11,7 @@ layout: default
   </header>
   <div class="project-body">
     <img src="{{ page.image-url }}" alt="Poster: {{ page.title | escape }}">
+    {% if page.summary %}<h2>Poster summary</h2>
+    <p>{{ page.summary }}</p>{% endif %}
   </div>
 </article>

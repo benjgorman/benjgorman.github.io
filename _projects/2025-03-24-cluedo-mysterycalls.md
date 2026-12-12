@@ -21,7 +21,7 @@ The project was created during BU C&I Research Week, where students were experim
 
 ---
 
-![Cluedo Calls](/assets/images/project_images/cluedo-calls-weapon-view.png "Cluedo")
+![Cluedo Mystery Calls web app: buttons to phone six suspects for their alibis, a Weapons tab describing each possible weapon, and a direct line to the Chief Inspector with an arrest deadline.](/assets/images/project_images/cluedo-calls-weapon-view.png "Cluedo")
 
 ## What the Game Does
 

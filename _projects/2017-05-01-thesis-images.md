@@ -12,8 +12,8 @@ associated-publications:
   framework-thesis: "A Framework for Speechreading Acquisition Tools (Thesis)"
 role: "Illustrator"
 ---
-![Diagram of Human Ear](/assets/images/project_images/HumanEar.png)
+![Diagram of the ear. Outer ear: pinna and auditory canal. Middle ear: ear drum, hammer, anvil and stirrup. Inner ear: semicircular canals, cochlea and auditory nerve.](/assets/images/project_images/HumanEar.png)
 
-![Diagram of Cochlear Implant](/assets/images/project_images/CochlearImplant.png)
+![Cochlear implant diagram. A microphone and speech processor sit behind the ear (1). A transmitter sends the signal to a receiver under the skin (2), which connects to an electrode inside the cochlea (3), next to the auditory nerve.](/assets/images/project_images/CochlearImplant.png)
 
 ![Three different types of hearing aids](/assets/images/project_images/HearingAids.png)

@@ -10,7 +10,7 @@ excerpt: "Who doesn’t love some classic arcade gaming fun? Although there are 
 
 Who doesn’t love some classic arcade gaming fun? Although there are countless versions of these games for our iPhones and tablets, there really is no substitute for the classic arcade stick and the colourful buttons with that vintage clicky feel. Now for this project I didn’t document the build process step-by-step but it was actually relatively simply to get everything in place once I had the proper materials.
 
-![Arduino Joystick](/assets/images/post_images/joystick.jpg "Arduino Joystick")
+![The finished homemade arcade joystick with three buttons.](/assets/images/post_images/joystick.jpg "Arduino Joystick")
 
 ## Components
 

@@ -4,7 +4,7 @@ date: 2021-05-01
 title: "Adaptive Subtitles"
 image: "/assets/images/project_images/adaptive-subs-thumb.png"
 card_image: "/assets/images/thumbs/adaptive-subs-thumb.webp"
-thumb_alt: "Adaptive Subtitles interface mockup"
+thumb_alt: "A phone held in front of a subtitled TV shows the Adaptive Subtitles app for Would I Lie to You?, with Play and Pause buttons and a colour for each person’s subtitles."
 excerpt: "Investigating how real-time control over subtitles affects viewer experience, understanding, and accessibility."
 category: "Research Projects"
 description: "A study exploring how audiences personalise subtitle visibility in real-time. Through survey analysis and prototype evaluation, the research identifies how adaptive, speaker-selective subtitles can improve engagement and reduce distraction."

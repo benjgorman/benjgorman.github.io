@@ -4,7 +4,7 @@ date: 2025-06-24
 title: "XR Subtitle Suite"
 image: "/assets/images/project_images/xr-network-thumb.png"
 card_image: "/assets/images/thumbs/xr-network-thumb.webp"
-thumb_alt: "XR Subtitle Suite visual mockup"
+thumb_alt: "A comic-style page of four TV stills of Paris and a presenter on a viewing platform, with the subtitles set in yellow caption boxes."
 excerpt: "Exploring the creative potential of subtitle data for virtual production — from media segmentation to graphic-novel rendering and sentiment-driven styling."
 home_excerpt: "Turning subtitle data into tools for virtual production."
 thumb_position: "left"

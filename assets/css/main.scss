@@ -865,6 +865,8 @@ TEACHING AND TALKS
 .talk-thumb { flex: 0 0 10em; width: 10em; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #dde3ee; border-radius: 8px; }
 .story-quote { margin: 0 0 2em; padding-left: 1.4em; border-left: 4px solid $main-blue; }
 .consult .story-quote blockquote { margin: 0 0 .5em; padding: 0; border: 0; background: none; text-align: left; font-family: Kreon, serif; font-weight: 700; font-size: unquote("clamp(1.4rem, 4vw, 1.9rem)"); line-height: 1.25; color: #4A4A4A; }
+.story-shot { display: block; width: 100%; max-width: 32em; height: auto; margin: 0 0 .6em; border-radius: 10px; }
+.story-shot-credit { display: block; color: #6b7280; }
 .story-quote-title { display: block; font-family: Kreon, serif; color: #4A4A4A; }
 .story-quote figcaption > span { display: block; color: #6b7280; font-size: .9rem; }
 .media-actions { margin-top: 1.4em; }

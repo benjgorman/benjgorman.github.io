@@ -102,11 +102,22 @@ media:
     venue: "BBC Radio Solent · Two radio interviews · 5 March 2024"
     date: 2024-03-05
     note: "Expert commentary on Nissan’s withdrawal of connected vehicle services and the wider implications of manufacturers ending software support for consumer technology, including Apple and Sonos products. Appeared on two separate BBC breakfast programmes: West Dorset Breakfast (07:05) and Breakfast with Alun Newman (08:25)."
+  - title: "Nissan 2G Leaf app stopping in UK"
+    venue: "BBC News · Live international television interview · March 2024"
+    date: 2024-03-04
+    note: "Live expert commentary for an international BBC audience on connected vehicle technology, software obsolescence, backward compatibility and the implications of manufacturers withdrawing digital services. Approximately five minutes of live television commentary."
+    screenshot: "/assets/images/media/bbc-news-nissan-leaf-live-2024.jpg"
+    screenshot_alt: "Ben Gorman speaking live on BBC News from Bournemouth at 07:47, above the headline “Nissan 2G Leaf app stopping in UK”."
+    screenshot_credit: "Screenshot © BBC News, March 2024"
+    resources:
+      - label: "Read the related BBC News article"
+        url: "https://www.bbc.co.uk/news/technology-68426263"
   - title: "Nissan accused of dumping its electric car pioneers"
     venue: "BBC News · Expert commentary · March 2024"
     date: 2024-03-04
     url: "https://www.bbc.co.uk/news/technology-68426263"
-    note: "Expert commentary on the withdrawal of connected vehicle services, software obsolescence and the implications for consumers who purchase technology-dependent products."
+    quote: "I think it’s going to be a much wider issue, because essentially, manufacturers are increasingly moving to selling hardware as a service."
+    note: "Commentary on software obsolescence, backward compatibility in connected vehicles, subscription-based features and the wider industry shift towards selling hardware as a service."
     cta: "Read article"
   - title: "Exploring the Accessibility of Crypto Technologies"
     venue: "Haptics DAO · Expert interview · January 2024"

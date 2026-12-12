@@ -859,6 +859,10 @@ TEACHING AND TALKS
 .story-when { font-family: Kreon, serif; font-weight: 700; color: #6b7280; }
 .story-rows p { margin-bottom: .3em; }
 .story-venue { color: #6b7280; }
+.consult .talk-links { display: flex; flex-wrap: wrap; gap: .3em 1.4em; margin: 0; padding: 0; list-style: none; }
+.story-rows .talk-links li { display: block; padding: 0; border: 0; }
+.talk-with-thumb { display: flex; align-items: flex-start; justify-content: space-between; gap: 1em; }
+.talk-thumb { flex: 0 0 10em; width: 10em; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #dde3ee; border-radius: 8px; }
 .story-quote { margin: 0 0 2em; padding-left: 1.4em; border-left: 4px solid $main-blue; }
 .consult .story-quote blockquote { margin: 0 0 .5em; padding: 0; border: 0; background: none; text-align: left; font-family: Kreon, serif; font-weight: 700; font-size: unquote("clamp(1.4rem, 4vw, 1.9rem)"); line-height: 1.25; color: #4A4A4A; }
 .story-quote figcaption > span { display: block; color: #6b7280; font-size: .9rem; }
@@ -873,6 +877,8 @@ TEACHING AND TALKS
 
 @media only screen and (max-width: 500px) {
   .story-rows li { grid-template-columns: 1fr; gap: .2em; }
+  .talk-with-thumb { flex-direction: column; }
+  .talk-thumb { flex-basis: auto; }
 }
 
 /*********************

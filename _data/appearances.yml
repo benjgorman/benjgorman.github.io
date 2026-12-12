@@ -1,3 +1,11 @@
+# Talk materials are all optional. A link only appears on /talks when its field is filled in,
+# so only add material that is cleared to be shared.
+#   recording:   URL of the recording
+#   slides:      URL to view the slides online
+#   slides_pdf:  path to a PDF, e.g. /assets/files/talks/name.pdf
+#   resources:   list of reports or other links, each with a label and url
+#   slide_thumb: image of the title slide (16:9), e.g. /assets/images/talks/name-title.jpg
+# url and cta are the main link, also used by the homepage cards.
 talks:
   - title: "Mastering Google Scholar & Gemini Notebook"
     venue: "Google for Education · Oct 2026"
@@ -5,21 +13,42 @@ talks:
     where: "Google for Education"
     date: 2026-10-28
     url: "https://www.youtube.com/watch?v=An0-FrvfcAE"
+    recording: "https://www.youtube.com/watch?v=An0-FrvfcAE"
     home: true
     cta: "Watch the session"
     image: "/assets/images/talks/google-scholar-gemini.jpg"
-  - title: "AI and Accessibility Skills: Building the Accessibility Professional of the Future"
-    venue: "Jisc workshop · Invited speaker"
-    when: "Workshop"
-    where: "Jisc · Invited speaker"
-    url: "https://eprints.soton.ac.uk/id/eprint/508954/1/AI_and_Accessibility_Skills_Workshop_Report.pdf"
-    cta: "Read the report (PDF)"
+  - title: "Beyond the Output: Designing AI for Learning"
+    venue: "Google for Education · 2026"
+    when: "2026"
+    where: "Google for Education · Higher Education Faculty AI Fellowship"
+    note: "How can we design AI experiences that make developing understanding more rewarding than simply producing an answer? Drawing on my software engineering teaching, human-computer interaction and video game design principles, this talk explores assessment redesign and the potential for learning-aware AI assistance."
+    # When the article is published, add url and cta: "Read the post".
+    slides: "/assets/files/talks/beyond-the-output-2026.pdf"
+    slide_thumb: "/assets/images/talks/beyond-the-output-title.jpg"
+  - title: "Accessible by Default? AI Tools and the Skills We Can’t Afford to Lose"
+    venue: "Jisc · June 2025"
+    when: "June 2025"
+    where: "Jisc · Invited expert speaker"
+    note: "An exploration of the opportunities and risks of generative AI in accessibility, why foundational accessibility knowledge remains essential, and how AI tools can reinforce existing inaccessible design patterns. Presented at the AI and Accessibility Skills workshop at Jisc HQ on 27 June 2025."
+    slides: "/assets/files/talks/accessible-by-default-jisc-2025.pdf"
+    slide_thumb: "/assets/images/talks/accessible-by-default-title.jpg"
+    url: "https://eprints.soton.ac.uk/508954/1/AI_and_Accessibility_Skills_Workshop_Report.pdf"
+    cta: "Read the workshop report"
+  - title: "Exploring Subtitle Data for Interactive Experiences in Virtual Production"
+    venue: "XR Network+ · May 2025"
+    when: "May 2025"
+    where: "XR Network+ · Data and XR webinar"
+    note: "Presented alongside Michael Crabb, exploring how subtitle data can support interactive and immersive experiences in virtual production, through research in collaboration with ITV."
+    url: "https://youtu.be/zul8YS_zWSU?t=927"
+    cta: "Watch my presentation"
   - title: "MirrorMirror: A Mobile Application to Improve Speechreading Acquisition"
     venue: "CHI 2018 · Montréal"
     when: "2018"
     where: "CHI · Montréal"
     url: "/publications/mirrormirror"
-    cta: "Recording and slides"
+    cta: "Read about the paper"
+    recording: "https://www.youtube.com/watch?v=ldKJsMhFbwE"
+    slides: "https://www.slideshare.net/bengorman/mirrormirror-a-mobile-application-to-improve-speechreading-acquisition"
     image: "/assets/images/publications/mirrormirror.jpg"
   - title: "A Framework for Speechreading Acquisition Tools"
     venue: "CHI 2017 · Denver"
@@ -27,6 +56,7 @@ talks:
     where: "CHI · Denver"
     url: "/publications/framework"
     cta: "Read about the paper"
+    slides: "https://www.slideshare.net/bengorman/chi-2017-presentation"
     image: "/assets/images/publications/framework.jpg"
   - title: "A Framework for Technology to Improve Speechreading"
     venue: "Queen Margaret University · 2016"

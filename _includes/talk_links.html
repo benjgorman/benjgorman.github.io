@@ -1,0 +1,9 @@
+{% comment %}
+  The materials for one talk. The hidden title tells screen reader users which talk each link belongs to.
+{% endcomment %}{% assign talk = include.talk %}{% capture about %}<span class="sr-only">: {{ talk.title | escape }}</span>{% endcapture %}{% capture links %}
+  {% if talk.recording %}<li><a href="{{ talk.recording }}">Watch the recording{{ about }} <span aria-hidden="true">→</span></a></li>{% endif %}
+  {% if talk.slides %}<li><a href="{{ talk.slides }}">View presentation slides{{ about }} <span aria-hidden="true">→</span></a></li>{% endif %}
+  {% if talk.slides_pdf %}<li><a href="{{ talk.slides_pdf }}" download>Download slides (PDF){{ about }} <span aria-hidden="true">↓</span></a></li>{% endif %}
+  {% for resource in talk.resources %}<li><a href="{{ resource.url }}">{{ resource.label }}{{ about }} <span aria-hidden="true">→</span></a></li>{% endfor %}
+  {% if talk.url and talk.url != talk.recording and talk.url != talk.slides %}<li><a href="{{ talk.url }}">{{ talk.cta }}{{ about }} <span aria-hidden="true">→</span></a></li>{% endif %}
+{% endcapture %}{% assign check = links | strip %}{% if check != "" %}<ul class="talk-links">{{ links }}</ul>{% endif %}

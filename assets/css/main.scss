@@ -571,6 +571,15 @@ PHOTO COIN
 .link-card-credit { display: block; margin-bottom: .8em; color: #6b7280; }
 div.link-card .link-card-cta { display: flex; flex-direction: column; gap: .2em; }
 .media-cards .clipping-quote { font-size: .88rem; }
+.media-cards .link-card p, .media-cards .link-card-credit { font-family: $font-family-sans-serif; font-weight: 400; text-align: left; }
+.media-cards .link-card p { font-size: .95rem; }
+.consult .story-hero .consult-intro + .consult-intro { margin-top: .8em; }
+/* Room for two links, so the first link lines up across a row. */
+.media-cards .link-card-cta { min-height: 3.4em; }
+.link-card-badge { align-self: flex-start; margin: -.4em 0 .8em; padding: .15em .7em; border-radius: 4px; background: #b80000; color: #fff; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.consult .bio-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6em 1em; }
+.bio-actions .consult-button { font: inherit; font-weight: 600; cursor: pointer; }
+.bio-actions .consult-button[hidden] { display: none; }
 .media-jump { font-size: .9em; }
 .media-enquiries { font-weight: 600; }
 

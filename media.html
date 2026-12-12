@@ -13,7 +13,8 @@ person_schema: true
   <div>
     <h1 class="consult-kicker">Media &amp; expert commentary.</h1>
     <h2 class="consult-title">Working on a technology story?</h2>
-    <p class="consult-intro">I’m Dr Ben Gorman, a researcher and educator. I can help explain what a piece of technology does, who it affects and what’s worth questioning.</p>
+    <p class="consult-intro">I’m Dr Ben Gorman, a computer science academic and technology commentator. I explain how technology works, who it affects and why it matters.</p>
+    <p class="consult-intro">Available for expert comment, live television, radio and podcast interviews.</p>
     <div class="home-actions media-actions">
       {% include email.html label="Media enquiries" class="consult-button consult-button-primary mail-button" %}
     </div>
@@ -25,7 +26,7 @@ person_schema: true
           <img src="/assets/images/benjamin-gorman-headshot.jpg" alt="Portrait of Dr Benjamin Gorman wearing a dark shirt.">
         </div>
         <div class="flip-back" aria-hidden="true">
-          <p class="flip-quote">I’ll break it down and not make it super verbose or academic – promise.</p>
+          <p class="flip-quote">Complex technology. Plain English. No unnecessary jargon. Promise.</p>
           <p class="flip-name">Ben</p>
         </div>
       </div>
@@ -36,11 +37,12 @@ person_schema: true
 
 <h2 class="consult-heading">What I can talk about</h2>
 <ol class="story-points">
-  <li><h3>AI, software and education</h3><p>What generative AI changes about learning and building software, and where human judgement still matters. I’m a <a href="/teaching">Google Higher Education Faculty AI Fellow</a>.</p></li>
-  <li><h3>Consumer technology</h3><p>Apps, devices and connected products, including what happens to them when <a href="https://www.theguardian.com/environment/2026/mar/14/nissan-leaf-app-shutdown-nissanconnect-ev-app">support is switched off</a>.</p></li>
-  <li><h3>Accessibility and inclusive design</h3><p>Who gets left out by technology and how to design for them, from subtitles to social media. It’s the focus of <a href="/publications">my research</a>.</p></li>
-  <li><h3>How people use technology</h3><p>Human-computer interaction and user experience: why some things are a pleasure to use and others aren’t.</p></li>
-  <li><h3>AI and creative work</h3><p>How AI tools are turning up in creative jobs, such as <a href="https://www.bbc.com/news/articles/cd034dzk4p0o">tattoo design</a>.</p></li>
+  <li><h3>Artificial intelligence</h3><p>How AI is changing everyday life, <a href="https://www.bbc.com/news/articles/cd034dzk4p0o">creative work</a> and the way we make decisions.</p></li>
+  <li><h3>Consumer technology</h3><p>Apps, gadgets, <a href="https://www.bbc.co.uk/news/technology-68426263">connected cars</a> and the technology we increasingly rely on.</p></li>
+  <li><h3>Digital ownership</h3><p>What happens when <a href="https://www.theguardian.com/environment/2026/mar/14/nissan-leaf-app-shutdown-nissanconnect-ev-app">software support ends</a>, subscriptions replace ownership and products stop working.</p></li>
+  <li><h3>Accessibility and inclusive design</h3><p>Who gets left out by technology, why it happens and <a href="/publications">what we can do about it</a>.</p></li>
+  <li><h3>Education and the future of work</h3><p>How AI and emerging technologies are changing learning, careers and the skills we need. I’m a <a href="/teaching">Google Higher Education Faculty AI Fellow</a>.</p></li>
+  <li><h3>How people use technology</h3><p>Why some technologies are intuitive, others frustrating, and what makes good design.</p></li>
 </ol>
 
 <h2 class="consult-heading">In the media</h2>
@@ -53,6 +55,10 @@ person_schema: true
     <p>Dr Benjamin Gorman is a Principal Academic in Computer Science at Bournemouth University and a Google Higher Education Faculty AI Fellow. He holds a PhD from the University of Dundee and specialises in how people interact with technology, with a particular focus on accessibility and user experience.</p>
     <p>He provides expert commentary on artificial intelligence, consumer technology, accessibility and education. He has been quoted by BBC News and The Guardian, and his broadcast experience includes radio interviews on BBC Radio Solent and live international television on BBC News.</p>
   </div>
+  <p class="bio-actions">
+    <button type="button" class="consult-button copy-bio" hidden>Copy biography</button>
+    <span class="copy-status" role="status"></span>
+  </p>
   <p><a href="/assets/images/benjamin-gorman-headshot.jpg" download="Dr-Benjamin-Gorman.jpg">Download headshot (JPEG) <span aria-hidden="true">↓</span></a></p>
 </section>
 
@@ -77,6 +83,7 @@ person_schema: true
   </div>
 </section>
 
+<script src="/assets/js/copy-bio.js?v={{ site.time | date: '%s' }}" defer></script>
 <script src="/assets/js/photo-flip.js?v={{ site.time | date: '%s' }}" defer></script>
 
 </article>

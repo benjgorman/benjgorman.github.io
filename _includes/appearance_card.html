@@ -8,6 +8,7 @@
     {% if include.item.image %}<img src="{{ include.item.image }}" alt="{{ include.item.image_alt | escape }}" loading="lazy">{% elsif quote %}<span class="clipping-topic">{{ include.item.topic }}</span><span class="clipping-quote">“{{ quote }}”</span><span class="clipping-byline">Ben Gorman, quoted</span>{% else %}<span class="paper-blank" aria-hidden="true"><span class="paper-doodle">{% if include.item.doodle %}{{ include.item.doodle }}{% elsif include.group == "media" %}📰{% else %}🎤{% endif %}</span><span class="paper-lines"></span></span>{% endif %}
   </span>
   <span class="paper-venue">{% if include.brief %}{{ include.item.short_venue | default: include.item.venue }}{% else %}{{ include.item.venue }}{% endif %}</span>
+  {% if include.item.badge %}<span class="link-card-badge">{{ include.item.badge }}</span>{% endif %}
   <h3>{{ include.item.title | escape }}</h3>
   {% if include.brief %}{% if include.item.summary %}<p>{{ include.item.summary }}</p>{% endif %}{% elsif include.item.note %}<p>{{ include.item.note }}</p>{% endif %}
   {% if include.item.credit %}<small class="link-card-credit">{{ include.item.credit }}</small>{% endif %}

@@ -1,5 +1,5 @@
 <div class="link-cards link-cards-three media-cards">
-  {% for item in site.data.appearances.media %}{% unless item.radio %}
+  {% for item in site.data.appearances.media %}{% unless item.radio or item.podcast %}
     {% include appearance_card.html item=item group="media" brief=true %}
   {% endunless %}{% endfor %}
 </div>
@@ -14,6 +14,30 @@
         <p class="story-venue">{{ item.venue }}</p>
         <p>{{ item.note }}</p>
         {% for resource in item.resources %}<a href="{{ resource.url }}">{{ resource.label }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endfor %}
+      </div>
+    </li>
+  {% endif %}{% endfor %}
+</ul>
+
+<h2 class="consult-heading">On podcasts</h2>
+<ul class="story-rows">
+  {% for item in site.data.appearances.media %}{% if item.podcast %}
+    <li>
+      <span class="story-when">{{ item.date | date: "%b %Y" }}</span>
+      <div class="talk-with-thumb">
+        <div>
+          <h3>{{ item.title | escape }}</h3>
+          <p class="story-venue">{{ item.venue }}</p>
+          <p>{{ item.note }}</p>
+          {% if item.url %}<a href="{{ item.url }}">{{ item.cta }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endif %}
+          {% for resource in item.resources %}<br><a href="{{ resource.url }}">{{ resource.label }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endfor %}
+        </div>
+        {% if item.image %}
+          <figure class="podcast-art">
+            <img class="talk-thumb" src="{{ item.image }}" alt="{{ item.image_alt | escape }}" loading="lazy">
+            {% if item.credit %}<figcaption>{{ item.credit }}</figcaption>{% endif %}
+          </figure>
+        {% endif %}
       </div>
     </li>
   {% endif %}{% endfor %}

@@ -580,6 +580,9 @@ div.link-card .link-card-cta { display: flex; flex-direction: column; gap: .2em;
 .consult .bio-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6em 1em; }
 .bio-actions .consult-button { font: inherit; font-weight: 600; cursor: pointer; }
 .bio-actions .consult-button[hidden] { display: none; }
+.podcast-art { flex: 0 0 10em; margin: 0; }
+.podcast-art .talk-thumb { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+.podcast-art figcaption { margin-top: .4em; font-size: .75rem; color: #6b7280; }
 .media-jump { font-size: .9em; }
 .media-enquiries { font-weight: 600; }
 

@@ -107,6 +107,7 @@ media:
       - label: "Read the related BBC News article"
         url: "https://www.bbc.com/news/articles/cd034dzk4p0o"
   - title: "How to Start a Career in Computer Science"
+    podcast: true
     venue: "Waddyado Careers Podcast · Podcast interview · July 2024"
     date: 2024-07-01
     url: "https://podcasts.apple.com/gb/podcast/how-to-start-a-career-in-computer-science-ben-gorman/id1750447379?i=1000663316395"

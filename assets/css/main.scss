@@ -940,6 +940,17 @@ HEADER
 #inner-header .nav-collapse a[aria-current] { opacity: 1; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 8px; }
 
 /*********************
+SECTION NAV AND CONTEXT LINKS
+*********************/
+.section-nav { display: flex; flex-wrap: wrap; gap: .5em; margin-bottom: 1.5em; }
+.section-nav a { padding: .25em .9em; border: 2px solid $main-blue; border-radius: 1.5em; font-family: Kreon, serif; font-weight: 700; color: #1b5fae; }
+.section-nav a:hover { background: #eaf2ff; color: #1b5fae; text-decoration: none; }
+.section-nav a[aria-current], .section-nav a[aria-current]:hover { background: #1b5fae; border-color: #1b5fae; color: #fff; }
+.section-nav a:focus-visible { outline: 3px solid $main-blue; outline-offset: 3px; }
+.consult .context-link { margin: .8em 0 0; font-size: .95rem; color: #555; }
+.context-link a { display: inline-block; color: #1b5fae; text-decoration: underline; text-underline-offset: 3px; }
+
+/*********************
 SERVICE, LIST AND ERROR PAGES
 *********************/
 .page-hero { grid-template-columns: 1fr; }

@@ -4,7 +4,8 @@
   link: /consultancy
 - name: Projects
   link: /projects
-- name: Publications
-  link: /publications
+- name: Media & Talks
+  link: /media/
+  sections: [/media, /talks]
 - name: About
   link: /about

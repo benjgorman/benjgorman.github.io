@@ -1,0 +1,5 @@
+{% comment %}Secondary navigation shared by the two Media & Talks pages.{% endcomment %}
+<nav class="section-nav" aria-label="Media and talks">
+  <a href="/media/"{% if page.url == "/media/" %} aria-current="page"{% endif %}>Media &amp; Commentary</a>
+  <a href="/talks"{% if page.url contains "/talks" %} aria-current="page"{% endif %}>Talks &amp; Speaking</a>
+</nav>

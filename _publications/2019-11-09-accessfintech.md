@@ -1,4 +1,6 @@
 ---
+redirect_from:
+  - /publications/socialmedia-accessibility-copy
 layout: publication
 category: 'Workshop'
 title: "accessFinTech: Designing Accessible Financial Technology"

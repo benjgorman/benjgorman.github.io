@@ -1,0 +1,24 @@
+{% comment %} Who the site is about. Keep this in step with what the home and media pages say. {% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ page.url | absolute_url | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ "/#person" | absolute_url | jsonify }},
+    "name": "Benjamin Gorman",
+    "alternateName": "Ben Gorman",
+    "honorificPrefix": "Dr",
+    "url": {{ "/" | absolute_url | jsonify }},
+    "image": {{ "/assets/images/benjamin-gorman-headshot.jpg" | absolute_url | jsonify }},
+    "jobTitle": "Principal Academic in Computer Science",
+    "worksFor": { "@type": "CollegeOrUniversity", "name": "Bournemouth University", "url": "https://www.bournemouth.ac.uk/" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Dundee", "url": "https://www.dundee.ac.uk/" },
+    "knowsAbout": ["Artificial intelligence", "AI in education", "Software development", "Consumer technology", "Accessibility", "Inclusive design", "Human-computer interaction", "User experience"],
+    "award": "Google Higher Education Faculty AI Fellowship (inaugural EMEA cohort, 2026)",
+    "contactPoint": { "@type": "ContactPoint", "contactType": "Media enquiries", "url": {{ "/media/#contact" | absolute_url | jsonify }} },
+    "sameAs": ["https://staffprofiles.bournemouth.ac.uk/display/bgorman"{% for link in site.social.links %}, {{ link | jsonify }}{% endfor %}]
+  }
+}
+</script>

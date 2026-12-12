@@ -862,6 +862,8 @@ TEACHING AND TALKS
 .story-quote { margin: 0 0 2em; padding-left: 1.4em; border-left: 4px solid $main-blue; }
 .consult .story-quote blockquote { margin: 0 0 .5em; padding: 0; border: 0; background: none; text-align: left; font-family: Kreon, serif; font-weight: 700; font-size: unquote("clamp(1.4rem, 4vw, 1.9rem)"); line-height: 1.25; color: #4A4A4A; }
 .story-quote figcaption > span { display: block; color: #6b7280; font-size: .9rem; }
+.media-actions { margin-top: 1.4em; }
+.media-bio { margin: 1em 0; padding: 1em 1.2em; background: #fff; border-radius: 12px; }
 
 @media only screen and (max-width: 700px) {
   .story-hero, .story-points { grid-template-columns: 1fr; }

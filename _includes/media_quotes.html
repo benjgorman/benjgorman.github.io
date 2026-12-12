@@ -1,0 +1,9 @@
+{% for item in site.data.appearances.media %}
+  <figure class="story-quote">
+    {% if item.quote %}<blockquote>“{{ item.quote }}”</blockquote>{% endif %}
+    <figcaption>
+      <a href="{{ item.url }}">{{ item.title | escape }} <span aria-hidden="true">→</span></a>
+      <span>{{ item.venue }}</span>
+    </figcaption>
+  </figure>
+{% endfor %}

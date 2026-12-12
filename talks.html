@@ -35,21 +35,14 @@ description: "Selected talks, conference presentations and media appearances fro
 </ul>
 
 <h2 class="consult-heading">In the media</h2>
-{% for item in site.data.appearances.media %}
-  <figure class="story-quote">
-    {% if item.quote %}<blockquote>“{{ item.quote }}”</blockquote>{% endif %}
-    <figcaption>
-      <a href="{{ item.url }}">{{ item.title | escape }} <span aria-hidden="true">→</span></a>
-      <span>{{ item.venue }}</span>
-    </figcaption>
-  </figure>
-{% endfor %}
+{% include media_quotes.html %}
 
 <section class="consult-contact">
   <svg class="consult-handshake" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg>
   <div class="consult-contact-copy">
     <h2>Invite me to speak.</h2>
     <p>For talks, panels and media comment.</p>
+    <p class="consult-email">Journalist? See <a href="/media/">topics, biography and photo</a>.</p>
   </div>
   <div class="consult-actions">
     {% include email.html label="Get in touch" class="consult-button consult-button-primary mail-button" %}

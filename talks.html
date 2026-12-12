@@ -35,7 +35,7 @@ description: "Invite Dr Benjamin Gorman to speak about AI, accessibility and hum
           {% if item.note %}<p>{{ item.note }}</p>{% endif %}
           {% include talk_links.html talk=item %}
         </div>
-        {% if item.slide_thumb %}<img class="talk-thumb" src="{{ item.slide_thumb }}" alt="Title slide for {{ item.title | escape }}" loading="lazy">{% endif %}
+        {% if item.slide_thumb %}<img class="talk-thumb" src="{{ item.slide_thumb }}" alt="{% if item.thumb_alt %}{{ item.thumb_alt | escape }}{% else %}Title slide for {{ item.title | escape }}{% endif %}" loading="lazy">{% endif %}
       </div>
     </li>
   {% endfor %}

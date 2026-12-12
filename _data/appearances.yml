@@ -4,7 +4,8 @@
 #   slides:      URL to view the slides online
 #   slides_pdf:  path to a PDF, e.g. /assets/files/talks/name.pdf
 #   resources:   list of reports or other links, each with a label and url
-#   slide_thumb: image of the title slide (16:9), e.g. /assets/images/talks/name-title.jpg
+#   slide_thumb: a 16:9 image of the title slide or the talk, e.g. /assets/images/talks/name-title.jpg
+#   thumb_alt:   describes that image when it is not the title slide
 # url and cta are the main link, also used by the homepage cards.
 talks:
   - title: "Mastering Google Scholar & Gemini Notebook"
@@ -54,6 +55,8 @@ talks:
     where: "ACM CHI 2021 · Research presentation · Virtual conference"
     note: "Exploring user preferences and design trade-offs in dynamically adapting subtitles to improve the media viewing experience."
     url: "https://www.youtube.com/watch?v=KVdB-1amzd4"
+    slide_thumb: "/assets/images/talks/adaptive-subtitles-chi-2021.jpg"
+    thumb_alt: "A frame from the recorded talk: a slide of questionnaire findings, with Ben Gorman speaking in the corner."
     cta: "Watch presentation"
   - title: "MirrorMirror: A Mobile Application to Improve Speechreading Acquisition"
     venue: "CHI 2018 · Montréal"
@@ -62,6 +65,8 @@ talks:
     url: "/publications/mirrormirror"
     cta: "Read about the paper"
     recording: "https://www.youtube.com/watch?v=ldKJsMhFbwE"
+    slide_thumb: "/assets/images/talks/mirrormirror-2018.jpg"
+    thumb_alt: "Ben Gorman presenting from a lectern, pointing towards the screen."
     slides: "https://www.slideshare.net/bengorman/mirrormirror-a-mobile-application-to-improve-speechreading-acquisition"
     image: "/assets/images/publications/mirrormirror.jpg"
   - title: "A Framework for Speechreading Acquisition Tools"

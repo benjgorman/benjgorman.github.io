@@ -848,7 +848,9 @@ TEACHING AND TALKS
 .consult .story-points h3, .consult .story-rows h3 { font-size: 1.15rem; line-height: 1.25; margin: .2em 0 .4em; padding: 0; }
 .story-panel { margin-top: 2.5em; padding: 1.6em; background: $pale-blue; border-radius: 20px; }
 .consult .story-panel h2 { font-size: 1.5rem; padding: 0 0 .4em; }
-.story-panel ul { display: flex; flex-wrap: wrap; gap: .2em 1.6em; font-family: Kreon, serif; font-weight: 700; font-size: 1.3rem; color: $main-blue; }
+.story-panel ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(14em, 1fr)); gap: .7em; margin-top: 1em; font-family: Kreon, serif; font-weight: 700; font-size: 1.1rem; line-height: 1.3; color: $main-blue; }
+.story-panel li { background: #fff; border-radius: 12px; padding: .7em 1em; }
+.story-panel .unit-level { display: block; margin-top: .15em; font-size: .85rem; font-weight: 400; color: #6b7280; }
 .story-rows li { display: grid; grid-template-columns: 8em 1fr; gap: 1em; padding: 1em 0; border-top: 1px solid #dde3ee; }
 .story-when { font-family: Kreon, serif; font-weight: 700; color: #6b7280; }
 .story-rows p { margin-bottom: .3em; }
@@ -886,6 +888,8 @@ Marker handwriting and an arrow, drawn in once the visitor scrolls.
   /* Stacked layout: keep room under the coin so the note covers nothing. */
   .home .home-photo { padding-bottom: 48px; }
   .coin-note { top: auto; bottom: 0; margin-top: 0; margin-left: -112px; }
+  /* The longer replies wrap inside the note rather than running off the screen. */
+  .coin-note .coin-note-text { min-width: 0; white-space: normal; font-size: 1.15rem; line-height: 1.2; }
 }
 
 @media (prefers-reduced-motion: reduce) {

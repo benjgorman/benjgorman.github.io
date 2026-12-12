@@ -9,15 +9,20 @@
 # url and cta are the main link, also used by the homepage cards.
 talks:
   - title: "Mastering Google Scholar & Gemini Notebook"
-    venue: "Google for Education · Oct 2026"
+    venue: "Google Edu on Air · Oct 2026"
     when: "Oct 2026"
-    where: "Google for Education"
+    where: "Google for Education · Edu on Air"
     date: 2026-10-28
     url: "https://www.youtube.com/watch?v=An0-FrvfcAE"
     recording: "https://www.youtube.com/watch?v=An0-FrvfcAE"
     home: true
     cta: "Watch the session"
     image: "/assets/images/talks/google-scholar-gemini.jpg"
+    slide_thumb: "/assets/images/talks/google-scholar-gemini.jpg"
+    thumb_alt: "A frame from the session: Google Scholar on screen, beside Helen Condé of Google for Education and Ben Gorman."
+    resources:
+      - label: "About the Edu on Air series"
+        url: "https://educationonair.withgoogle.com/events/edu-on-air-he"
   - title: "Beyond the Output: Designing AI for Learning"
     venue: "Google London · Oct 2026"
     when: "Oct 2026"

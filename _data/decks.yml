@@ -1,0 +1,21 @@
+# Text alternatives for the slide viewer, one per slide image in assets/images/talks/slides/<deck>/.
+# Say what the slide shows, briefly. Update these whenever the images change.
+jisc-2025:
+  - "Title slide: Accessible by Default? AI Tools and the Skills We Can’t Afford to Lose. Dr Benjamin M. Gorman, Bournemouth University."
+  - "AI development, the illusion of progress. A simple form that looks accessible and ticks the boxes, but is it usable?"
+  - "What AI gets wrong: it mirrors inaccessible patterns, misses visual accessibility, and has no ethics, just output. An example shows a plain div used as a button."
+  - "Skills we can’t afford to lose: prompting is not judgement, AI does not understand users, and critical evaluation still needs teaching."
+  - "Where AI can support: models can meet WCAG standards when clearly asked, but understanding still matters and human review is key."
+  - "Where AI can support: developers can set accessibility rules up front, for example in a Prompty file, so tools follow them without being asked each time."
+  - "So, accessible by default? AI doesn’t know what accessibility is, and doesn’t check unless we do. It mirrors us, and we’re still learning."
+beyond-the-output:
+  - "Title slide: Beyond the Output, Designing AI for Learning. Dr Benjamin Gorman, Bournemouth University, Google for Education Higher Education Faculty AI Fellowship."
+  - "Higher education doesn’t have an AI problem. It has an output-generation problem."
+  - "We’ve been rewarding outputs for decades: essays, reports, code, videos and dissertations. We assess the output and infer the learning."
+  - "Changing what we assess: half of final-year dissertation assessment through presentation or viva-style evaluation, and holistic assessment in my Software Engineering unit."
+  - "What students told us, on a scale of 1 to 5. Accepted AI code because it worked, not because they understood it: 2.9. Fundamentals give more confidence using AI: 3.2. Better able to spot mistakes in AI code: 3.4. Exploratory poll, 58 to 69 responses."
+  - "Same AI, similar output, different understanding. Without foundations, AI helps produce the output. With them, students can also explain, evaluate and improve it."
+  - "What if AI noticed when students repeatedly outsourced a skill they were meant to be developing, and adapted its help to build understanding?"
+  - "Borrowing from video games: balance challenge with ability, with guided challenges, feedback and progression. The reward is mastering the task."
+  - "An unofficial concept: asked to fix React code again, the assistant offers to work through it together, or to show the fix."
+  - "Make understanding the reward. Can we design AI experiences that make developing understanding more rewarding than simply producing the answer?"

@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<article class="consult page-story slides-page">
+
+{% include media_nav.html %}
+
+<h1 class="consult-kicker">{{ page.title | escape }}</h1>
+<p class="story-venue">{{ page.venue }}</p>
+
+{% include slide_viewer.html deck=page.deck %}
+
+<p class="slides-note">Use the buttons, swipe, or select the slides and use the arrow keys. For a copy of the slides, {% include email.html label="email me" %}.</p>
+
+<p><a href="/talks"><span aria-hidden="true">←</span> All talks</a></p>
+
+</article>

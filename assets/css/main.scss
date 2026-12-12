@@ -957,6 +957,26 @@ SECTION NAV AND CONTEXT LINKS
 .context-link a { display: inline-block; color: #1b5fae; text-decoration: underline; text-underline-offset: 3px; }
 
 /*********************
+SLIDE VIEWER
+*********************/
+.slide-viewer { margin: 1em 0; }
+.slide-viewer:focus-visible { outline: 3px solid $main-blue; outline-offset: 4px; }
+.slide-stage .slide { display: block; width: 100%; height: auto; border: 1px solid #dde3ee; border-radius: 12px; -webkit-user-select: none; user-select: none; }
+.slide-stage .slide + .slide { margin-top: 1em; }
+.slide-stage .slide[hidden] { display: none; }
+.is-ready .slide-stage .slide { margin-top: 0; }
+.slide-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .6em 1em; margin-top: .8em; }
+.slide-controls[hidden], .slide-controls button[hidden] { display: none; }
+.slide-controls button { padding: .35em 1.1em; border: 2px solid $main-blue; border-radius: 1.5em; background: #fff; color: #1b5fae; font-family: Kreon, serif; font-weight: 700; cursor: pointer; }
+.slide-controls button:hover { background: #eaf2ff; }
+.slide-controls button:focus-visible { outline: 3px solid $main-blue; outline-offset: 3px; }
+.slide-controls button[aria-disabled="true"] { border-color: #9aa5b8; color: #6b7280; background: #fff; cursor: default; }
+.slide-count { min-width: 4em; text-align: center; font-weight: 700; color: #555; }
+.slide-viewer:fullscreen { display: flex; flex-direction: column; justify-content: center; margin: 0; padding: 1em; background: #fff; }
+.slide-viewer:fullscreen .slide { max-height: 85vh; object-fit: contain; border: 0; }
+.slides-note { font-size: .95rem; color: #555; }
+
+/*********************
 SERVICE, LIST AND ERROR PAGES
 *********************/
 .page-hero { grid-template-columns: 1fr; }

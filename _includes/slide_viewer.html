@@ -1,0 +1,20 @@
+{% comment %}
+  One slide at a time, from images in assets/images/talks/slides/<deck>/.
+  Without JavaScript every slide is listed, one under the other.
+{% endcomment %}{% assign slides = site.data.decks[include.deck] %}
+<div class="slide-viewer" role="region" aria-label="Presentation slides">
+  <div class="slide-stage">
+    {% for alt in slides %}
+      {% assign number = forloop.index | prepend: "0" | slice: -2, 2 %}
+      <img class="slide" src="/assets/images/talks/slides/{{ include.deck }}/{{ number }}.jpg" width="1600" height="900" alt="Slide {{ forloop.index }} of {{ forloop.length }}. {{ alt | escape }}" draggable="false"{% unless forloop.first %} loading="lazy"{% endunless %}>
+    {% endfor %}
+  </div>
+  <div class="slide-controls" hidden>
+    <button type="button" data-slide="previous"><span aria-hidden="true">←</span> Previous</button>
+    <span class="slide-count" aria-hidden="true"></span>
+    <button type="button" data-slide="next">Next <span aria-hidden="true">→</span></button>
+    <button type="button" data-slide="full" hidden>Full screen</button>
+  </div>
+  <p class="slide-status sr-only" role="status"></p>
+</div>
+<script src="/assets/js/slide-viewer.js?v={{ site.time | date: '%s' }}" defer></script>

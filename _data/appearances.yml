@@ -82,3 +82,35 @@ media:
     topic: "AI & creative work"
     quote: "The human element is still in there"
     cta: "Read the article"
+  - title: "Tattoo Technology"
+    venue: "BBC Radio Solent · Radio interview · 4 March 2026"
+    date: 2026-03-04
+    note: "Expert commentary on AI and tattoo design, broadcast during the breakfast programme at approximately 08:08."
+    resources:
+      - label: "Read the related BBC News article"
+        url: "https://www.bbc.com/news/articles/cd034dzk4p0o"
+  - title: "How to Start a Career in Computer Science"
+    venue: "Waddyado Careers Podcast · Podcast interview · July 2024"
+    date: 2024-07-01
+    url: "https://podcasts.apple.com/gb/podcast/how-to-start-a-career-in-computer-science-ben-gorman/id1750447379?i=1000663316395"
+    note: "A 46-minute conversation exploring the impact of AI on software development careers, pathways into the technology industry, computer science education and alternatives to traditional university degrees."
+    cta: "Listen to podcast"
+    resources:
+      - label: "View on Waddyado"
+        url: "https://www.waddyado.com/blog/how-to-start-a-career-in-computer-science-ben-gorman-podcast-mm9c19cs/"
+  - title: "Technology Obsolescence and Consumer Rights"
+    venue: "BBC Radio Solent · Two radio interviews · 5 March 2024"
+    date: 2024-03-05
+    note: "Expert commentary on Nissan’s withdrawal of connected vehicle services and the wider implications of manufacturers ending software support for consumer technology, including Apple and Sonos products. Appeared on two separate BBC breakfast programmes: West Dorset Breakfast (07:05) and Breakfast with Alun Newman (08:25)."
+  - title: "Nissan accused of dumping its electric car pioneers"
+    venue: "BBC News · Expert commentary · March 2024"
+    date: 2024-03-04
+    url: "https://www.bbc.co.uk/news/technology-68426263"
+    note: "Expert commentary on the withdrawal of connected vehicle services, software obsolescence and the implications for consumers who purchase technology-dependent products."
+    cta: "Read article"
+  - title: "Exploring the Accessibility of Crypto Technologies"
+    venue: "Haptics DAO · Expert interview · January 2024"
+    date: 2024-01-01
+    url: "https://www.youtube.com/watch?v=OIPtsEkj6ho"
+    note: "Invited expert interview alongside Dr Garreth Tigwell (Rochester Institute of Technology), discussing cryptocurrency accessibility, inclusive design and accessibility research. Produced as part of Haptics DAO’s Ethereum Foundation-funded research project."
+    cta: "Watch interview"

@@ -2,8 +2,19 @@
   <figure class="story-quote">
     {% if item.quote %}<blockquote>“{{ item.quote }}”</blockquote>{% endif %}
     <figcaption>
-      <a href="{{ item.url }}">{{ item.title | escape }} <span aria-hidden="true">→</span></a>
+      {% if item.url %}
+        <a href="{{ item.url }}">{{ item.title | escape }} <span aria-hidden="true">→</span></a>
+      {% else %}
+        <strong class="story-quote-title">{{ item.title | escape }}</strong>
+      {% endif %}
       <span>{{ item.venue }}</span>
+      {% if item.note %}
+        <p>{{ item.note }}</p>
+        {% if item.url %}<a href="{{ item.url }}">{{ item.cta }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>{% endif %}
+      {% endif %}
+      {% for resource in item.resources %}
+        {% if item.url or forloop.index > 1 %}<br>{% endif %}<a href="{{ resource.url }}">{{ resource.label }}<span class="sr-only">: {{ item.title | escape }}</span> <span aria-hidden="true">→</span></a>
+      {% endfor %}
     </figcaption>
   </figure>
 {% endfor %}

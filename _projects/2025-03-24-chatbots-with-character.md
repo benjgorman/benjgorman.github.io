@@ -59,4 +59,4 @@ Santa is another matter entirely. He shares pictures, asks questions and occasio
 
 ## Showing, not just saying
 
-None of this needed unfamiliar tools. It needed some imagination, and a decision about every detail: how a character talks, what it sends back, what it does when you type nonsense. That's the part I wanted students to see me enjoying.
+Both chatbots use familiar software engineering concepts, but offer very different experiences. I wanted to show students how much room there is for creativity, even when working with the fundamentals.

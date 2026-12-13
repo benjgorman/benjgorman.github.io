@@ -51,6 +51,25 @@ We also wondered what the people sending them think is going on. In our 2024 stu
 
 In our 2024 study, 88 of 116 sighted participants ranked a written preview of what a screen reader would say above the other options.
 
+Here’s what that looked like. Same message, three ways.
+
+<figure>
+<img src="/assets/images/project_images/emoji-study-none.jpg" alt="A chat message box containing “That’s great!” and three crying with laughter emoji, with nothing else shown." width="724" height="256" loading="lazy">
+<figcaption>No help at all.</figcaption>
+</figure>
+
+<figure>
+<img src="/assets/images/project_images/emoji-study-preview.jpg" alt="The same message box with a preview above it, marked with a speaker icon: “That’s great!” and then “Face with Tears of Joy” written out three times." width="724" height="256" loading="lazy">
+<figcaption>The preview: what a screen reader would say.</figcaption>
+</figure>
+
+<figure>
+<img src="/assets/images/project_images/emoji-study-alert.jpg" alt="The same message box with a warning above it: the emoji appears three times, and emoji descriptors may be voiced consecutively." width="724" height="256" loading="lazy">
+<figcaption>The alert: a warning about what might go wrong.</figcaption>
+</figure>
+
+<p class="media-credit">Images cropped from Griggio, Gorman and Tigwell, <a href="https://doi.org/10.1145/3641014">Party Face Congratulations!</a> (2024), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+
 ## What can you do?
 
 Use fewer of them, one 😂 gets the joke across. Put them at the end of your sentence, so “It is sunny today ☀️”. Say the important bit in words, and don’t leave an emoji to do that job for you. And keep them out of your username, or at least stick them after your name.

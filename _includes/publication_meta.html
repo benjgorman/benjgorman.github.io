@@ -1,0 +1,16 @@
+{%- comment -%} schema.org data for publication pages. {%- endcomment -%}
+{%- assign names = page.authors | normalize_whitespace | replace: ", and ", ", " | replace: " and ", ", " | split: ", " -%}
+{%- if page.link contains "dl.acm.org/doi/" -%}{%- assign doi = page.link | split: "/doi/" | last | remove: "abs/" -%}{%- endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ page.title | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "author": [{% for name in names %}{ "@type": "Person", "name": {{ name | jsonify }}{% if name contains "Gorman" %}, "@id": {{ "/#person" | absolute_url | jsonify }}{% endif %} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "datePublished": "{{ page.year-published }}"{% if page.abstract %},
+  "abstract": {{ page.abstract | strip | jsonify }}{% endif %}{% if doi %},
+  "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ doi | jsonify }} },
+  "sameAs": {{ doi | prepend: "https://doi.org/" | jsonify }}{% endif %}
+}
+</script>

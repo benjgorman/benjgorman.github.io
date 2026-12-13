@@ -5,30 +5,44 @@ title: "Emoji Accessibility"
 image: "/assets/images/project_images/emoji-thumbnail.png"
 card_image: "/assets/images/thumbs/emoji-thumbnail.webp"
 thumb_alt: "Two example tweets crowded with emoji: one from Dr Joe Bloggs travelling to the CHI 2020 conference, with emoji in the name, mid-sentence and as digits; one from a rail company announcing that lines have reopened, with some emoji showing as missing symbols."
-excerpt: How accessible are emoji for people with visual impairments?
 category: "Research Projects"
-description: "Emoji are graphical symbols that appear in many aspects of our lives. Worldwide, around 36 million people are blind and 217 million have a moderate to severe visual impairment. This portion of the population may use and encounter emoji, yet it is unclear what accessibility challenges emoji introduce. We first conducted an online survey with 58 visually impaired participants to understand how they use and encounter emoji online, and the challenges they experience. We then conducted 11 interviews with screen reader users to understand more about the challenges reported in our survey findings. Our interview findings demonstrate that technology is both an enabler and a barrier, emoji descriptors can hinder communication, and therefore the use of emoji impacts social interaction. Using our findings from both studies, we propose best practice when using emoji and recommendations to improve the future accessibility of emoji for visually impaired people."
 associated-publications:
   emoji-accessibility: "Emoji Accessibility for Visually Impaired People"
+  party-face: "Party Face Congratulations! Exploring Design Ideas to Help Sighted Users with Emoji Accessibility when Messaging with Screen Reader Users"
 collaborators:
   - Dr Garreth Tigwell, Rochester Institute of Technology
   - Dr Rachel Menzies - The University of Dundee
 role: "Co-author"
+heading: "Are emojis accessible?"
+full_title: "Are emojis accessible? How screen readers read emoji | Benjamin Gorman"
+description: "Screen readers read each emoji’s name aloud. What our studies with visually impaired people found, and how to use emoji accessibly."
+excerpt: How accessible are emoji for people with visual impairments?
+intro: false
 ---
+
+*By Dr Ben Gorman. Updated 13 December 2026.*
+
+**Not always.** A screen reader reads each emoji’s name out loud. So 😂😂😂 can become “face with tears of joy, face with tears of joy, face with tears of joy”, and “It is ☀️ today” becomes “It is sun today”. Emoji can work well, as long as you think about how they sound.
 
 {% include emoji_demo.html %}
 
-## Best Practice When Using Emoji
-People who use emoji should consider the sender, the reader or recipient, and the platform that is being used to both send and receive the emoji. Understanding the needs of the end user should be a primary consideration.
+<p class="big-stat"><strong>45 of 58</strong> visually impaired people we surveyed came across emoji at least once a day.</p>
 
-- 1) **Number of Emoji:** Repeated emoji can cause considerable annoyance and frustration. If you wish to say that something is amusing and are using the ‘Face with Tears of Joy’ emoji, consider that each time you add that emoji may increase the number of times the descriptor is read out. Therefore, consider how many emoji are necessary in content.
+## What we found
 
-> “So funny! :joy::joy::joy::joy::joy::joy:” vs. “So funny! :joy::joy::joy:”
+**The names don’t always fit.** We interviewed 11 screen reader users. They told us an emoji’s name can describe the picture badly, or take ages to say. Different screen readers may even name the same emoji differently.
 
-- 2) **Placement of Emoji:** Consider that a sentence with emoji will be read by a screen reader as if the emoji were text. This is especially important because the descriptors may not match with your expectations (e.g.,   is read as “sun”, not “sunny”). Emoji in usernames (such as on Twitter) should be avoided. At a minimum, consider placing emoji at the end of your username, which means that screen reader users can skip past the emoji once they understand who is posting. Therefore, consider placing decorative emoji at the end of content, or at a minimum at the end of each line of content.
+**Messages can get lost.** Some people ignored conversations full of emoji, and missed something important buried inside.
 
-> "It is :sunny: today." vs. "It is sunny today :sunny:."
+**Senders often have to guess.** We asked 116 sighted people to edit messages for a friend who uses a screen reader. Many just deleted the emoji, losing the tone. Some swapped in text that doesn’t work either: “\*drops mic\*” can be read as “star drops mic star”. When we showed them what the screen reader would say, 88 of the 116 ranked that above a warning or no help at all.
 
-- 3) **Purpose of Emoji:** The descriptors for emoji are not always a clear indication of the visual design or the emotive intent. Such information should also be represented in the surround- ing text. Therefore, consider that emoji (or the descriptor) should not be used to convey critical information in content.
+## How do you use emoji accessibly?
 
-- 4) **Consideration of Reader:** An understanding of how differ- ent users can perceive emoji is important. When your emoji has a greater reach (such as on a public platform), there is a greater chance that the emoji will be encountered by visually impaired people. Therefore, consider the wider context before using emoji and ensure that the accessibility of your content is evaluated before sending or sharing.
+- **Use fewer.** One 😂 gets the joke across.
+- **Put them at the end.** “It is sunny today ☀️”.
+- **Say the important bit in words.** Don’t leave an emoji to carry the meaning.
+- **Keep them out of your username**, or at least put them after your name.
+
+If you make apps, show people an emoji’s name while they are choosing it.
+
+*These were small studies of what people told us, and screen readers keep changing. Some group repeated emoji (“three grinning face”).*

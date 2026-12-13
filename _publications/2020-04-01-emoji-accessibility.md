@@ -2,6 +2,7 @@
 layout: publication
 category: 'Full Conference Paper'
 title: "Emoji Accessibility for Visually Impaired People"
+description: "How visually impaired people use and encounter emoji: a survey of 58 people and 11 interviews with screen reader users. CHI 2020."
 authors: Garreth W. Tigwell, Benjamin M. Gorman, Rachel Menzies
 year-published: 2020
 venue: "CHI '20: Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems"

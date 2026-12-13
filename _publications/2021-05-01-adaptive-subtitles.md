@@ -2,6 +2,7 @@
 layout: publication
 category: 'Full Conference Paper'
 title: "Adaptive Subtitles: Preferences and Trade-Offs in Real-Time Media Adaption"
+description: "Choosing whose subtitles you see in real time: a questionnaire with 102 people and an evaluation with 19. CHI 2021."
 authors: Benjamin M. Gorman, Michael Crabb, Michael Armstrong
 year-published: 2021
 venue: "CHI '21: Proceedings of the 2021 CHI Conference on Human Factors in Computing Systems"

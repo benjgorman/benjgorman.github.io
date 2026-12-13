@@ -7,95 +7,77 @@ card_image: "/assets/images/thumbs/adaptive-subs-thumb.webp"
 thumb_alt: "A phone held in front of a subtitled TV shows the Adaptive Subtitles app for Would I Lie to You?, with Play and Pause buttons and a colour for each person’s subtitles."
 excerpt: "Investigating how real-time control over subtitles affects viewer experience, understanding, and accessibility."
 category: "Research Projects"
-description: "A study exploring how audiences personalise subtitle visibility in real-time. Through survey analysis and prototype evaluation, the research identifies how adaptive, speaker-selective subtitles can improve engagement and reduce distraction."
+hero: "/assets/images/project_images/adaptive-subs-setup.jpg"
 role: "First author"
 associated-publications:
   adaptive-subtitles: "Adaptive Subtitles: Preferences and Trade-Offs in Real-Time Media Adaption"
 collaborators:
   - Michael Crabb
   - Michael Armstrong
+heading: "Can subtitles be distracting?"
+full_title: "Can subtitles be distracting? Research on choosing whose lines you see | Benjamin Gorman"
+description: "Why 102 people use subtitles, and what 19 found when they could choose whose lines appeared on screen."
 intro: false
 ---
 
-Subtitles are widely used to improve comprehension of media. They support language learning, assist people with hearing differences, and counter noisy viewing environments. Yet, subtitles can also divide attention. Some viewers report distraction, reduced immersion, or fatigue when reading while watching — suggesting that subtitles work best when they match individual preference, context, and cognitive load.
+*By Dr Ben Gorman. Updated 13 December 2026.*
 
-This project investigated how audiences currently use subtitles and what challenges they face. The research focused particularly on the idea of **personalisation**, exploring how giving viewers real-time control over subtitle visibility — down to the level of individual speakers — might improve both accessibility and enjoyment.
+**Yes, they can be.** Subtitles help you follow what is said, but they can also pull your eyes away from the picture. Letting people choose *whose* lines get subtitled helped some viewers focus, though it took more effort.
 
----
+<p class="big-stat">Only <strong>14 of 102</strong> people we asked gave hearing loss as a reason for using subtitles.</p>
 
-## Why Explore Personalised Subtitle Control?
+## Why do people turn subtitles on?
 
-Viewers differ in how they consume media:
+<figure class="bar-chart">
+<figcaption>Reasons for using subtitles, out of 102 people. They could pick more than one.</figcaption>
+<ul>
+<li><span>Understanding context</span> <b>37</b><i aria-hidden="true" style="width: 100%"></i></li>
+<li><span>Translation into my own language</span> <b>35</b><i aria-hidden="true" style="width: 95%"></i></li>
+<li><span>Noisy surroundings</span> <b>34</b><i aria-hidden="true" style="width: 92%"></i></li>
+<li><span>Poor sound in the programme</span> <b>33</b><i aria-hidden="true" style="width: 89%"></i></li>
+<li><span>Reinforcing language</span> <b>30</b><i aria-hidden="true" style="width: 81%"></i></li>
+<li><span>International accents</span> <b>26</b><i aria-hidden="true" style="width: 70%"></i></li>
+<li><span>Regional accents</span> <b>23</b><i aria-hidden="true" style="width: 62%"></i></li>
+<li><span>Watching somewhere quiet</span> <b>22</b><i aria-hidden="true" style="width: 59%"></i></li>
+<li><span>National accents</span> <b>16</b><i aria-hidden="true" style="width: 43%"></i></li>
+<li class="is-highlight"><span>Hearing loss</span> <b>14</b><i aria-hidden="true" style="width: 38%"></i></li>
+<li><span>Busy on another device</span> <b>10</b><i aria-hidden="true" style="width: 27%"></i></li>
+</ul>
+</figure>
 
-- some need constant subtitles for clarity  
-- others only use them selectively  
-- many switch them on or off depending on environment  
-- some prefer visual focus over reading  
-- multilingual viewers may need subtitles for certain characters or accents  
+Accents came up a lot: 63 of the 102 had struggled to understand one on a programme.
 
-Traditional subtitle systems offer binary choice: **all subtitles or none**. We hypothesised that more granular control could create a better balance between readability and immersion.
+## What if you only subtitled some people?
 
----
+We built an app that turned a phone into a remote, with a button for each speaker. Then 19 people tried it on clips from TV and film.
 
-## Study Design
+<figure>
+<img src="/assets/images/project_images/adaptive-subs-controller.jpg" alt="The controller screen for Would I Lie to You?, with Play and Pause buttons and a colour-coded card for each of six speakers. Only Lee Mack’s card is switched on." loading="lazy">
+<figcaption>The phone: here only Lee Mack is switched on.</figcaption>
+</figure>
 
-The research was conducted in two main phases:
+<figure>
+<img src="/assets/images/project_images/adaptive-subs-chosen.jpg" alt="Three panellists on Would I Lie to You? with one short subtitle, “Wow.”, in cyan." loading="lazy">
+<figcaption>The TV with Lee Mack’s subtitles only…</figcaption>
+</figure>
 
-### 1. Online Questionnaire – 102 Participants
+<figure>
+<img src="/assets/images/project_images/adaptive-subs-everyone.jpg" alt="The same shot with a full row of subtitles from three speakers in white, cyan and magenta." loading="lazy">
+<figcaption>…and with everyone’s, as usual.</figcaption>
+</figure>
 
-The survey explored:
+**They could read less and watch more.** Some subtitled just the person with an unfamiliar accent. On a quiz show, most subtitled the host. One left the contestants off so they didn’t give away the answers.
 
-- when and why people enable subtitles  
-- perceived benefits in comprehension  
-- perceived drawbacks including distraction  
-- preferences for control and customisation  
+**But it felt like work.** People had to look down at the phone, pick speakers and match them to faces on screen.
 
-These findings formed the design requirements for a new adaptive approach.
+<iframe src="https://www.youtube.com/embed/KVdB-1amzd4" title="Video: the CHI 2021 presentation on Adaptive Subtitles" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
 
-### 2. Prototype Evaluation – 19 Participants
+## What should designers take from this?
 
-We then developed **Adaptive Subtitles**, a real-time interface where viewers can enable or disable subtitles on a per-speaker basis while watching. Participants used the prototype to explore:
+- Give viewers more choice than just on or off.
+- Help them learn who’s who before asking them to choose.
+- Remember their settings, especially across a series.
 
-- interaction trade-offs  
-- cognitive load vs clarity  
-- comfort and usability over time  
+*This was a short lab study, and only two of the 19 reported hearing loss. It doesn’t tell us whether the idea works for deaf or hard of hearing viewers.*
 
-The study assessed whether dynamic control helped viewers feel more in command of their viewing experience.
-
----
-
-## Key Findings
-
-The evaluation revealed several insights.
-
-- **Personalisation improved viewing enjoyment**  
-  Participants reported that being able to limit subtitles to specific characters reduced screen clutter and helped focus attention.
-
-- **Granular control supported cognitive balance**  
-  Viewers toggled subtitles strategically — enabling them for complex dialogue, unfamiliar accents, or key plot revelations.
-
-- **Structured onboarding was crucial**  
-  Clear guidance helped viewers understand the benefit of selective control and prevented overload from too many options.
-
-- **Trade-offs were accepted when transparent**  
-  When the system made benefits and limitations visible, participants were more confident in adapting subtitles dynamically.
-
-Overall, the study demonstrated that **real-time adaptive subtitles can improve viewing experiences when supported by thoughtful interaction design and guided user onboarding**.
-
----
-
-## Implications & Future Work
-
-This research suggests new directions for media accessibility and content personalisation:
-
-- context-aware subtitles that adapt automatically  
-- profiles for focus, accessibility, education, or multi-language viewing  
-- real-time speaker highlighting for group scenes  
-- emotion-aware or scene-aware subtitle behaviour  
-- integration into streaming platforms and VP environments  
-
-Personalisation signals an evolution in how audiences interact with media — not just as passive viewers, but as agents tailoring content to their preferences, needs, and contexts.
-
----
-
-Adaptive Subtitles contributes to ongoing research into viewer-centred accessibility design, emphasising control, clarity, and intentional choice as core elements of better media engagement.
+<p class="media-credit">Images of <em>Would I Lie To You?</em>, including the programme artwork, cast photos and subtitles, belong to their original rights holders. All rights remain with the original owners. They are shown here only to illustrate our research, carried out with a co-author from BBC Research and Development.</p>

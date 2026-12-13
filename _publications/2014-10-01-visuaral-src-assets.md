@@ -2,6 +2,7 @@
 layout: publication
 category: 'Short Paper'
 title: "VisAural: a wearable sound-localisation device for people with impaired hearing"
+description: "VisAural, a wearable sound-localisation device for people with impaired hearing, tested with nine participants. ASSETS 2014."
 authors: "Benjamin M. Gorman"
 venue: "Proceedings of the 16th international ACM SIGACCESS conference on Computers & accessibility"
 year-published: 2014

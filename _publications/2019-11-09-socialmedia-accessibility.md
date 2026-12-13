@@ -2,6 +2,7 @@
 layout: publication
 category: 'Workshop'
 title: "Addressing the Accessibility of Social Media"
+description: "A CSCW 2019 workshop on the accessibility barriers people with disabilities face on social media, and how to address them."
 authors: "Cole Gleason, Patrick Carrington, Lydia B. Chilton, Benjamin M Gorman, Hernisa Kacorri, Andrés Monroy-Hernández, Meredith Ringel Morris, Garreth W. Tigwell, and Shaomei  Wu"
 year-published: 2019
 venue: "Extended Abstracts of the 2019 CSCW Conference"

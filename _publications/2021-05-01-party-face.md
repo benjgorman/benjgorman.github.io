@@ -1,7 +1,9 @@
 ---
 layout: publication
+date: 2024-04-01
 category: 'Full Conference Paper'
 title: "Party Face Congratulations! Exploring Design Ideas to Help Sighted Users with Emoji Accessibility when Messaging with Screen Reader Users"
+description: "Two designs to help sighted people write messages with emoji that work with screen readers, studied with 116 participants. CSCW 2024."
 authors: Carla F Griggio, Benjamin M Gorman, Garreth W Tigwell
 year-published: 2024
 venue: "Proceedings of the ACM on Human-Computer Interaction, Volume 8, Issue CSCW1 2024"

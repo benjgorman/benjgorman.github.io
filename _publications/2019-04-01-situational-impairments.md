@@ -2,6 +2,7 @@
 layout: publication
 category: 'Workshop'
 title: "Addressing the Challenges of Situationally-Induced Impairments and Disabilities in Mobile Interaction"
+description: "A CHI 2019 workshop on understanding, sensing and adapting to situationally-induced impairments in mobile interaction."
 authors: "Garreth W. Tigwell, Zhanna  Sarsenbayeva, Benjamin M Gorman, David R. Flatla, Jorge Gonçalves, Yeliz Yeşilada, and Jacob O Wobbrock"
 year-published: 2019
 venue: "Extended Abstracts of the 2019 CHI Conference on Human Factors in Computing Systems"

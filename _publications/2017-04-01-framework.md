@@ -2,6 +2,7 @@
 layout: publication
 category: 'Full Conference Paper'
 title: "A Framework for Speechreading Acquisition Tools"
+description: "A framework for designing tools that help people learn to speechread, built from interviews with seven speechreading tutors. CHI 2017."
 authors: "Benjamin M. Gorman and David R. Flatla"
 venue: "CHI '17: Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems"
 year-published: 2017

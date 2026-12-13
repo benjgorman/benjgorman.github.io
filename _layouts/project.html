@@ -9,7 +9,7 @@ partners and funding add to the facts panel.
 <article class="project">
   <header class="project-header">
     <p class="project-kicker"><a href="/projects">Projects</a> <span aria-hidden="true">/</span> {{ page.category }} · {{ page.date | date: "%Y" }}</p>
-    <h1 class="project-title">{{ page.title }}</h1>
+    <h1 class="project-title">{{ page.heading | default: page.title }}</h1>
     <p class="project-summary">{{ page.excerpt | strip_html }}</p>
   </header>
 
@@ -37,7 +37,8 @@ partners and funding add to the facts panel.
     {% unless page.intro == false %}
       {% capture newline %}
 {% endcapture %}
-      {% assign paragraphs = page.description | split: newline %}
+      {% assign intro_text = page.intro_text | default: page.description %}
+      {% assign paragraphs = intro_text | split: newline %}
       {% for paragraph in paragraphs %}{% assign text = paragraph | strip %}{% if text != "" %}<p>{{ text }}</p>{% endif %}{% endfor %}
     {% endunless %}
 

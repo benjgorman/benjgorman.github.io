@@ -2,6 +2,7 @@
 layout: publication
 category: 'Short Paper'
 title: "ASSETS 2015 Doctoral Consortium Project Summary: Reducing Viseme Confusion in Speech-Reading"
+description: "A doctoral consortium summary of PhonemeViz, a phoneme visualisation to help speech-readers tell apart sounds that look alike."
 authors: "Benjamin M. Gorman"
 year-published: 2015
 venue: "ASSETS 2015 Doctoral Consortium"

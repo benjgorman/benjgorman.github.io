@@ -2,8 +2,10 @@
 redirect_from:
   - /publications/socialmedia-accessibility-copy
 layout: publication
+date: 2024-10-01
 category: 'Workshop'
 title: "accessFinTech: Designing Accessible Financial Technology"
+description: "An ASSETS 2024 workshop on building a research agenda for accessible and inclusive financial technology."
 authors: "Jiamin Dai, Benjamin M Gorman, Garreth W Tigwell, Helena Marie Lyhme, Belén Barros Pena, Karyn Moffatt, Celine Latulipe"
 year-published: 2024
 venue: "Proceedings of the 26th International ACM SIGACCESS Conference on Computers and Accessibility"

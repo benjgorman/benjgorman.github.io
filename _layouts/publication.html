@@ -7,6 +7,7 @@ layout: default
     <h1 class="project-title project-title-long">{{ page.title }}</h1>
     <p class="paper-byline">{{ page.authors }}</p>
     <p class="paper-where">{{ page.venue }}{% if page.year-published %} · {{ page.year-published }}{% endif %}</p>
+    {% if page.link contains "dl.acm.org/doi/" %}{% assign doi = page.link | split: "/doi/" | last | remove: "abs/" %}<p class="paper-where">DOI: <a href="https://doi.org/{{ doi }}">{{ doi }}</a></p>{% endif %}
     {% if page.link %}<p class="paper-read"><a class="consult-button consult-button-primary" href="{{ page.link }}">Read this publication <span aria-hidden="true">→</span></a></p>{% endif %}
   </header>
   <section class="entry-content project-body">
@@ -15,5 +16,10 @@ layout: default
       <p>{{ page.abstract }}</p>
     {% endif %}
     {{ content }}
+
+    {% assign links = "" %}
+    {% for project in site.projects %}{% for item in project.associated-publications %}{% capture paper_url %}/publications/{{ item[0] }}{% endcapture %}{% if paper_url == page.url %}{% capture links %}{{ links }}<a href="{{ project.url }}">{{ project.title }}</a>|{% endcapture %}{% endif %}{% endfor %}{% endfor %}
+    {% assign links = links | split: "|" %}
+    {% if links.size > 0 %}<p>Related {% if links.size == 1 %}project{% else %}projects{% endif %}: {{ links | join: ", " }}</p>{% endif %}
   </section>
 </article>

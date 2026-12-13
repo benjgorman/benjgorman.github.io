@@ -1093,3 +1093,20 @@ PROJECT PAGES
 .learn-note { margin: 2.5em 0 0; text-align: center; font-family: Kalam, "Marker Felt", "Comic Sans MS", cursive; font-weight: 700; font-size: 1.3rem; line-height: 1.3; color: $main-blue; }
 
 @import 'frog-post';
+
+// Research explainers: one headline figure and a simple bar list
+.big-stat { margin: 1.6em 0; padding: .9em 1.2em; background: #f1f6fd; border-radius: 10px; font-size: 1.25rem; line-height: 1.45; }
+.big-stat strong { display: block; font-family: Kreon, serif; font-size: 2.8rem; line-height: 1.1; color: $main-blue; }
+.bar-chart { margin: 0 0 1.5em; }
+.bar-chart figcaption { margin-bottom: .8em; color: #555; }
+.project-body .bar-chart ul { list-style: none; margin: 0; padding: 0; }
+.bar-chart li { display: flex; flex-wrap: wrap; justify-content: space-between; margin-bottom: .6em; }
+.bar-chart i { display: block; flex-basis: 100%; }
+.bar-chart i::before { content: ""; display: block; border-top: .5em solid #b9cbe6; }
+.bar-chart .is-highlight { font-weight: 700; }
+.bar-chart .is-highlight i::before { border-top-color: $main-blue; }
+.project-body figure { margin: 0 0 1.5em; text-align: center; }
+.project-body figcaption { margin-top: .5em; font-size: .9rem; color: #555; }
+.project-body .bar-chart { text-align: left; }
+.project-body .bar-chart figcaption { margin: 0 0 .8em; font-size: 1rem; }
+.project-body .media-credit { margin-top: 2em; font-size: .85rem; color: #555; }

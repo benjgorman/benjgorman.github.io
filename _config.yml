@@ -37,3 +37,11 @@ collections:
   posters:
     output: true
     permalink: /:collection/:title
+defaults:
+  # The publication layout adds its own ScholarlyArticle data
+  - scope:
+      path: ""
+      type: publications
+    values:
+      seo:
+        type: WebPage

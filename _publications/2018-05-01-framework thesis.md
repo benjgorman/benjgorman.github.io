@@ -2,6 +2,7 @@
 layout: publication
 category: 'Thesis'
 title: "A Framework for Speechreading Acquisition Tools (Thesis)"
+description: "Benjamin Gorman’s PhD thesis on a framework for designing Speechreading Acquisition Tools, University of Dundee, 2018."
 authors: "Benjamin M. Gorman"
 venue: "University of Dundee"
 year-published: 2018

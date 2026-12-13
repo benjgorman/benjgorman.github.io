@@ -2,6 +2,7 @@
 layout: publication
 category: 'Workshop'
 title: "VisAural: A Tool for Converting Audible Signals into Visual Cues"
+description: "VisAural is a head-mounted system that turns sounds into visual cues, to help people with hearing loss find where a sound comes from."
 authors: "Benjamin M. Gorman and David R. Flatla"
 year-published: 2014
 venue: "Assistive Augmentation 2014, CHI 2014, Toronto, Canada"

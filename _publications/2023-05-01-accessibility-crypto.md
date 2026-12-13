@@ -2,6 +2,7 @@
 layout: publication
 category: 'Short Paper'
 title: "Exploring the Accessibility of Crypto Technologies"
+description: "Accessibility audits of four cryptocurrency exchanges and a questionnaire with 72 disabled people. CHI 2023."
 authors: Nash Lyke, Benjamin M Gorman, Garreth W Tigwell
 year-published: 2023
 venue: "CHI '23: Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems"

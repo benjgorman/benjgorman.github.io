@@ -1,128 +1,58 @@
 ---
 layout: project
 date: 2025-03-04
-title: "Scottish Pal Chatbot"
-image: "/assets/images/project_images/scottish-pal-thumb.png"
-card_image: "/assets/images/thumbs/scottish-pal-thumb.webp"
-thumb_alt: ""
-excerpt: "A React/Express Scottish chatbot, originally a teaching demo for a software engineering unit, expanded into a characterful conversational experience."
-home_excerpt: "A characterful chatbot built as a teaching demo."
+title: "Chatbots with Character"
+image: "/assets/images/project_images/chatbots-with-character.jpg"
+card_image: "/assets/images/thumbs/chatbots-with-character.webp"
+thumb_alt: "Two chat apps side by side: Angus, a cartoon Scotsman in a kilt, beside his chat window, and the Santa Chatline showing a painting of Santa."
+excerpt: "Exploring creativity through the fundamentals of software development."
+home_excerpt: "Playful conversational experiences built to inspire creativity in software engineering."
 category: "Personal Projects"
-description: "A full-stack example application where students can see how a React front-end talks to an Express back-end to power a themed Scottish chatbot — blending pedagogy, persona design, and API integration."
+description: "Playful conversational experiences built to inspire creativity in software engineering."
 technologies: "React, Express"
 intro: false
-demo: "/assets/images/project_images/scottish-chatbot-gif.mp4"
 ---
 
-This semantic based chatbot was created as a clear, approachable example for Level 5 Software Engineering students learning how a React front-end communicates with an Express back-end to power an AI-driven experience. Instead of a generic textbox-and-response interface, the demo centres on a friendly Scottish character who chats with students in real time.
+When teaching software engineering, I like to show students how much they can create with relatively simple technology. Rather than building another generic chat interface, I decided to give mine a little personality.
 
-The goal was to produce an example that is simple enough to teach in a lecture yet distinctive enough to feel like a small product. By giving the chatbot a defined persona and visual identity, the demonstration becomes more memorable and highlights how behaviour emerges from prompt design and system architecture.
+Meet Angus and Santa.
 
----
+## Scottish Pal
 
-## Why Build This?
+Angus is a slightly opinionated Scottish chatbot I created as a teaching example. Ask him for help with your maths homework and you might learn something about Scottish history along the way.
 
-The project explores several pedagogical and technical themes.
+<figure>
+  <video id="angus-demo" src="/assets/images/project_images/scottish-chatbot-gif.mp4" width="1080" height="810" muted loop playsinline controls preload="metadata" aria-label="Video of a chat with Angus: saying hello, asking about the weather near Dundee, then asking about food."></video>
+  <figcaption>A chat with an earlier version of Angus.</figcaption>
+</figure>
+<script>
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.getElementById('angus-demo').play().catch(function () {});
+</script>
 
-### Making introductory chatbot demos more meaningful
+<figure>
+  <img src="/assets/images/project_images/scottish-pal-maths.webp" alt="Angus is asked to work out a sum. He answers it, then adds that it means little next to the glory of the Highlands and that his heart lies with the Jacobite cause." width="778" height="708" loading="lazy">
+  <figcaption>Maths homework, with a side of history.</figcaption>
+</figure>
 
-Most “hello world” chatbot examples are minimal: a single input box and a plain text response. By adding a Scottish persona, themed UI elements, and playful copy, the example illustrates how even simple API wiring can become a small, coherent product. It encourages students to think about tone, world-building, and user experience in addition to basic functionality.
+## Santa Chat
 
-### Demonstrating rapid full-stack prototyping
+What happens when you take the same fundamental concepts and give them a completely different character? Santa shares pictures, asks questions and occasionally comes out with something rather unexpected.
 
-The application was assembled quickly using React on the client side and Express on the server side, with the AI integration layered in as a final step. This provides a transparent example of:
+<figure>
+  <img src="/assets/images/project_images/santa-chat-breakfast.webp" alt="Told that flying must be hungry work, Santa says this is what he had for breakfast and sends a painting of himself." width="1400" height="1311" loading="lazy">
+</figure>
 
-- how requests travel from the interface to the server and back
-- where validation, routing, and logging occur
-- how to iterate on prompts and behaviour without changing architecture
+<figure>
+  <img src="/assets/images/project_images/santa-chat-naughty.webp" alt="Asked about the naughty list, Santa asks whether you have been naughty or nice and offers three buttons: naughty, nice and a bit of both." width="1400" height="1311" loading="lazy">
+</figure>
 
-### Exploring persona and prompt design
+<figure>
+  <img src="/assets/images/project_images/santa-chat-docs.webp" alt="Santa Chatline developer documentation, with a candy-stripe edge and a string of fairy lights across the header." width="1500" height="720" loading="lazy">
+  <figcaption>Even the documentation gets fairy lights.</figcaption>
+</figure>
 
-Students see firsthand how system instructions shape a chatbot’s responses. The Scottish persona, informal tone, occasional digressions, and variations between API modes all become teaching touchpoints for:
+## Beyond getting it to work
 
-- simple topic-based semantic engineering
-- behavioural constraints
-- tone and voice
-- the limits and quirks of generative models
+Both examples explore the fundamentals of full-stack development, including client-server communication, APIs, state and handling user input. But I also want students to think about the experiences they can create with those skills.
 
----
-
-## Features
-
-- **Scottish persona chatbot**  
-  The assistant speaks in a colloquial Scottish voice, creating a distinct character that makes simple interactions more engaging.
-
-- **React-based chat UI**  
-  A single-page application with a scrollable conversation panel, input field, and send controls. The message history clearly displays exchanges between the user and the chatbot.
-
-- **Express API back end**  
-  A lightweight Node/Express server processes incoming messages, applies persona prompts, calls the AI model, and returns formatted replies.
-
-- **API mode switching**  
-  A toggle allows students to move between different model configurations (e.g. legacy vs advanced modes), showing how behaviour changes across settings.
-
-- **Status and presence indicators**  
-  A small footer element communicates connection and loading state, demonstrating patterns for health checks and user feedback.
-
-- **Themed interface**  
-  Scottish-inspired visuals, a character illustration, and friendly microcopy reinforce the persona and demonstrate how UI identity affects user engagement.
-
----
-
-## Development Approach
-
-### Architecture and Front End
-
-The front end uses **React**, structured to make data flow and component logic visible:
-
-- A main chat component handling local state, input, and loading indicators
-- A conversation renderer that differentiates user and bot messages
-- A mode selector component that updates server requests
-
-This modular structure allows students to extend the demo easily by adding new personalities, new UI features, or additional endpoints.
-
-### Visual Identity
-
-Styling was kept intentionally transparent for teaching purposes, using standard CSS and utility classes. The aesthetic includes:
-
-- A landscape-inspired colour palette
-- A friendly illustrated character
-- A clean, card-style chat panel
-- Lightly themed microcopy to maintain tone
-
-This reinforces that even basic examples benefit from clear design choices and consistent theming.
-
-### Back-End and API Integration
-
-The Express server functions as a straightforward integration layer:
-
-- Accepts POST requests containing the user message and selected API mode
-- Constructs persona prompts and behaviour instructions
-- Sends the request to the chosen AI model
-- Returns a formatted response for display in the UI
-
-Because the logic is concise and readable, it becomes a useful starting point for teaching routing, middleware, environmental variables, and prompt iteration.
-
-### Development Process
-
-The build progressed through:
-
-1. Scaffolding the Express server and a basic chat endpoint
-2. Creating a minimal React chat interface
-3. Connecting the two for end-to-end communication
-4. Adding the Scottish JSON persona and shaping its behaviour
-5. Introducing API mode selection and presence indicators
-6. Refining UI styling and microcopy to give the demo character and coherence
-
----
-
-## Requirements
-
-- Node.js (v16+)
-- npm or yarn
-- Access to a suitable AI API (e.g., OpenAI) configured on the server
-- A local development environment running both the React dev server and Express back end
-
----
-
-This project demonstrates how a simple full-stack chatbot can become a **memorable, instructive, and engaging teaching tool** when combined with a coherent persona, clear architecture, and thoughtful prompt design. It functions both as a lecture exemplar and as a sandbox where students can explore front-end/back-end communication, system prompting, and iterative design.
+I enjoy building playful examples that encourage students to experiment with their own ideas. Software development should be creative, and it should be a bit of fun.

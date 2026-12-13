@@ -1,5 +1,7 @@
 ---
 layout: project
+redirect_from:
+  - /projects/scottish-chatbot
 date: 2025-03-04
 title: "Chatbots with Character"
 image: "/assets/images/project_images/chatbots-with-character.jpg"

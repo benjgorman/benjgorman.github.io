@@ -15,13 +15,13 @@ technologies: "React, Express"
 intro: false
 ---
 
-When teaching software engineering, I often encourage students to be more creative with the things they build. This year, I realised I probably needed to spend more time showing them what I meant.
+I spend a lot of time encouraging my software engineering students to be more creative, and I realised I could probably do more to show them what I meant.
 
-Chatbots seemed like a fun place to start. In conversations with students, I noticed how quickly large language models became the default solution when discussing conversational software. It got me thinking about how much could be achieved using relatively simple technology and a little imagination.
+Chatbots seemed like a fun place to start, particularly as so many students immediately gravitated towards using large language models. I wanted to show how much you could achieve with the fundamentals and a bit of imagination.
 
-Meet Angus and Santa: two very different characters built around familiar software engineering fundamentals. Neither hands the whole conversation to a large language model. I built their characters semantically, so I had much more control over how they behave and made far fewer calls to a model. Angus still calls on one now and then; the Santa you see here doesn't. Their personalities come from deliberate decisions about language, interaction, visual design and behaviour.
+So, meet Angus and Santa. Both use semantic approaches to give me more control over their personalities and behaviour. Angus occasionally makes use of an LLM, but Santa doesn't use one at all.
 
-I brought both examples into the classroom to encourage curiosity, experimentation and creative thinking. Learning the fundamentals of software engineering doesn't mean building boring things.
+Learning the fundamentals of software engineering doesn't mean you have to build boring things.
 
 ## Scottish Pal
 

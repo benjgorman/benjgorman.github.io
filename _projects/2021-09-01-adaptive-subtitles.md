@@ -22,11 +22,15 @@ intro: false
 
 *By Dr Ben Gorman. Updated 13 December 2026.*
 
-**Yes, they can be.** Subtitles help you follow what is said, but they can also pull your eyes away from the picture. Letting people choose *whose* lines get subtitled helped some viewers focus, though it took more effort.
+Do you watch TV with the subtitles on? And do you ever find yourself reading them, even when you can hear perfectly well, and missing what’s happening on screen? So can subtitles be distracting? Yes, they can!
+
+In 2019, Michael Crabb, Michael Armstrong and I asked 102 people about how they use them.
 
 <p class="big-stat">Only <strong>14 of 102</strong> people we asked gave hearing loss as a reason for using subtitles.</p>
 
-## Why do people turn subtitles on?
+## So why do people turn them on?
+
+All sorts of reasons.
 
 <figure class="bar-chart">
 <figcaption>Reasons for using subtitles, out of 102 people. They could pick more than one.</figcaption>
@@ -45,11 +49,11 @@ intro: false
 </ul>
 </figure>
 
-Accents came up a lot: 63 of the 102 had struggled to understand one on a programme.
+Accents came up a lot, with 63 of the 102 having struggled to understand one on a programme.
 
 ## What if you only subtitled some people?
 
-We built an app that turned a phone into a remote, with a button for each speaker. Then 19 people tried it on clips from TV and film.
+This is where we had a play. We built an app that turns your phone into a remote, with a button for each person on screen. Tap someone and their subtitles show up on the TV. Then we got 19 people to try it out on clips from TV and film.
 
 <figure>
 <img src="/assets/images/project_images/adaptive-subs-controller.jpg" alt="The controller screen for Would I Lie to You?, with Play and Pause buttons and a colour-coded card for each of six speakers. Only Lee Mack’s card is switched on." loading="lazy">
@@ -66,18 +70,16 @@ We built an app that turned a phone into a remote, with a button for each speake
 <figcaption>…and with everyone’s, as usual.</figcaption>
 </figure>
 
-**They could read less and watch more.** Some subtitled just the person with an unfamiliar accent. On a quiz show, most subtitled the host. One left the contestants off so they didn’t give away the answers.
+People liked having less to read, so they could watch more. Some only switched on the person with an accent they weren’t used to. On a quiz show most people subtitled the host, and one left the contestants off so they didn’t give away the answers.
 
-**But it felt like work.** People had to look down at the phone, pick speakers and match them to faces on screen.
+It wasn’t all good though, as it felt a bit like work. You had to look down at your phone, pick people, and figure out which button matched which face.
 
 <iframe src="https://www.youtube.com/embed/KVdB-1amzd4" title="Video: the CHI 2021 presentation on Adaptive Subtitles" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
 
-## What should designers take from this?
+## What can you do with this?
 
-- Give viewers more choice than just on or off.
-- Help them learn who’s who before asking them to choose.
-- Remember their settings, especially across a series.
+If you’re building a video player, give people more choice than just on or off. Help them figure out who’s who before you ask them to choose, and remember what they picked, especially across a series.
 
-*This was a short lab study, and only two of the 19 reported hearing loss. It doesn’t tell us whether the idea works for deaf or hard of hearing viewers.*
+*A few things to bear in mind. This was a short study in our lab, and only two of the 19 had hearing loss, so it doesn’t tell us whether this works for deaf or hard of hearing viewers.*
 
 <p class="media-credit">Images of <em>Would I Lie To You?</em>, including the programme artwork, cast photos and subtitles, belong to their original rights holders. All rights remain with the original owners. They are shown here only to illustrate our research, carried out with a co-author from BBC Research and Development.</p>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750" font-family="Helvetica, Arial, sans-serif">
+  <rect width="1000" height="750" fill="#eaf2ff"/>
+  <circle cx="290" cy="375" r="190" fill="#f5b932"/>
+  <circle cx="290" cy="375" r="145" fill="none" stroke="#c98a12" stroke-width="14"/>
+  <text x="290" y="440" font-size="190" font-weight="700" text-anchor="middle" fill="#8a5c05">₿</text>
+  <g fill="#fff" stroke="#2275D3" stroke-width="6">
+    <rect x="530" y="185" width="350" height="100" rx="50"/>
+    <rect x="570" y="325" width="350" height="100" rx="50"/>
+    <rect x="530" y="465" width="350" height="100" rx="50"/>
+  </g>
+  <g font-size="42" font-weight="700" fill="#1c2733" text-anchor="middle">
+    <text x="705" y="250">“button”</text>
+    <text x="745" y="390">“button”</text>
+    <text x="705" y="530">“edit, blank”</text>
+  </g>
+</svg>

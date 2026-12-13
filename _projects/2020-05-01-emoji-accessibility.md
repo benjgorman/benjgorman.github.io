@@ -22,27 +22,28 @@ intro: false
 
 *By Dr Ben Gorman. Updated 13 December 2026.*
 
-**Not always.** A screen reader reads each emoji’s name out loud. So 😂😂😂 can become “face with tears of joy, face with tears of joy, face with tears of joy”, and “It is ☀️ today” becomes “It is sun today”. Emoji can work well, as long as you think about how they sound.
+Say you’ve just sent a friend “So funny! 😂😂😂”. If they use a screen reader, what they’ll probably hear is “So funny! Face with tears of joy, face with tears of joy, face with tears of joy”. Not quite as funny the third time!
+
+So are emoji accessible? Not always. A screen reader reads out a name for each one, so “It is ☀️ today” comes out as “It is sun today”. You can still use them, you just have to think about how they sound. Have a listen:
 
 {% include emoji_demo.html %}
 
+This isn’t a niche problem either. We surveyed visually impaired people about emoji and most of them were coming across emoji every day.
+
 <p class="big-stat"><strong>45 of 58</strong> visually impaired people we surveyed came across emoji at least once a day.</p>
 
-## What we found
+## So what goes wrong?
 
-**The names don’t always fit.** We interviewed 11 screen reader users. They told us an emoji’s name can describe the picture badly, or take ages to say. Different screen readers may even name the same emoji differently.
+Garreth Tigwell, Rachel Menzies and I interviewed 11 screen reader users. They told us that the name of an emoji doesn’t always match what it looks like, and some names take ages to get through. Different screen readers might not even agree on what to call the same one. Some people ignored conversations that were full of emoji, and then missed something important buried in the middle.
 
-**Messages can get lost.** Some people ignored conversations full of emoji, and missed something important buried inside.
+We also wondered what the people sending them think is going on. With Carla Griggio, we asked 116 sighted people to edit messages for a friend who uses a screen reader. Lots of them just deleted the emoji, which is a shame, because you lose the tone. Some swapped in other things that don’t work either. Type “\*drops mic\*” and it can be read out as “star drops mic star”!
 
-**Senders often have to guess.** We asked 116 sighted people to edit messages for a friend who uses a screen reader. Many just deleted the emoji, losing the tone. Some swapped in text that doesn’t work either: “\*drops mic\*” can be read as “star drops mic star”. When we showed them what the screen reader would say, 88 of the 116 ranked that above a warning or no help at all.
+When we showed people what the screen reader would actually say, 88 of the 116 ranked that above a warning, or no help at all.
 
-## How do you use emoji accessibly?
+## What can you do?
 
-- **Use fewer.** One 😂 gets the joke across.
-- **Put them at the end.** “It is sunny today ☀️”.
-- **Say the important bit in words.** Don’t leave an emoji to carry the meaning.
-- **Keep them out of your username**, or at least put them after your name.
+Use fewer of them, one 😂 gets the joke across. Put them at the end of your sentence, so “It is sunny today ☀️”. Say the important bit in words, and don’t leave an emoji to do that job for you. And keep them out of your username, or at least stick them after your name.
 
-If you make apps, show people an emoji’s name while they are choosing it.
+If you make apps, it would really help to show people an emoji’s name while they’re choosing it.
 
-*These were small studies of what people told us, and screen readers keep changing. Some group repeated emoji (“three grinning face”).*
+*A few things to bear in mind. These were small studies based on what people told us, and screen readers keep changing. Some of them will now say “three grinning face” rather than reading each one out.*

@@ -15,13 +15,17 @@ technologies: "React, Express"
 intro: false
 ---
 
-When teaching software engineering, I like to show students how much they can create with relatively simple technology. Rather than building another generic chat interface, I decided to give mine a little personality.
+When teaching software engineering, I often encourage students to be more creative with the things they build. This year, I realised I probably needed to spend more time showing them what I meant.
 
-Meet Angus and Santa.
+Chatbots seemed like a fun place to start. In conversations with students, I noticed how quickly large language models became the default solution when discussing conversational software. It got me thinking about how much could be achieved using relatively simple technology and a little imagination.
+
+Meet Angus and Santa: two very different characters built around familiar software engineering fundamentals. Neither hands the whole conversation to a large language model. I built their characters semantically, so I had much more control over how they behave and made far fewer calls to a model. Angus still calls on one now and then; the Santa you see here doesn't. Their personalities come from deliberate decisions about language, interaction, visual design and behaviour.
+
+I brought both examples into the classroom to encourage curiosity, experimentation and creative thinking. Learning the fundamentals of software engineering doesn't mean building boring things.
 
 ## Scottish Pal
 
-Angus is a slightly opinionated Scottish chatbot I created as a teaching example. Ask him for help with your maths homework and you might learn something about Scottish history along the way.
+Angus is a slightly opinionated Scot. Ask him for help with your maths homework and you might learn something about Scottish history along the way.
 
 <figure>
   <video id="angus-demo" src="/assets/images/project_images/scottish-chatbot-gif.mp4" width="1080" height="810" muted loop playsinline controls preload="metadata" aria-label="Video of a chat with Angus: saying hello, asking about the weather near Dundee, then asking about food."></video>
@@ -33,12 +37,12 @@ Angus is a slightly opinionated Scottish chatbot I created as a teaching example
 
 <figure>
   <img src="/assets/images/project_images/scottish-pal-maths.webp" alt="Angus is asked to work out a sum. He answers it, then adds that it means little next to the glory of the Highlands and that his heart lies with the Jacobite cause." width="778" height="708" loading="lazy">
-  <figcaption>Maths homework, with a side of history.</figcaption>
+  <figcaption>Maths homework takes Angus past what I wrote for him. A model helps out, and he stays in character.</figcaption>
 </figure>
 
 ## Santa Chat
 
-What happens when you take the same fundamental concepts and give them a completely different character? Santa shares pictures, asks questions and occasionally comes out with something rather unexpected.
+Santa is another matter entirely. He shares pictures, asks questions and occasionally comes out with something rather unexpected.
 
 <figure>
   <img src="/assets/images/project_images/santa-chat-breakfast.webp" alt="Told that flying must be hungry work, Santa says this is what he had for breakfast and sends a painting of himself." width="1400" height="1311" loading="lazy">
@@ -53,8 +57,6 @@ What happens when you take the same fundamental concepts and give them a complet
   <figcaption>Even the documentation gets fairy lights.</figcaption>
 </figure>
 
-## Beyond getting it to work
+## Showing, not just saying
 
-Both examples explore the fundamentals of full-stack development, including client-server communication, APIs, state and handling user input. But I also want students to think about the experiences they can create with those skills.
-
-I enjoy building playful examples that encourage students to experiment with their own ideas. Software development should be creative, and it should be a bit of fun.
+None of this needed unfamiliar tools. It needed some imagination, and a decision about every detail: how a character talks, what it sends back, what it does when you type nonsense. That's the part I wanted students to see me enjoying.

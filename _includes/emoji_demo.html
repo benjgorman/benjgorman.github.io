@@ -1,6 +1,8 @@
+{%- comment -%} The skip link moves to the "What we found" heading on the emoji project page. {%- endcomment %}
+<a class="demo-skip visually-hidden" id="demo-skip" href="#what-we-found" hidden>Skip screen reader demonstration</a>
 <section class="emoji-demo" id="emoji-demo" aria-labelledby="emoji-demo-title" hidden>
-<h2 id="emoji-demo-title">Hear what a screen reader hears</h2>
-<p>You see a picture. A screen reader says its name out loud. Pick a message, press play, then try the better version.</p>
+<h2 id="emoji-demo-title">How do screen readers read emojis?</h2>
+<p>You see a picture. A screen reader usually says its name out loud. Pick a message, press play, then try the better version.</p>
 <fieldset class="demo-choice">
 <legend>Message</legend>
 <label><input type="radio" name="demo-message" value="laugh" checked><span>So funny</span></label>
@@ -14,7 +16,7 @@
 <div class="demo-panels">
 <div class="demo-panel">
 <h3>What you see</h3>
-<p class="demo-bubble" id="demo-seen"></p>
+<p class="demo-bubble"><span id="demo-seen" aria-hidden="true"></span><span class="visually-hidden" id="demo-seen-label"></span></p>
 </div>
 <div class="demo-panel">
 <h3>What a screen reader says</h3>
@@ -22,9 +24,9 @@
 </div>
 </div>
 <div class="demo-actions">
-<button type="button" class="consult-button consult-button-primary" id="demo-play">Play it</button>
-<p id="demo-count" role="status"></p>
+<button type="button" class="consult-button consult-button-primary" id="demo-play">Play the message</button>
+<p id="demo-count"></p>
 </div>
-<p class="demo-small">A simulation using your browser’s voice. Real screen readers differ, and some group repeated emoji.</p>
+<p class="demo-small">A simulation using your browser’s voice. Real screen readers differ, and some group repeated emoji. It’s an illustration, not something we tested in our studies.</p>
 </section>
 <script src="/assets/js/emoji-demo.js?v={{ site.time | date: '%s' }}" defer></script>

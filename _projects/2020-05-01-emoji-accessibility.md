@@ -10,35 +10,46 @@ associated-publications:
   emoji-accessibility: "Emoji Accessibility for Visually Impaired People"
   party-face: "Party Face Congratulations! Exploring Design Ideas to Help Sighted Users with Emoji Accessibility when Messaging with Screen Reader Users"
 collaborators:
-  - Dr Garreth Tigwell, Rochester Institute of Technology
-  - Dr Rachel Menzies - The University of Dundee
+  - "2020 study: Dr Garreth Tigwell, Rochester Institute of Technology, and Dr Rachel Menzies, University of Dundee"
+  - "2024 study: Carla F. Griggio, Aalborg University, and Dr Garreth Tigwell, Rochester Institute of Technology"
 role: "Co-author"
 heading: "Are emojis accessible?"
 full_title: "Are emojis accessible? How screen readers read emoji | Benjamin Gorman"
 description: "Screen readers read each emoji’s name aloud. What our studies with visually impaired people found, and how to use emoji accessibly."
 excerpt: How accessible are emoji for people with visual impairments?
 intro: false
+answer: "Not always. Screen readers typically read an emoji’s name aloud, which can make repeated emojis or emojis used instead of words confusing. You can make messages more accessible by using fewer emojis and keeping the important information in words.<sup><a id='emoji-plural-ref' href='#emoji-plural' aria-label='Footnote 1, about the word emojis'>1</a></sup>"
+last_modified_at: 2026-12-13
+seo:
+  type: Article
+author:
+  name: Benjamin Gorman
+  twitter: benjgorman
+  url: https://benjgorman.com/
 ---
 
 *By Dr Ben Gorman. Updated 13 December 2026.*
 
-Say you’ve just sent a friend “So funny! 😂😂😂”. If they use a screen reader, what they’ll probably hear is “So funny! Face with tears of joy, face with tears of joy, face with tears of joy”. Not quite as funny the third time!
+Say you’ve just sent a friend “So funny! <span aria-hidden="true">😂😂😂</span><span class="visually-hidden">followed by three laughing-face emoji</span>”. If they use a screen reader, what they’ll probably hear is “So funny! Face with tears of joy, face with tears of joy, face with tears of joy”. Not quite as funny the third time!
 
-So are emoji accessible? Not always. A screen reader reads out a name for each one, so “It is ☀️ today” comes out as “It is sun today”. You can still use them, you just have to think about how they sound. Have a listen:
+Screen readers typically read out a name for each emoji, so “It is ☀️ today” comes out as “It is sun today”. You can still use them, you just have to think about how they sound. Have a listen:
 
 {% include emoji_demo.html %}
 
-This isn’t a niche problem either. We surveyed visually impaired people about emoji and most of them were coming across emoji every day.
+## What we found
+{: #what-we-found tabindex="-1"}
 
-<p class="big-stat"><strong>45 of 58</strong> visually impaired people we surveyed came across emoji at least once a day.</p>
+Visually impaired people use emoji too. In our 2020 survey, 32 of 58 visually impaired participants said they used them at least once a day.
+
+<p class="big-stat"><strong>45 of 58</strong> visually impaired people in our 2020 survey came across emoji at least once a day.</p>
 
 ## So what goes wrong?
 
-Garreth Tigwell, Rachel Menzies and I interviewed 11 screen reader users. They told us that the name of an emoji doesn’t always match what it looks like, and some names take ages to get through. Different screen readers might not even agree on what to call the same one. Some people ignored conversations that were full of emoji, and then missed something important buried in the middle.
+For the same 2020 study, Garreth Tigwell, Rachel Menzies and I interviewed 11 screen reader users. They told us that the name of an emoji doesn’t always match what it looks like, and some names take ages to get through. Different screen readers might not even agree on what to call the same one. Some people ignored conversations that were full of emoji, and then missed something important buried in the middle.
 
-We also wondered what the people sending them think is going on. With Carla Griggio, we asked 116 sighted people to edit messages for a friend who uses a screen reader. Lots of them just deleted the emoji, which is a shame, because you lose the tone. Some swapped in other things that don’t work either. Type “\*drops mic\*” and it can be read out as “star drops mic star”!
+We also wondered what the people sending them think is going on. In our 2024 study, Carla Griggio, Garreth and I asked 116 sighted people to edit messages for a friend who uses a screen reader. Lots of them just deleted the emoji, which is a shame, because you lose the tone. Some swapped in other things that don’t work either. Type “\*drops mic\*” and it can be read out as “star drops mic star”!
 
-When we showed people what the screen reader would actually say, 88 of the 116 ranked that above a warning, or no help at all.
+In our 2024 study, 88 of 116 sighted participants ranked a written preview of what a screen reader would say above the other options.
 
 ## What can you do?
 
@@ -47,3 +58,5 @@ Use fewer of them, one 😂 gets the joke across. Put them at the end of your se
 If you make apps, it would really help to show people an emoji’s name while they’re choosing it.
 
 *A few things to bear in mind. These were small studies based on what people told us, and screen readers keep changing. Some of them will now say “three grinning face” rather than reading each one out.*
+
+<p class="footnote" id="emoji-plural" tabindex="-1"><sup>1</sup> Yes, this is a bug bear of mine. The plural of emoji is emoji, just like it’s Lego and not Legos. I’ve used “emojis” in the headings and opening because that’s how lots of people say it. <a href="#emoji-plural-ref" aria-label="Back to the opening">↩</a></p>

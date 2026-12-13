@@ -1048,7 +1048,7 @@ PROJECT PAGES
 .demo-choice legend { float: left; width: auto; margin: 0 .3em 0 0; font-size: .85rem; font-weight: 700; }
 .demo-choice label { position: relative; margin: 0; cursor: pointer; }
 .demo-choice input { position: absolute; opacity: 0; }
-.demo-choice span { display: block; padding: .3em .9em; border: 2px solid $main-blue; border-radius: 1.5em; background: #fff; color: darken($main-blue, 8%); font-size: .9rem; font-weight: 600; }
+.demo-choice span { display: flex; align-items: center; min-height: 44px; padding: .3em .9em; border: 2px solid $main-blue; border-radius: 1.5em; background: #fff; color: darken($main-blue, 8%); font-size: .9rem; font-weight: 600; }
 .demo-choice input:checked + span { background: $main-blue; color: #fff; }
 .demo-choice input:focus-visible + span { outline: 3px solid $main-blue; outline-offset: 3px; }
 .demo-panels { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin-bottom: 1em; }
@@ -1060,8 +1060,18 @@ PROJECT PAGES
 .demo-said .is-emoji { border: 1px dashed $main-blue; white-space: nowrap; }
 .demo-said .is-speaking { background: #ffe58a; }
 .demo-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1em; }
-.demo-actions .consult-button { min-width: 8em; justify-content: center; font: inherit; font-weight: 600; cursor: pointer; }
+.demo-actions .consult-button { min-width: 12em; min-height: 44px; justify-content: center; font: inherit; font-weight: 600; cursor: pointer; }
 .demo-actions .consult-button[hidden] { display: none; }
+.demo-actions .consult-button:focus-visible { outline: 3px solid $main-blue; outline-offset: 3px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+// The skip link only shows while it has keyboard focus.
+.demo-skip[hidden] { display: none; }
+.demo-skip.visually-hidden:focus { position: static; display: inline-block; width: auto; height: auto; margin: 1em 0 0; padding: .5em 0; overflow: visible; clip: auto; text-decoration: underline; outline: 3px solid $main-blue; outline-offset: 3px; }
+// Windows contrast themes drop background colours, so say which option is chosen another way.
+@media (forced-colors: active) {
+  .demo-choice input:checked + span { forced-color-adjust: none; border-color: Highlight; background: Highlight; color: HighlightText; }
+  .demo-said .is-speaking { outline: 2px solid Highlight; }
+}
 .emoji-demo .demo-actions p { margin: 0; font-weight: 700; }
 .emoji-demo .demo-small { margin: .9em 0 0; font-size: .8rem; color: #555; }
 @media only screen and (max-width: 600px) {
@@ -1095,6 +1105,8 @@ PROJECT PAGES
 @import 'frog-post';
 
 // Research explainers: one headline figure and a simple bar list
+.project-answer { font-size: 1.15rem; line-height: 1.55; margin: -.4em 0 1.4em; }
+.project-body .footnote { font-size: .9rem; color: #555; }
 .big-stat { margin: 1.6em 0; padding: .9em 1.2em; background: #f1f6fd; border-radius: 10px; font-size: 1.25rem; line-height: 1.45; }
 .big-stat strong { display: block; font-family: Kreon, serif; font-size: 2.8rem; line-height: 1.1; color: $main-blue; }
 .bar-chart { margin: 0 0 1.5em; }

@@ -4,6 +4,8 @@
   if (!demo) return;
   var seen = document.getElementById('demo-seen');
   var said = document.getElementById('demo-said');
+  var seenLabel = document.getElementById('demo-seen-label');
+  var skip = document.getElementById('demo-skip');
   var play = document.getElementById('demo-play');
   var count = document.getElementById('demo-count');
   var voice = window.speechSynthesis && window.SpeechSynthesisUtterance;
@@ -16,6 +18,12 @@
     sun: { before: ['It is ', SUN, ' today.'], after: ['It is sunny today ', SUN, '.'] }
   };
 
+  // The picture, described once, so six laughing faces aren't read out six times.
+  var pictures = {
+    laugh: { before: '“So funny!” followed by six laughing-face emoji.', after: '“So funny!” followed by three laughing-face emoji.' },
+    sun: { before: '“It is”, then a sun emoji, then “today”.', after: '“It is sunny today”, then a sun emoji.' }
+  };
+
   var parts = [], chunks = [], queue = [], run = 0, playing = false;
 
   function chosen(name) { return demo.querySelector('input[name="' + name + '"]:checked').value; }
@@ -24,7 +32,7 @@
     run++;
     playing = false;
     if (voice) window.speechSynthesis.cancel();
-    play.textContent = 'Play it';
+    play.textContent = 'Play the message';
     chunks.forEach(function (c) { c.classList.remove('is-speaking'); });
   }
 
@@ -32,6 +40,7 @@
     stop();
     parts = messages[chosen('demo-message')][chosen('demo-version')];
     seen.textContent = parts.map(function (p) { return p.show || p; }).join('');
+    seenLabel.textContent = pictures[chosen('demo-message')][chosen('demo-version')];
     said.textContent = '';
     chunks = parts.map(function (p, i) {
       var span = document.createElement('span');
@@ -49,7 +58,7 @@
   function speak() {
     var mine = ++run;
     playing = true;
-    play.textContent = 'Stop';
+    play.textContent = 'Stop playback';
     window.speechSynthesis.cancel();
     // Held in a variable so the browser doesn't discard them before they finish.
     var spoken = parts.map(function (p, i) { return { part: p, at: i }; })
@@ -72,9 +81,11 @@
 
   demo.addEventListener('change', show);
   play.addEventListener('click', function () { if (playing) stop(); else speak(); });
+  skip.addEventListener('click', stop);
   window.addEventListener('pagehide', stop);
 
   if (!voice) play.hidden = true;
   demo.hidden = false;
+  skip.hidden = false;
   show();
 })();

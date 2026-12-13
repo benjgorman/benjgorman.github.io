@@ -14,26 +14,34 @@ associated-publications:
 collaborators:
   - Michael Crabb
   - Michael Armstrong
-heading: "Can subtitles be distracting?"
-full_title: "Can subtitles be distracting? Research on choosing whose lines you see | Benjamin Gorman"
+heading: "Why do people use subtitles?"
+full_title: "Why do people use subtitles? And can they be distracting? | Benjamin Gorman"
 description: "Why 102 people use subtitles, and what 19 found when they could choose whose lines appeared on screen."
 intro: false
+answer: "People use subtitles for much more than hearing loss. In our 2019 survey of 102 people, understanding context, translation, noisy surroundings and poor programme sound were among the most frequently selected reasons."
+last_modified_at: 2026-12-13
+seo:
+  type: Article
+author:
+  name: Benjamin Gorman
+  twitter: benjgorman
+  url: https://benjgorman.com/
 ---
 
 *By Dr Ben Gorman. Updated 13 December 2026.*
 
-Do you watch TV with the subtitles on? And do you ever find yourself reading them, even when you can hear perfectly well, and missing what’s happening on screen? So can subtitles be distracting? Yes, they can!
+Do you watch TV with the subtitles on? Lots of people do, and often not for the reason you’d think.
 
-In 2019, Michael Crabb, Michael Armstrong and I asked 102 people about how they use them.
+## Why do people turn them on?
 
-<p class="big-stat">Only <strong>14 of 102</strong> people we asked gave hearing loss as a reason for using subtitles.</p>
+Michael Crabb, Michael Armstrong and I asked people how they use them.
 
-## So why do people turn them on?
+<p class="big-stat"><strong>63 of 102</strong> people in our 2019 survey said they’d had trouble understanding an accent on a programme.</p>
 
-All sorts of reasons.
+In the same 2019 survey, 57 of the 102 people said they’d had to pause or stop a show because they couldn’t understand what was being said.
 
 <figure class="bar-chart">
-<figcaption>Reasons for using subtitles, out of 102 people. They could pick more than one.</figcaption>
+<figcaption>Reasons for using subtitles, from our 2019 survey of 102 people. They could pick more than one.</figcaption>
 <ul>
 <li><span>Understanding context</span> <b>37</b><i aria-hidden="true" style="width: 100%"></i></li>
 <li><span>Translation into my own language</span> <b>35</b><i aria-hidden="true" style="width: 95%"></i></li>
@@ -44,12 +52,15 @@ All sorts of reasons.
 <li><span>Regional accents</span> <b>23</b><i aria-hidden="true" style="width: 62%"></i></li>
 <li><span>Watching somewhere quiet</span> <b>22</b><i aria-hidden="true" style="width: 59%"></i></li>
 <li><span>National accents</span> <b>16</b><i aria-hidden="true" style="width: 43%"></i></li>
-<li class="is-highlight"><span>Hearing loss</span> <b>14</b><i aria-hidden="true" style="width: 38%"></i></li>
+<li><span>Hearing loss</span> <b>14</b><i aria-hidden="true" style="width: 38%"></i></li>
 <li><span>Busy on another device</span> <b>10</b><i aria-hidden="true" style="width: 27%"></i></li>
+<li><span>Other</span> <b>18</b><i aria-hidden="true" style="width: 49%"></i></li>
 </ul>
 </figure>
 
-Accents came up a lot, with 63 of the 102 having struggled to understand one on a programme.
+## Can subtitles be distracting?
+
+They can! Do you ever find yourself reading them, even when you can hear perfectly well, and missing what’s happening on screen? But they also help people follow along, so it’s a trade-off.
 
 ## What if you only subtitled some people?
 
@@ -70,7 +81,7 @@ This is where we had a play. We built an app that turns your phone into a remote
 <figcaption>…and with everyone’s, as usual.</figcaption>
 </figure>
 
-People liked having less to read, so they could watch more. Some only switched on the person with an accent they weren’t used to. On a quiz show most people subtitled the host, and one left the contestants off so they didn’t give away the answers.
+People told us they liked having less to read, and that it let them watch more. Some only switched on the person with an accent they weren’t used to. On a quiz show most people subtitled the host, and one left the contestants off so they didn’t give away the answers.
 
 It wasn’t all good though, as it felt a bit like work. You had to look down at your phone, pick people, and figure out which button matched which face.
 
@@ -80,6 +91,6 @@ It wasn’t all good though, as it felt a bit like work. You had to look down at
 
 If you’re building a video player, give people more choice than just on or off. Help them figure out who’s who before you ask them to choose, and remember what they picked, especially across a series.
 
-*A few things to bear in mind. This was a short study in our lab, and only two of the 19 had hearing loss, so it doesn’t tell us whether this works for deaf or hard of hearing viewers.*
+*A few things to bear in mind. This was a short study in our lab, and only two of the 19 had hearing loss, so it doesn’t tell us whether this works for deaf or hard of hearing viewers. Picking speakers is an optional extra, not a replacement for full captions.*
 
 <p class="media-credit">Images of <em>Would I Lie To You?</em>, including the programme artwork, cast photos and subtitles, belong to their original rights holders. All rights remain with the original owners. They are shown here only to illustrate our research, carried out with a co-author from BBC Research and Development.</p>

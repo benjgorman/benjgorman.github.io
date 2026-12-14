@@ -2,9 +2,9 @@
 layout: project
 date: 2020-05-01
 title: "Emoji Accessibility"
-image: "/assets/images/project_images/emoji-thumbnail.png"
-card_image: "/assets/images/thumbs/emoji-thumbnail.webp"
-thumb_alt: "Two example tweets crowded with emoji: one from Dr Joe Bloggs travelling to the CHI 2020 conference, with emoji in the name, mid-sentence and as digits; one from a rail company announcing that lines have reopened, with some emoji showing as missing symbols."
+image: "/assets/images/project_images/emoji-messages.jpg"
+card_image: "/assets/images/thumbs/emoji-messages.webp"
+thumb_alt: "Two designs for a chat message box containing “That’s great!” and three crying with laughter emoji. One warns that the emoji appears three times and may be read out each time. The other previews what a screen reader would say: “That’s great! Face with Tears of Joy”, three times over."
 category: "Research Projects"
 associated-publications:
   emoji-accessibility: "Emoji Accessibility for Visually Impaired People"

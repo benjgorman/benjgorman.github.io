@@ -6,7 +6,6 @@
 # A card not listed here, or with no tint, fills the frame.
 "/projects/xr-subtitle-suite": { tint: blue, position: left }
 "/projects/foul-play": { tint: purple }
-"/projects/emoji-accessibility": { tint: pink }
 "/projects/mirrormirror": { tint: purple, phones: [mm-video, mm-words] }
 "/projects/speechreading-acqusition-tools": { tint: green, fit: contain }
 "/projects/dundee-uni-surf-club": { tint: blue, fit: contain }

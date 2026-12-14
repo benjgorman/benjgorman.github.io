@@ -22,7 +22,7 @@ I wanted to build an openFrameworks application which used Pocketsphinx for tran
 
 First thing we have to do is to install Sphinxbase and Pocketsphinx by following their [tutorial](http://cmusphinx.sourceforge.net/wiki/tutorialpocketsphinx).
 
-Check that sphinx is installed properly by running pocketsphinx\_continious.c from the command line. Our only problem here is that sphinx is a 64 bit library by default, and openFrameworks is a 32 library.
+Check that sphinx is installed properly by running pocketsphinx\_continuous.c from the command line. Our only problem here is that sphinx is a 64 bit library by default, and openFrameworks is a 32 library.
 
 Where you built sphinx, run the code below and it should install libraries for i386.
 
@@ -61,7 +61,7 @@ Here's what you should have by now:
 
 Now I'll walk you through an example which reads in a directory of files and processes each one when we press a key.
 
-We start up with some setup, set our directory path, read them through and add them to a vector so we can access them later. It's important to note that Pocketsphinx only works with files that are 16 bit headerless raw files samples at 16KHz. Now you can do this with a program like Audacity or we can write a bash script which makes use of [SoX](http://sox.sourceforge.net/) which does it automatically. You can read how I did that [here](http://benjgorman.com/working-with-pocketsphinx/).
+We start up with some setup, set our directory path, read them through and add them to a vector so we can access them later. It's important to note that Pocketsphinx only works with files that are 16 bit headerless raw files samples at 16KHz. Now you can do this with a program like Audacity or we can write a bash script which makes use of [SoX](http://sox.sourceforge.net/) which does it automatically. You can read how I did that [here](/notebook/working-with-pocketsphinx/).
 
 ```
 void ofApp::setup()

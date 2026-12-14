@@ -801,3 +801,16 @@ html:has(.frog-post) { overflow-x: hidden; }
   .fp-nb-lake .fp-day:not(:last-child) .fp-day-phone { border-bottom: .5rem solid #2c3442; border-radius: 1.9rem; }
   .frog-post .project-body .fp-nb-lake .fp-day:not(:last-child) img { border-radius: 1.4rem; }
 }
+
+/* Open questions, beside a few of the draft frogs. */
+.fp-doubts { display: grid; grid-template-columns: minmax(0, 40rem) minmax(0, 18rem); gap: 1.5rem 3rem; align-items: center; justify-content: space-between; }
+.frog-post .project-body .fp-doubts h4 { margin: 1.4rem 0 .3rem; }
+.frog-post .project-body .fp-doubts h4:first-child { margin-top: 0; }
+.frog-post .project-body .fp-doubts p { margin: 0; }
+.frog-post .project-body .fp-draft-frogs { margin: 0; }
+.fp-draft-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.frog-post .project-body .fp-draft-frogs figcaption { margin-top: .9rem; font-size: 1.15rem; text-align: center; }
+@media only screen and (max-width: 760px) {
+  .fp-doubts { grid-template-columns: minmax(0, 1fr); }
+  .fp-draft-frogs { width: unquote("min(18rem, 100%)"); justify-self: center; }
+}

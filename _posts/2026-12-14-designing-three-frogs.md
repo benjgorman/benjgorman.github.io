@@ -266,6 +266,26 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <p>There are only three places for Big Frogs. Undo one when they’re full and it waits here, rather than crowding the pond.</p>
 </div>
 </div>
+<h3>Things I'm still not sure about</h3>
+<div class="fp-doubts">
+<div class="fp-doubts-text">
+<h4>Where do the accessories stop?</h4>
+<p>I got a family member to try the app, and the dressed-up frogs were one of his favourite parts. The original draft had 24 of them, including a frog for going on a date. Only some made it into the app. Do I need a gardening frog? Is a meeting frog different from a call frog? What does a lecture frog even hold? They're all cute, but working out the right one from a task name is hard.</p>
+<h4>Will anyone find the growing frogs?</h4>
+<p>You can turn any task into a Big Frog yourself, and that's clear enough. But frogs also grow when you skip them, and I'm not sure people will discover that. It's a core part of the idea, so that's a bit of a problem.</p>
+<h4>Is three really three?</h4>
+<p>If you do something extra, you can add a Bonus Frog. Everything you finish ends up in the Lake. Both compete with the idea of doing just three things, but it was a compromise. People do other useful things in a day, and I didn't want the app to pretend they hadn't.</p>
+</div>
+<figure class="fp-draft-frogs">
+<div class="fp-draft-grid">
+<div class="fp-snap fp-tl"><img src="/assets/images/post_images/threefrogs-draft-date.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Date, with a flat mouth, holding an envelope sealed with a red heart."></div>
+<div class="fp-snap fp-tr"><img src="/assets/images/post_images/threefrogs-draft-party.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Party, wearing a striped party hat among confetti and looking unmoved."></div>
+<div class="fp-snap fp-tr"><img src="/assets/images/post_images/threefrogs-draft-rest.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Rest, in a nightcap, hugging a pillow."></div>
+<div class="fp-snap fp-tl"><img src="/assets/images/post_images/threefrogs-draft-wildcard.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Wildcard, with a large question mark above its head."></div>
+</div>
+<figcaption>Four of the original 24</figcaption>
+</figure>
+</div>
 </section>
 
 <section class="fp-finale">

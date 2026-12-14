@@ -670,15 +670,15 @@ html:has(.frog-post) { overflow-x: hidden; }
 .fp-nb-deadpan > .fp-go { grid-area: go; }
 .fp-nb-real { grid-area: real; align-self: end; }
 
-/* three models at one scale, so the shrinking is real; equal cards keep the captions on one line */
-.fp-models { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; align-items: stretch; margin: 1.2rem 0 0; }
+/* the approved model is the biggest card; shared bottoms keep the captions on one line */
+.fp-models { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.25fr); gap: 1.6rem; align-items: stretch; margin: 2.6rem 0 0; }
 .frog-post figure.fp-model { display: flex; flex-direction: column; margin: 0; padding: 1.4rem .7rem .9rem; }
 .fp-model::after { background: var(--fp-grain), #fff; }
 .frog-post .project-body .fp-model img { display: block; width: 100%; height: auto; margin: 0 auto; }
 .frog-post .project-body .fp-model img[width="380"] { width: unquote("calc(100% * 380 / 396)"); }
 .frog-post .fp-model figcaption { margin-top: auto; padding-top: .7rem; font-size: 1.15rem; }
 .fp-model .fp-zoom::after { content: "\2922"; position: absolute; left: .5rem; top: .4rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #e7f0fb; color: var(--fp-blue); font: 700 1rem/1.7rem $font-family-sans-serif; text-align: center; }
-.frog-post figure.fp-model-yes { outline: 4px solid var(--fp-hl); }
+.frog-post figure.fp-model-yes { margin-top: -1.6rem; outline: 4px solid var(--fp-hl); }
 .fp-stamp { pointer-events: none; padding: .3em .7em; border: 4px double currentColor; border-radius: 8px; background: rgba(255, 255, 255, .92); font: 900 .95rem/1.1 $font-family-sans-serif; letter-spacing: .1em; text-transform: uppercase; text-align: center; white-space: nowrap; }
 .fp-stamp small { display: block; margin-top: .2em; font-size: .55em; letter-spacing: .08em; }
 .fp-stamp-no { position: absolute; right: -.6rem; top: -.9rem; rotate: 11deg; color: #b3261e; }
@@ -764,13 +764,13 @@ html:has(.frog-post) { overflow-x: hidden; }
   .fp-nb-built { grid-column: 1 / -1; width: 100%; max-width: 26rem; margin: .8rem auto 0; }
   .fp-nb-deadpan { grid-template-columns: minmax(0, 1.9fr) 3rem minmax(0, 1fr); grid-template-areas: "copy copy copy" "looks go real"; gap: 1rem; }
   .fp-models { gap: 1.1rem; }
-  .frog-post .fp-model figcaption { font-size: .98rem; }
+  .frog-post .fp-model figcaption { font-size: .88rem; }
   .fp-stamp-yes { font-size: 1.05rem; }
   .fp-nb-days { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; width: max-content; max-width: 100%; margin: .8rem auto 0; }
   .fp-day { grid-template-columns: minmax(0, 15rem) 6rem; }
   .fp-nb-atoms { grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); grid-template-areas: "quest copy" "cast cast" "eyes eyes"; column-gap: 2rem; }
   .fp-stick { width: 20rem; min-height: 20rem; padding: 1.6rem 1.3rem 1rem; font-size: .98rem; }
-  .fp-nb-lake { grid-template-columns: repeat(2, max-content); justify-content: space-evenly; margin-top: 2.6rem; padding-top: 1.4rem; }
+  .fp-nb-lake { grid-template-columns: repeat(2, minmax(0, 21.2rem)); justify-content: space-evenly; margin-top: 2.6rem; padding-top: 1.4rem; }
   .frog-post .project-body .fp-nb-lake h4.fp-hand { padding: 0 1rem; }
   .fp-nb-lake h4 { grid-column: 1 / -1; justify-self: center; text-align: center; }
   .fp-nb-lake > .fp-day { margin-top: 0; }
@@ -783,15 +783,15 @@ html:has(.frog-post) { overflow-x: hidden; }
   .fp-nb-looks { gap: .7rem; }
   .fp-nb-deadpan > .fp-go { width: 3rem; rotate: 80deg; margin: .5rem 0; }
   .fp-nb-real { width: 60%; max-width: 15rem; align-self: auto; }
-  // side by side the two rejected models still dwarf the approved one; tap any of them to read it
+  // the rejected pair sit side by side above the approved one; tap any of them to read it
   .fp-models { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem .7rem; }
   .frog-post figure.fp-model { padding: 1.8rem .3rem .5rem; }
   .frog-post .fp-model figcaption { padding-top: .4rem; font-size: .9rem; line-height: 1.2; }
-  .frog-post figure.fp-model-yes { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .7rem; align-items: center; }
+  .frog-post figure.fp-model-yes { grid-column: 1 / -1; display: grid; margin-top: 0; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 0 .7rem; align-items: center; }
   .fp-model-yes figcaption { grid-column: 1 / -1; }
   .fp-stamp { border-width: 3px; font-size: .65rem; }
   .fp-stamp-no { right: -.3rem; top: -.7rem; }
-  .fp-stamp-yes { justify-self: center; font-size: .8rem; }
+  .fp-stamp-yes { justify-self: center; font-size: .66rem; }
   .fp-nb-verdict { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 2.2rem; }
   .fp-day { grid-template-columns: minmax(0, 15rem) 5.4rem; }
   .fp-nb-atoms { grid-template-columns: minmax(0, 1fr); grid-template-areas: "quest" "copy" "cast" "eyes"; }

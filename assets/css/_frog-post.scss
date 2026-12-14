@@ -665,7 +665,7 @@ html:has(.frog-post) { overflow-x: hidden; }
 
 /* deadpan: the try-outs, then the frog that got the job */
 .fp-nb-deadpan { display: grid; grid-template-columns: minmax(0, 26rem) 4.6rem minmax(0, 28rem); gap: 1.4rem; align-items: center; justify-content: space-between; margin-top: 2rem; }
-.frog-post .project-body .fp-nb-deadpan h3 { margin-top: 0; }
+.frog-post .project-body .fp-nb-deadpan h3 { margin: 0 0 .4rem; }
 .fp-nb-looks { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
 .frog-post aside.fp-quest-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 18rem); gap: 1.6rem; align-items: center; width: 100%; max-width: 49rem; margin: 1.8rem auto 1rem; padding: 1.6rem 1.8rem 1.3rem; rotate: .7deg; font-size: 1rem; line-height: 1.5; }
 .frog-post .project-body aside.fp-quest-in h3 { margin: 0 0 .5rem; font-size: 1.35rem; }
@@ -691,13 +691,14 @@ html:has(.frog-post) { overflow-x: hidden; }
 .frog-post .project-body .fp-nb-verdict .fp-quote { margin: 0; font-size: 1.4rem; }
 
 /* atoms: the Christmas frog leads, the chef sinks */
-.fp-nb-atoms { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 37rem); gap: 2rem; align-items: start; justify-content: space-between; }
+.fp-nb-atoms { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 37rem); gap: 2rem; align-items: center; justify-content: space-between; margin-top: 2.4rem; }
+.frog-post .project-body .fp-nb-atoms h3 { margin: 0 0 .4rem; }
 .fp-nb-cast { display: grid; grid-template-columns: minmax(0, 21rem) minmax(0, 14.5rem); gap: .3rem 1.5rem; align-items: center; justify-content: end; }
 .fp-cast-star { grid-row: 1 / span 3; }
 .frog-post .project-body .fp-cast-star img { aspect-ratio: 295 / 270; object-fit: cover; object-position: right; }
 .fp-cast-star figcaption { font-size: 1.15rem; }
 .frog-post .fp-cast-arr { justify-self: center; width: 1.3rem; height: 2.2rem; }
-.fp-nb-eyes { display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 23rem) 3.6rem minmax(0, 23rem); gap: 1.2rem; align-items: center; justify-content: space-between; margin: 2rem 0 1.2rem; }
+.fp-nb-eyes { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 23rem) 4.6rem minmax(0, 23rem); gap: 1.2rem; align-items: center; justify-content: space-between; margin: 2rem 0 1.2rem; }
 .fp-nb-eyes figcaption { font-size: 1.15rem; }
 .frog-post .project-body .fp-nb-eyes .fp-quote { margin: 0; font-size: 1.9rem; line-height: 1.2; rotate: -3deg; }
 
@@ -713,7 +714,7 @@ html:has(.frog-post) { overflow-x: hidden; }
 .frog-post .fp-day-note .fp-arr { position: relative; left: -1.6rem; width: 3rem; height: 1rem; margin-bottom: .2rem; scale: -1 1; }
 
 /* the Lake, before and after */
-.fp-nb-lake { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 15rem) 3.6rem minmax(0, 15rem); gap: 1.4rem; align-items: center; justify-content: center; margin: 2.4rem 0 1.4rem; }
+.fp-nb-lake { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 15rem) 4.6rem minmax(0, 15rem); gap: 1.4rem; align-items: center; justify-content: center; margin: 2.4rem 0 1.4rem; }
 .frog-post .project-body .fp-nb-lake h4.fp-hand { margin: 0; font-size: 1.6rem; rotate: -2deg; }
 .frog-post .project-body .fp-nb-lake img { aspect-ratio: 4 / 5; object-fit: cover; object-position: top; }
 

@@ -137,6 +137,25 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </div>
 <img class="fp-doodle" src="/assets/images/post_images/threefrogs-doodle-two-heads.jpg" width="764" height="412" loading="lazy" alt="Crayon drawing of one wide frog with two heads, four eyes and two flat, unimpressed mouths.">
 </aside>
+<div class="fp-nb-atoms">
+<div>
+<h3>From atoms to amphibians</h3>
+<p>Once I had a functional app, I spent much of my time fiddling with how it looked and felt. I used to teach Atomic Design, so I'd built a little developer gallery where I could experiment with the individual components before seeing them together on my phone.</p>
+<p>By this point I was having remarkably serious conversations about whether a frog should be able to wear a Christmas hat and carry a shopping bag at the same time. Of course he should.</p>
+</div>
+<div class="fp-nb-cast">
+<figure class="fp-snap fp-tl fp-cast-star"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg"><img src="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg" width="315" height="270" loading="lazy" alt="A deadpan Big Frog wearing a Santa hat and holding a bag of shopping."></a><figcaption>Christmas presents</figcaption></figure>
+<figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef.jpg" width="420" height="360" loading="lazy" alt="Frog on a lily pad wearing a chef’s hat and holding a wooden spoon."></a><figcaption>Cooking dinner</figcaption></figure>
+<svg class="fp-arr fp-cast-arr" aria-hidden="true"><use href="#fp-arr-down"/></svg>
+<figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg" width="420" height="360" loading="lazy" alt="A chef’s hat and two eyes sinking into rings on the night pond."></a><figcaption>Dinner: done</figcaption></figure>
+</div>
+</div>
+<div class="fp-nb-eyes">
+<p class="fp-quote">Those are eyeballs.</p>
+<figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-before.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-before.jpg" width="470" height="256" loading="lazy" alt="A lily pad holding three large white eyes with black pupils, one replaced by a tick, labelled Car Insurance, 1 of 3."></a><figcaption>30 November. Eyeballs.</figcaption></figure>
+<svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
+<figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-after.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-after.jpg" width="470" height="256" loading="lazy" alt="The same lily pad holding three pale green, see-through eggs with small dark centres, labelled Car Insurance, 0 of 3."></a><figcaption>3 December. Frogspawn.</figcaption></figure>
+</div>
 </div>
 </section>
 
@@ -193,25 +212,6 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 
 <section class="fp-s fp-nbs">
 <h2 class="fp-h"><span class="fp-num">7</span>What testing told me</h2>
-<div class="fp-nb-atoms">
-<div>
-<p>Once I had a functional app, I spent much of my time fiddling with how it looked and felt. I used to teach Atomic Design, so I'd built a little developer gallery where I could experiment with the individual components before seeing them together on my phone.</p>
-<h3>From atoms to amphibians</h3>
-<p>By this point I was having remarkably serious conversations about whether a frog should be able to wear a Christmas hat and carry a shopping bag at the same time. Of course he should.</p>
-</div>
-<div class="fp-nb-cast">
-<figure class="fp-snap fp-tl fp-cast-star"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg"><img src="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg" width="315" height="270" loading="lazy" alt="A deadpan Big Frog wearing a Santa hat and holding a bag of shopping."></a><figcaption>Christmas presents</figcaption></figure>
-<figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef.jpg" width="420" height="360" loading="lazy" alt="Frog on a lily pad wearing a chef’s hat and holding a wooden spoon."></a><figcaption>Cooking dinner</figcaption></figure>
-<svg class="fp-arr fp-cast-arr" aria-hidden="true"><use href="#fp-arr-down"/></svg>
-<figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg" width="420" height="360" loading="lazy" alt="A chef’s hat and two eyes sinking into rings on the night pond."></a><figcaption>Dinner: done</figcaption></figure>
-</div>
-</div>
-<div class="fp-nb-eyes">
-<p class="fp-quote">Those are eyeballs.</p>
-<figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-before.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-before.jpg" width="470" height="256" loading="lazy" alt="A lily pad holding three large white eyes with black pupils, one replaced by a tick, labelled Car Insurance, 1 of 3."></a><figcaption>30 November. Eyeballs.</figcaption></figure>
-<svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
-<figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-after.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-after.jpg" width="470" height="256" loading="lazy" alt="The same lily pad holding three pale green, see-through eggs with small dark centres, labelled Car Insurance, 0 of 3."></a><figcaption>3 December. Frogspawn.</figcaption></figure>
-</div>
 <h3>Living with the frogs</h3>
 <p class="fp-measure">I'd try something in the browser, try it on my phone, change it and repeat. Having my actual tasks on the screen made quite a difference to how I looked at the interface.</p>
 <div class="fp-nb-days">

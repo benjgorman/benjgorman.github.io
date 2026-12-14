@@ -19,7 +19,7 @@ I spend a lot of time encouraging my software engineering students to be more cr
 
 Chatbots seemed like a fun place to start, particularly as so many students immediately gravitated towards using large language models. I wanted to show how much you could achieve with the fundamentals and a bit of imagination.
 
-So, meet Angus and Santa. Both use semantic approaches to give me more control over their personalities and behaviour. Angus occasionally makes use of an LLM, but Santa doesn't use one at all.
+So, meet Angus and Santa.
 
 Learning the fundamentals of software engineering doesn't mean you have to build boring things.
 

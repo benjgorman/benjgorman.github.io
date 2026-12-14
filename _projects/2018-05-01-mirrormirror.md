@@ -1,5 +1,5 @@
 ---
-title: "Mirror Mirror"
+title: "MirrorMirror"
 layout: project
 date: 2018-03-01
 image: "/assets/images/project_images/MirrorMirror-1.png"

@@ -293,9 +293,14 @@ html:has(.frog-post) { overflow-x: hidden; }
 .frog-post a.fp-button::after { content: " →"; }
 .frog-post a.fp-button:hover, .frog-post a.fp-button:focus-visible { background: #1b5fae; color: #fff; }
 .frog-post a.fp-button:focus-visible { outline: 3px solid #ffb800; outline-offset: 3px; }
-.fp-reading { font-size: .9rem; color: #4a5568; }
-.fp-reading summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 700; }
+/* The pond button uses the app's own action green (three-frogs/index.html). */
+.frog-post a.fp-button-pond:link, .frog-post a.fp-button-pond:visited { background: #557f35; box-shadow: 0 3px 0 #3a5a23; }
+.frog-post a.fp-button-pond:hover, .frog-post a.fp-button-pond:focus-visible { background: #476c2b; }
+.frog-post .project-body .fp-finale-next { margin-top: 2.6rem; padding-top: 2.2rem; border-top: 1px solid rgba(46, 58, 77, .18); }
+.fp-reading { margin-top: 2.4rem; font-size: .85rem; line-height: 1.5; color: #55607a; }
+.fp-reading summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; font-weight: 600; }
 .fp-reading ul { margin: 0 0 .5em; padding-left: 1.2em; }
+.frog-post .project-body .fp-reading a { color: inherit; font: inherit; text-decoration: underline; }
 
 /* ---------- tablet / mobile ---------- */
 @media only screen and (max-width: 900px) {

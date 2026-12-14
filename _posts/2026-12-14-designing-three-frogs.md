@@ -306,14 +306,14 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 
 <p>Three Frogs is coming soon to Android. Until then, there's a pond to play with.</p>
 
-<p class="fp-cta"><a class="fp-button" href="/three-frogs/">Play with the pond</a></p>
+<p class="fp-cta"><a class="fp-button fp-button-pond" href="/three-frogs/">Play with the pond</a></p>
 
-<p><strong>Imagine what I could do with something other than frogs.</strong></p>
+<p class="fp-finale-next"><strong>Imagine what I could do with something other than frogs.</strong></p>
 
 <p>If you're interested in working with someone who enjoys bringing together design, technology and a little imagination, I'd love to hear from you.</p>
 
 <p class="fp-cta"><a class="fp-button" href="/consultancy">Let's work together</a></p>
-<details class="fp-reading">
+<details class="fp-reading" open>
 <summary>Further reading</summary>
 <ul>
 <li>Buxton, B. (2007). <i>Sketching User Experiences</i>. Morgan Kaufmann.</li>

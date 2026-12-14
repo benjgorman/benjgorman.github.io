@@ -66,13 +66,9 @@ We planned to improve some prototypes we already had. We ended up with three sep
 
 <p class="media-credit">The film in these three examples is Tears of Steel, (CC) Blender Foundation | <a href="https://mango.blender.org">mango.blender.org</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. We ran it through our tools.</p>
 
-## What did people think?
+## What’s happening with the study?
 
-We ran remote interviews with 15 people from academic, creative and accessibility backgrounds. They tried PrintedMedia and Segment Explorer, and told us what they were thinking as they went. We didn’t test Emotive Subtitles this time.
-
-People found both tools easy to use. They were also quick to come up with uses for them, like summaries for teaching, analysing footage for research, making content more accessible and cutting promo clips.
-
-What they told us shaped the final versions. I’m writing up the full study now.
+We’ve interviewed people from academic, creative and accessibility backgrounds while they tried PrintedMedia and Segment Explorer. I’m still working through what they said, so I’ll share what we found once that’s done.
 
 ## What’s next?
 

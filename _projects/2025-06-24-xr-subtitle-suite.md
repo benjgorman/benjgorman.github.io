@@ -60,11 +60,11 @@ We planned to improve some prototypes we already had. We ended up with three sep
 **Emotive Subtitles** is the experimental one. What if subtitles felt the story, not just told it? A frightened line can pulse like a heartbeat.
 
 <figure>
-<img src="/assets/images/project_images/xr-emotive-subtitles.webp" alt="Two film stills with coloured subtitles. A man shouting “I love it! Come on, go!” in yellow, and a man with a robot hand against his face saying “I’m sorry.” in blue." width="1440" height="1784" loading="lazy">
-<figcaption>Yellow for happy, blue for sad.</figcaption>
+<video src="/assets/images/project_images/xr-emotive-subtitles.mp4" poster="/assets/images/project_images/xr-emotive-subtitles-poster.jpg" width="1280" height="684" playsinline controls preload="none" aria-label="The same couple arguing on the bridge, with subtitles that move. Angry lines shake in orange, happy ones bob in yellow, frightened ones pulse in purple, and “We’re done.” sinks and fades away in blue."></video>
+<figcaption>The same argument, with feeling.</figcaption>
 </figure>
 
-<p class="media-credit">The film in these three examples is Tears of Steel, (CC) Blender Foundation | <a href="https://mango.blender.org">mango.blender.org</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. We ran it through our tools.</p>
+<p class="media-credit">The film in these three examples is Tears of Steel, (CC) Blender Foundation | <a href="https://mango.blender.org">mango.blender.org</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. We’ve edited it to show what our tools can do.</p>
 
 ## What’s happening with the study?
 

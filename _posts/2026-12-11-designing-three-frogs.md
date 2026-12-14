@@ -115,15 +115,15 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </div>
 </div>
 <div class="fp-nb-deadpan">
-<div>
+<div class="fp-dp-copy">
 <h3>Deadpan, on purpose</h3>
 <p>I wanted the Big Frog to look slightly unimpressed, but not disappointed in you. There's a difference.</p>
+</div>
 <div class="fp-nb-looks">
 <figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-look-1.jpg"><img src="/assets/images/post_images/threefrogs-nb-look-1.jpg" width="560" height="420" loading="lazy" alt="Sketched Big Frog with heavy eyelids, noted: it has seen your excuses."></a></figure>
 <figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-look-2.jpg"><img src="/assets/images/post_images/threefrogs-nb-look-2.jpg" width="560" height="420" loading="lazy" alt="Sketched Big Frog with enormous eyes and tiny pupils, noted: it is staring at you."></a></figure>
 <figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-look-3.jpg"><img src="/assets/images/post_images/threefrogs-nb-look-3.jpg" width="560" height="420" loading="lazy" alt="Sketched extra wide Big Frog with a double chin, noted: it has settled in."></a></figure>
 <figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-look-4.jpg"><img src="/assets/images/post_images/threefrogs-nb-look-4.jpg" width="560" height="420" loading="lazy" alt="Sketched Big Frog wearing a lily pad as a hat, noted: it hasn’t noticed."></a></figure>
-</div>
 </div>
 <svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
 <figure class="fp-snap fp-tr fp-nb-real"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-paperwork.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-paperwork.jpg" width="420" height="360" loading="lazy" alt="The finished Big Frog in the app: wide eyes, a flat straight mouth, holding three sheets of paper."></a><figcaption>The one that got the job</figcaption></figure>
@@ -138,17 +138,15 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <img class="fp-doodle" src="/assets/images/post_images/threefrogs-doodle-two-heads.jpg" width="764" height="412" loading="lazy" alt="Crayon drawing of one wide frog with two heads, four eyes and two flat, unimpressed mouths.">
 </aside>
 <div class="fp-nb-atoms">
-<div>
 <h3>From atoms to amphibians</h3>
 <p>Once I had a functional app, I spent much of my time fiddling with how it looked and felt. I used to teach Atomic Design, so I'd built a little developer gallery where I could experiment with the individual components before seeing them together on my phone.</p>
-<p>By this point I was having remarkably serious conversations about whether a frog should be able to wear a Christmas hat and carry a shopping bag at the same time. Of course he should.</p>
-</div>
-<div class="fp-nb-cast">
-<figure class="fp-snap fp-tl fp-cast-star"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg"><img src="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg" width="315" height="270" loading="lazy" alt="A deadpan Big Frog wearing a Santa hat and holding a bag of shopping."></a><figcaption>Christmas presents</figcaption></figure>
+<div class="fp-cast-pair">
 <figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef.jpg" width="420" height="360" loading="lazy" alt="Frog on a lily pad wearing a chef’s hat and holding a wooden spoon."></a><figcaption>Cooking dinner</figcaption></figure>
-<svg class="fp-arr fp-cast-arr" aria-hidden="true"><use href="#fp-arr-down"/></svg>
+<svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
 <figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg" width="420" height="360" loading="lazy" alt="A chef’s hat and two eyes sinking into rings on the night pond."></a><figcaption>Dinner: done</figcaption></figure>
 </div>
+<p>By this point I was having remarkably serious conversations about whether a frog should be able to wear a Christmas hat and carry a shopping bag at the same time. Of course he should.</p>
+<figure class="fp-snap fp-tr fp-cast-star"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg"><img src="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg" width="315" height="270" loading="lazy" alt="A deadpan Big Frog wearing a Santa hat and holding a bag of shopping."></a><figcaption>Christmas presents</figcaption></figure>
 </div>
 <div class="fp-nb-eyes">
 <p class="fp-quote">Those are eyeballs.</p>
@@ -192,14 +190,14 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 
 <section class="fp-s fp-nbs">
 <h2 class="fp-h"><span class="fp-num">6</span>A frog is just a task, Claude</h2>
+<div class="fp-models-intro">
 <p class="fp-measure">The frogs had made their way into the database design too. Claude's model was rather froggy, so I asked ChatGPT for a second opinion. Somehow, that was even froggier.</p>
+<p class="fp-model-key"><img src="/assets/images/post_images/threefrogs-model-key.svg" width="360" height="82" loading="lazy" alt="Key to the line ends: two bars mean exactly one; a ring and bar mean zero or one; a foot and bar mean one or many; a ring and foot mean zero or many."></p>
+</div>
 <div class="fp-models">
 <figure class="fp-paper fp-model fp-model-no"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-model-claude.svg"><img src="/assets/images/post_images/threefrogs-model-claude.svg" width="380" height="440" loading="lazy" alt="Claude’s model. A user owns many frogs and many big_frogs. A big_frog, with arrived_at and vanquished_on, has one or more heads in frog; a frog has at most one big_frog. A frog has pad, swam_away_at, big_frog_id and clutch_id, can have many deferrals (counts_toward_growth), and can be split into at most one clutch (head_frog_id), which holds one or more frogspawn."></a><span class="fp-stamp fp-stamp-no">Rejected</span><figcaption>1. Claude’s model, third draft</figcaption></figure>
 <figure class="fp-paper fp-model fp-model-no"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-model-gpt.svg"><img src="/assets/images/post_images/threefrogs-model-gpt.svg" width="396" height="536" loading="lazy" alt="ChatGPT’s model. A FROG table, with name and style_id, has many FROG_PLACEMENT rows (slot, frog_day), many FROG_DEFERRAL rows (qualifies_for_growth), many FROG_SUBDIVISION rows as parent and as child (parent_frog_id, child_frog_id), and many FROG_RESOLUTION rows (resolved_at), plus reference tables including frog_style."></a><span class="fp-stamp fp-stamp-no">Rejected</span><figcaption>2. ChatGPT’s proposed fix</figcaption></figure>
-<div class="fp-model-last">
 <figure class="fp-paper fp-model fp-model-yes"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-model-current.svg"><img src="/assets/images/post_images/threefrogs-model-current.svg" width="380" height="282" loading="lazy" alt="The approved model: user, active_task and completed_task. A user has many active and completed tasks, and a completed task can be the parent of many active or completed tasks."></a><span class="fp-stamp fp-stamp-yes">Ben approved<small>no frogs in the database</small></span><figcaption>3. The one we use now</figcaption></figure>
-<p class="fp-model-key"><img src="/assets/images/post_images/threefrogs-model-key.svg" width="360" height="82" loading="lazy" alt="Key to the line ends: two bars mean exactly one; a ring and bar mean zero or one; a foot and bar mean one or many; a ring and foot mean zero or many."></p>
-</div>
 </div>
 <div class="fp-nb-verdict">
 <p class="fp-quote">No I think it is still incorrect. I believe you are getting the metaphor and db model mixed up.</p>
@@ -232,10 +230,18 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </figure>
 </div>
 <div class="fp-nb-lake">
+<div class="fp-pond-wave" aria-hidden="true"></div>
 <h4 class="fp-hand">The Lake, where finished frogs live</h4>
-<figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-lake-early.jpg"><img src="/assets/images/post_images/threefrogs-nb-lake-early.jpg" width="540" height="1061" loading="lazy" alt="Early Lake screen: rows of tiny frogs on flat water, grouped by day, under a count of 15 frogs and 8 bonus frogs."></a><figcaption><b>2 December</b>Rows of tiny frogs. Very tidy.</figcaption></figure>
-<svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
-<figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-lake-now.jpg"><img src="/assets/images/post_images/threefrogs-nb-lake-now.jpg" width="375" height="812" loading="lazy" alt="Current Lake screen with mountains, pine trees and reeds, frogs grouped by day, and a count of frogs living there."></a><figcaption><b>13 December</b>Now with scenery and a head count.</figcaption></figure>
+<figure class="fp-day">
+<figcaption>2 December</figcaption>
+<div class="fp-day-phone"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-lake-early.jpg"><img src="/assets/images/post_images/threefrogs-nb-lake-early.jpg" width="540" height="1061" loading="lazy" alt="Early Lake screen: rows of tiny frogs on flat water, grouped by day, under a count of 15 frogs and 8 bonus frogs."></a></div>
+<div class="fp-day-notes"><p class="fp-day-note" style="top:57%"><svg class="fp-arr" aria-hidden="true"><use href="#fp-arr-flat"/></svg>Rows of tiny frogs. Very tidy.</p></div>
+</figure>
+<figure class="fp-day">
+<figcaption>13 December</figcaption>
+<div class="fp-day-phone"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-lake-now.jpg"><img src="/assets/images/post_images/threefrogs-nb-lake-now.jpg" width="375" height="812" loading="lazy" alt="Current Lake screen with mountains, pine trees and reeds, frogs grouped by day, and a count of frogs living there."></a></div>
+<div class="fp-day-notes"><p class="fp-day-note" style="top:36%"><svg class="fp-arr" aria-hidden="true"><use href="#fp-arr-flat"/></svg>Now with scenery and a head count.</p></div>
+</figure>
 </div>
 <h3>Little discoveries from using the app</h3>
 <div class="fp-tour">

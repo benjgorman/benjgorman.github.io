@@ -663,41 +663,51 @@ html:has(.frog-post) { overflow-x: hidden; }
 .fp-nb-stages figcaption, .fp-nb-deadpan figcaption { font-size: 1.15rem; }
 .frog-post .project-body .fp-nb-built .fp-scrawl { margin: 0 0 1.4rem; font-size: 2rem; }
 
-/* deadpan: the try-outs, then the frog that got the job */
-.fp-nb-deadpan { display: grid; grid-template-columns: minmax(0, 26rem) 4.6rem minmax(0, 28rem); gap: 1.4rem; align-items: center; justify-content: space-between; margin-top: 2rem; }
+/* deadpan: the try-outs on the left, the frog that got the job signed off under the copy */
+.fp-nb-deadpan { display: grid; grid-template-columns: minmax(0, 33.5rem) 4.6rem minmax(0, 18rem); grid-template-areas: "looks copy copy" "looks go real"; grid-template-rows: auto 1fr; gap: 1rem 1.4rem; align-items: center; justify-content: space-between; margin-top: 2rem; }
+.fp-dp-copy { grid-area: copy; }
 .frog-post .project-body .fp-nb-deadpan h3 { margin: 0 0 .4rem; }
-.fp-nb-looks { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+.frog-post .project-body .fp-dp-copy p { margin: 0; }
+.fp-nb-looks { grid-area: looks; display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.fp-nb-deadpan > .fp-go { grid-area: go; }
+.fp-nb-real { grid-area: real; align-self: end; }
 .frog-post aside.fp-quest-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 18rem); gap: 1.6rem; align-items: center; width: 100%; max-width: 49rem; margin: 1.8rem auto 1rem; padding: 1.6rem 1.8rem 1.3rem; rotate: .7deg; font-size: 1rem; line-height: 1.5; }
 .frog-post .project-body aside.fp-quest-in h3 { margin: 0 0 .5rem; font-size: 1.35rem; }
 .frog-post aside.fp-quest-in code { padding: 0 .25em; border: 0; background: rgba(255, 255, 255, .75); font-size: .88em; color: #25314a; overflow-wrap: anywhere; }
 .frog-post .project-body img.fp-doodle { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
 
-/* three models at one scale, so the shrinking is real */
-.fp-models { display: grid; grid-template-columns: 396fr 396fr 396fr; gap: 1.6rem; align-items: start; margin: 1.2rem 0 0; }
-.frog-post figure.fp-model { margin: 0; padding: 1.4rem .7rem .7rem; }
+/* three models at one scale, so the shrinking is real; equal cards keep the captions on one line */
+.fp-models-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: 2.5rem; align-items: center; }
+.frog-post .project-body p.fp-model-key { margin: 0; }
+.frog-post .project-body .fp-model-key img { display: block; width: 100%; height: auto; }
+.fp-models { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.6rem; align-items: stretch; margin: 1.2rem 0 0; }
+.frog-post figure.fp-model { display: flex; flex-direction: column; margin: 0; padding: 1.4rem .7rem .9rem; }
 .fp-model::after { background: var(--fp-grain), #fff; }
 .frog-post .project-body .fp-model img { display: block; width: 100%; height: auto; margin: 0 auto; }
 .frog-post .project-body .fp-model img[width="380"] { width: unquote("calc(100% * 380 / 396)"); }
-.fp-model-no { rotate: -.8deg; } .fp-model-no + .fp-model-no { rotate: .7deg; }
+.frog-post .fp-model figcaption { margin-top: auto; padding-top: .7rem; font-size: 1.15rem; }
 .fp-model .fp-zoom::after { content: "\2922"; position: absolute; left: .5rem; top: .4rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #e7f0fb; color: var(--fp-blue); font: 700 1rem/1.7rem $font-family-sans-serif; text-align: center; }
-.frog-post figure.fp-model-yes { padding-bottom: 1rem; rotate: -.6deg; outline: 4px solid var(--fp-hl); }
-.fp-stamp { position: absolute; pointer-events: none; padding: .3em .7em; border: 4px double currentColor; border-radius: 8px; background: rgba(255, 255, 255, .92); font: 900 .95rem/1.1 $font-family-sans-serif; letter-spacing: .1em; text-transform: uppercase; text-align: center; white-space: nowrap; }
+.frog-post figure.fp-model-yes { outline: 4px solid var(--fp-hl); }
+.fp-stamp { pointer-events: none; padding: .3em .7em; border: 4px double currentColor; border-radius: 8px; background: rgba(255, 255, 255, .92); font: 900 .95rem/1.1 $font-family-sans-serif; letter-spacing: .1em; text-transform: uppercase; text-align: center; white-space: nowrap; }
 .fp-stamp small { display: block; margin-top: .2em; font-size: .55em; letter-spacing: .08em; }
-.fp-stamp-no { right: -.6rem; top: -.9rem; rotate: 11deg; color: #b3261e; }
-.fp-stamp-yes { right: -.4rem; bottom: -2.4rem; rotate: -6deg; color: #256b30; }
-.frog-post p.fp-model-key { max-width: 17rem; margin: 4rem 0 0 .4rem; opacity: .8; }
-.frog-post .project-body .fp-model-key img { display: block; width: 100%; height: auto; }
+.fp-stamp-no { position: absolute; right: -.6rem; top: -.9rem; rotate: 11deg; color: #b3261e; }
+// the approved stamp takes the room the missing tables used to need
+.fp-stamp-yes { align-self: center; margin: auto 0; font-size: 1.4rem; rotate: -6deg; color: #256b30; }
 .fp-nb-verdict { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2.5rem; align-items: center; margin-top: 1.6rem; }
 .frog-post .project-body .fp-nb-verdict .fp-quote { margin: 0; font-size: 1.4rem; }
 
-/* atoms: the Christmas frog leads, the chef sinks */
-.fp-nb-atoms { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 37rem); gap: 2rem; align-items: center; justify-content: space-between; margin-top: 2.4rem; }
-.frog-post .project-body .fp-nb-atoms h3 { margin: 0 0 .4rem; }
-.fp-nb-cast { display: grid; grid-template-columns: minmax(0, 21rem) minmax(0, 14.5rem); gap: .3rem 1.5rem; align-items: center; justify-content: end; }
-.fp-cast-star { grid-row: 1 / span 3; }
-.frog-post .project-body .fp-cast-star img { aspect-ratio: 295 / 270; object-fit: cover; object-position: right; }
-.fp-cast-star figcaption { font-size: 1.15rem; }
-.frog-post .fp-cast-arr { justify-self: center; width: 1.3rem; height: 2.2rem; }
+/* atoms: each paragraph sits over its own pictures, all three cards at one size */
+.fp-nb-atoms { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 18rem); grid-template-areas: "h p2" "p1 p2" "pair star"; grid-template-rows: auto 1fr auto; gap: 0 3.4rem; margin-top: 2.4rem; }
+.frog-post .project-body .fp-nb-atoms h3 { grid-area: h; margin: 0 0 .4rem; }
+.frog-post .project-body .fp-nb-atoms > p { margin: 0 0 1.3rem; }
+.fp-nb-atoms > h3 + p { grid-area: p1; max-width: 37rem; }
+.fp-cast-pair { grid-area: pair; display: grid; grid-template-columns: minmax(0, 18rem) minmax(3rem, 4.6rem) minmax(0, 18rem); gap: 1rem; justify-content: space-between; }
+.fp-cast-pair + p { grid-area: p2; }
+.fp-cast-star { grid-area: star; }
+.fp-cast-star .fp-zoom { display: block; overflow: hidden; }
+// the screenshot has a stray mark on its left edge
+.frog-post .project-body .fp-cast-star img { scale: 1.03; transform-origin: 100% 60%; }
+.fp-nb-atoms figcaption { font-size: 1.15rem; }
 .fp-nb-eyes { display: grid; grid-template-columns: minmax(0, 10rem) minmax(0, 23rem) 4.6rem minmax(0, 23rem); gap: 1.2rem; align-items: center; justify-content: space-between; margin: 2rem 0 1.2rem; }
 .fp-nb-eyes figcaption { font-size: 1.15rem; }
 .frog-post .project-body .fp-nb-eyes .fp-quote { margin: 0; font-size: 1.9rem; line-height: 1.2; rotate: -3deg; }
@@ -705,56 +715,77 @@ html:has(.frog-post) { overflow-x: hidden; }
 /* Today, three times: the same phone as the tour below, with the changes pencilled beside it */
 .fp-nb-days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; align-items: start; margin-top: .8rem; }
 .fp-day { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 6rem); gap: 0 .2rem; }
-.fp-day:nth-child(2) { margin-top: 1.8rem; } .fp-day:nth-child(3) { margin-top: 3.6rem; }
 .fp-s .fp-day figcaption { grid-column: 1; margin: 0 0 .5rem; font-size: 1.35rem; color: var(--fp-blue); }
 .fp-day-phone { grid-column: 1; position: relative; align-self: start; border: .5rem solid #2c3442; border-radius: 1.9rem; background: #2c3442; box-shadow: 0 18px 28px -14px rgba(10, 30, 60, .6); }
-.frog-post .project-body .fp-day-phone img { display: block; width: 100%; height: auto; margin: 0; border-radius: 1.4rem; }
+.frog-post .project-body .fp-day-phone img { display: block; width: 100%; height: auto; aspect-ratio: 480 / 947; object-fit: cover; object-position: top; margin: 0; border-radius: 1.4rem; }
 .fp-day-notes { grid-column: 2; position: relative; }
 .frog-post .project-body .fp-day-note { position: absolute; left: 0; right: 0; margin: 0; font: 700 1.1rem/1.2 var(--fp-hand); color: var(--fp-red); rotate: -2deg; }
 .frog-post .fp-day-note .fp-arr { position: relative; left: -1.6rem; width: 3rem; height: 1rem; margin-bottom: .2rem; scale: -1 1; }
 
-/* the Lake, before and after */
-.fp-nb-lake { display: grid; grid-template-columns: minmax(0, 12rem) minmax(0, 15rem) 4.6rem minmax(0, 15rem); gap: 1.4rem; align-items: center; justify-content: center; margin: 2.4rem 0 1.4rem; }
-.frog-post .project-body .fp-nb-lake h4.fp-hand { margin: 0; font-size: 1.6rem; rotate: -2deg; }
-.frog-post .project-body .fp-nb-lake img { aspect-ratio: 4 / 5; object-fit: cover; object-position: top; }
+/* the Lake: the same phones, in the same columns, sinking into the water */
+.fp-nb-lake { position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 6.5rem 0 1.6rem; background: var(--fp-water); border-radius: 0 0 36px 12px; }
+// nearer water, so the phones stand in it rather than stop at a line
+.fp-nb-lake::before { content: ""; position: absolute; z-index: 2; left: 0; right: 0; bottom: calc(2.6rem - 1px); height: 16px; background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2790%27%20height%3D%2716%27%20viewBox%3D%270%200%2090%2016%27%3E%3Cpath%20d%3D%27M0%2016V8C11%208%2011%200%2022.5%200S34%208%2045%208s11.500-8%2022.500-8S79%208%2090%208v8Z%27%20fill%3D%27%239cc5bd%27%2F%3E%3C%2Fsvg%3E") repeat-x -30px 0 / 90px 16px; pointer-events: none; }
+.fp-nb-lake::after { content: ""; position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 2.6rem; background: #9cc5bd; border-radius: 0 0 36px 12px; }
+.frog-post .project-body .fp-nb-lake .fp-day-note { right: .5rem; font-size: 1rem; color: #98261a; }
+.fp-nb-lake .fp-day-note .fp-arr { color: #1e4a43; }
+.fp-nb-lake > .fp-day { margin-top: -4rem; padding-bottom: 1.2rem; }
+.frog-post .project-body .fp-nb-lake h4.fp-hand { align-self: center; margin: 0; padding: 0 1rem 2.6rem 2rem; font-size: 2rem; line-height: 1.2; color: #1e4a43; rotate: -2deg; }
+.fp-nb-lake .fp-day-phone { border-bottom: 0; border-radius: 1.9rem 1.9rem 0 0; box-shadow: none; }
+.frog-post .project-body .fp-nb-lake img { aspect-ratio: 1 / 1.06; object-fit: cover; object-position: top; border-radius: 1.4rem 1.4rem 0 0; }
 
 @media only screen and (max-width: 1000px) {
   .fp-nb-stages { grid-template-columns: minmax(0, 14rem) 3rem minmax(0, 14rem); justify-content: center; }
   .fp-nb-stages > .fp-go:nth-of-type(2) { display: none; }
   .fp-nb-built { grid-column: 1 / -1; width: 100%; max-width: 26rem; margin: .8rem auto 0; }
-  .fp-nb-deadpan, .fp-nb-atoms { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; justify-items: center; }
-  .fp-nb-deadpan > .fp-go { width: 3.4rem; rotate: 80deg; margin: .6rem 0; }
-  .fp-nb-looks { max-width: 30rem; margin: 0 auto; }
-  .fp-nb-real { width: 100%; max-width: 26rem; }
-  .fp-nb-cast { width: 100%; justify-content: center; }
+  .fp-nb-deadpan { grid-template-columns: minmax(0, 1.9fr) 3rem minmax(0, 1fr); grid-template-areas: "copy copy copy" "looks go real"; gap: 1rem; }
+  .fp-nb-atoms { column-gap: 2rem; grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr); grid-template-areas: "h h" "p1 p1" "p2 p2" "pair star"; }
+  .frog-post .project-body .fp-nb-atoms > h3 + p { max-width: none; margin-bottom: .85em; }
+  .fp-models { gap: 1.1rem; }
+  .frog-post .fp-model figcaption { font-size: .98rem; }
+  .fp-stamp-yes { font-size: 1.05rem; }
+  .fp-cast-pair { grid-template-columns: minmax(0, 1fr) 2.4rem minmax(0, 1fr); gap: .7rem; }
   .fp-nb-days { grid-template-columns: minmax(0, 1fr); gap: 1.8rem; width: max-content; max-width: 100%; margin: .8rem auto 0; }
   .fp-day { grid-template-columns: minmax(0, 15rem) 6rem; }
-  .fp-day:nth-child(n) { margin-top: 0; }
   .fp-nb-eyes { grid-template-columns: minmax(0, 23rem) 3rem minmax(0, 23rem); justify-content: center; }
   .fp-nb-eyes .fp-quote { grid-column: 1 / -1; justify-self: center; }
-  .fp-nb-lake { grid-template-columns: minmax(0, 15rem) 3rem minmax(0, 15rem); }
+  .fp-nb-lake { grid-template-columns: repeat(2, max-content); justify-content: space-evenly; margin-top: 2.6rem; padding-top: 1.4rem; }
+  .frog-post .project-body .fp-nb-lake h4.fp-hand { padding: 0 1rem; }
   .fp-nb-lake h4 { grid-column: 1 / -1; justify-self: center; text-align: center; }
+  .fp-nb-lake > .fp-day { margin-top: 0; }
 }
 @media only screen and (max-width: 640px) {
-  .fp-nb-stages, .fp-nb-lake { grid-template-columns: minmax(0, 1fr) 1.8rem minmax(0, 1fr); gap: .5rem; align-items: start; }
-  .fp-nb-stages .fp-go, .fp-nb-lake .fp-go { height: 1rem; }
+  .fp-nb-stages { grid-template-columns: minmax(0, 1fr) 1.8rem minmax(0, 1fr); gap: .5rem; align-items: start; }
+  .fp-nb-stages .fp-go { height: 1rem; }
   .fp-nb-stages figcaption { font-size: 1rem; }
   .frog-post aside.fp-quest-in { grid-template-columns: minmax(0, 1fr); gap: .6rem; padding: 1.5rem 1.2rem 1.1rem; }
   .frog-post .project-body img.fp-doodle { max-width: 15rem; margin: 0 auto; }
+  .fp-nb-deadpan { grid-template-columns: minmax(0, 1fr); grid-template-areas: "copy" "looks" "go" "real"; justify-items: center; }
+  .fp-nb-looks { gap: .7rem; }
+  .fp-nb-deadpan > .fp-go { width: 3rem; rotate: 80deg; margin: .5rem 0; }
+  .fp-nb-real { width: 60%; max-width: 15rem; align-self: auto; }
   // side by side the two rejected models still dwarf the approved one; tap any of them to read it
+  .fp-models-intro { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+  .frog-post .project-body p.fp-model-key { max-width: 20rem; }
   .fp-models { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem .7rem; }
-  .fp-model-last { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; align-items: center; }
-  .frog-post figure.fp-model { padding: 1.8rem .3rem .4rem; }
-  .fp-model figcaption { font-size: .85rem; line-height: 1.2; }
+  .frog-post figure.fp-model { padding: 1.8rem .3rem .5rem; }
+  .frog-post .fp-model figcaption { padding-top: .4rem; font-size: .9rem; line-height: 1.2; }
+  .frog-post figure.fp-model-yes { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .7rem; align-items: center; }
+  .fp-model-yes figcaption { grid-column: 1 / -1; }
   .fp-stamp { border-width: 3px; font-size: .65rem; }
   .fp-stamp-no { right: -.3rem; top: -.7rem; }
-  .fp-stamp-yes { right: -.2rem; bottom: -2rem; }
-  .frog-post p.fp-model-key { margin: 0; }
+  .fp-stamp-yes { justify-self: center; font-size: .8rem; }
   .fp-nb-verdict { grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 2.2rem; }
-  .fp-nb-cast { grid-template-columns: minmax(0, 1fr) 1.8rem minmax(0, 1fr); gap: 1rem .5rem; }
-  .fp-cast-star { grid-column: 1 / -1; grid-row: auto; }
-  .frog-post .fp-cast-arr { width: 1rem; rotate: -90deg; }
+  .fp-nb-atoms { grid-template-columns: minmax(0, 1fr); grid-template-areas: "h" "p1" "pair" "p2" "star"; }
+  .fp-cast-pair { grid-template-columns: minmax(0, 1fr) 1.8rem minmax(0, 1fr); gap: .5rem; margin-bottom: 1.4rem; }
+  .fp-cast-star { justify-self: center; width: 60%; max-width: 15rem; }
   .fp-nb-eyes { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
   .fp-nb-eyes .fp-go { width: 3rem; rotate: 80deg; margin: .6rem 0; }
   .fp-day { grid-template-columns: minmax(0, 15rem) 5.4rem; }
+  .fp-nb-lake { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 1.6rem; }
+  .fp-nb-lake .fp-day { grid-template-columns: minmax(0, 13rem) 5.4rem; }
+  .fp-nb-lake .fp-day:not(:last-child) { padding-bottom: 0; }
+  // only the last phone reaches the water when they stack
+  .fp-nb-lake .fp-day:not(:last-child) .fp-day-phone { border-bottom: .5rem solid #2c3442; border-radius: 1.9rem; }
+  .frog-post .project-body .fp-nb-lake .fp-day:not(:last-child) img { border-radius: 1.4rem; }
 }

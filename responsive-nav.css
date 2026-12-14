@@ -40,7 +40,7 @@
   display:block;
   padding:.5em 1em;
   width:100%;
-  opacity: 0.8;
+  opacity: 1;
 background: #2275D3;
 color: #FFFFFF;
 }
@@ -49,12 +49,12 @@ color: #FFFFFF;
   display:block;
   padding:.5em 1em;
   width:100%;
-  opacity: 0.6;
+  opacity: 1;
       transition: opacity .4s ease-out;
       -moz-transition: opacity .4s ease-out;
       -webkit-transition: opacity .4s ease-out;
       -o-transition: opacity .4s ease-out;
-background: #2275D3;
+background: #1b5fae;
 color: #FFFFFF;
 
 }
@@ -179,15 +179,15 @@ color: #2275D3;
 
 
 .nav-collapse a:hover {
-opacity: 0.5;
-color: #2275D3;
+opacity: 1;
+color: #1b5fae;
 background: none;
-text-decoration: none;
+text-decoration: underline;
 padding:0em 0em;
 }
 
 .nav-collapse a:active {
-opacity: 0.5;
+opacity: 1;
 background: none;
 text-decoration: none;
 padding:0em 0em;

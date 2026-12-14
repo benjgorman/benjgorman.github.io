@@ -5,11 +5,11 @@ title: "XR Subtitle Suite"
 image: "/assets/images/project_images/xr-network-thumb.png"
 card_image: "/assets/images/thumbs/xr-network-thumb.webp"
 thumb_alt: "A comic-style page of four TV stills of Paris and a presenter on a viewing platform, with the subtitles set in yellow caption boxes."
-excerpt: "Exploring the creative potential of subtitle data for virtual production — from media segmentation to graphic-novel rendering and sentiment-driven styling."
+excerpt: "Turning TV into comics, custom edits and captions with feeling, with a little help from the subtitles."
 home_excerpt: "Turning subtitle data into tools for virtual production."
 thumb_position: "left"
 category: "Research Projects"
-description: "A research collaboration between Bournemouth University, University of Dundee, and ITV, supported by XR Network+, resulting in three working prototype tools that repurpose subtitle data for Virtual Production workflows."
+description: "Three prototype tools that turn TV into comics, custom edits and captions with feeling. A project with Michael Crabb and ITV, funded by XR Network+."
 featured: 1
 role: "Principal investigator"
 collaborators:
@@ -19,86 +19,46 @@ partners: "Bournemouth University, University of Dundee, ITV"
 funding: "XR Network+ (Prototyping, Impact & Acceleration, Round 2)"
 ---
 
-This research project brought together Bournemouth University and the University of Dundee in collaboration with ITV to explore how subtitle data could be reconceptualised within Virtual Production (VP). Subtitles – typically viewed as an accessibility or translation asset – were reframed as a generative, structural, and editorial resource capable of shaping new forms of media interaction.
+Subtitles are sitting behind almost every TV programme. Most of us only think about them as the words at the bottom of the screen.
 
-The six-month project was supported by XR Network+ and aimed not only to enhance an existing prototype, but to push further into the unexplored creative value of subtitle files. Rather than being static text layers, this project treated subtitles as **narrative metadata**, offering insight into character, tone, pacing, and scene structure. Through rapid iteration, collaboration with ITV, and iterative evaluation, the research produced a suite of three fully working tools.
+Michael Crabb and I think they’re worth a lot more than that. What if we used subtitles for more than accessibility?
 
----
+We worked with ITV to find out.
 
-## Why Subtitles?
+## Why not just use AI?
 
-Subtitles are available for enormous volumes of broadcast media, yet their use is usually confined to linear display. This project asked a simple but transformative question:
+It’s a fair question. You could point AI at a video and ask it what’s going on. But doing that for a whole archive is expensive, the quality varies from one programme to the next, and sometimes it makes things up.
 
-**What if subtitles became an input for editing, automation, and creative transformation instead of just an output layer?**
+Subtitles already exist, and they’ve usually been checked by a person. That seemed like a much better place to start.
 
-By analysing dialogue structure, speaker turns, silence, pacing, sentiment, and contextual markers, subtitles can reveal:
+## Working with real TV
 
-- who is speaking, how often, and with what emotional intent
-- how scenes flow, break, accelerate, or centre around conflict
-- where meaning is created through timing, rhythm, or contradiction
-- opportunities for accessibility improvements, reduction, summarisation, and alternate viewing modes
+ITV gave us four full episodes and the production files that went with them. This was the real thing, so it was messy, and our tools had to cope with it as it was. No tidy demo files here.
 
-This shift in perspective opened up new workflows for VP teams, editors, researchers, and audience-facing experiences.
+## What did we make?
 
----
+We planned to improve some prototypes we already had. We ended up with three separate tools.
 
-## The Three Prototype Tools
+<figure>
+<img src="/assets/images/project_images/xr-subtitle-tools.webp" alt="The logos for the three tools: PrintedMedia, Segment Explorer and Emotive Subtitles." width="1448" height="420" loading="lazy">
+</figure>
 
-Each tool works independently but draws from the same subtitle data foundation. Together, they form a toolkit for segmentation, transformation, and creative media interpretation.
+**PrintedMedia** turns video into something you can print. You could have an episode as a comic, a storyboard or a timeline. The picture at the top of this page came from it.
 
-### 1. Subtitle-Based Media Segmentation
+**Segment Explorer** lets you make your own cut of a programme. If you only want one character’s scenes, you can have them.
 
-A browser interface that allows users to divide and export media based on:
+**Emotive Subtitles** is the experimental one. What if subtitles felt the story, not just told it? A frightened line can pulse like a heartbeat.
 
-- **Speaker** — e.g. all of one character's dialogue for training, analysis, or character-centred cuts
-- **Chapters** — using structural metadata to isolate scenes or narrative beats
-- **Time-based ranges** — rapidly extracting windows for review, summarisation, or short-form editing
+## What did people think?
 
-This makes it possible to generate themed edits, accessibility-first versions, or character-focused highlight reels in seconds, rather than manually.
+We ran remote interviews with 15 people from academic, creative and accessibility backgrounds. They tried PrintedMedia and Segment Explorer, and told us what they were thinking as they went. We didn’t test Emotive Subtitles this time.
 
-### 2. PrintedMedia – Graphic Novel & Print-Style Output Generator
+People found both tools easy to use. They were also quick to come up with uses for them, like summaries for teaching, analysing footage for research, making content more accessible and cutting promo clips.
 
-This tool transforms video + subtitle data into **visual print artefacts**:
+What they told us shaped the final versions. I’m writing up the full study now.
 
-- comic-style page layouts built from extracted video frames
-- speech balloons generated directly from subtitle text
-- automatic condensation of scenes into narrative summaries
+## What’s next?
 
-Designed not only for accessibility but for **media literacy, education, and creative reinterpretation**, it demonstrates how broadcast content can become visual storytelling material, teaching resource, or archival object.
+There’s a lot more we’d like to try. If you work in TV and have an archive full of subtitles, [I’d love to hear from you](/consultancy).
 
-### 3. Sentiment & Tone-Driven Stylised Output
-
-A more experimental prototype that uses subtitle data to infer:
-
-- emotional tone (anger, tension, calm, humour)
-- character relationships and dynamics
-- pacing changes, escalation, conflict
-
-Visual output changes dynamically — applying colour, composition, or motion effects that reflect mood. This tool tests how data-led rendering might one day allow automated editorial stylisation, mood summaries, or emotion-led narrative versions of broadcast media.
-
----
-
-## Evaluation & Impact
-
-All three tools were evaluated through participant interviews with industry professionals and educators. Key findings included:
-
-- intuitive interfaces with low learning curves
-- valuable potential for editorial, archive, and VP workflow integration
-- applications for education, accessibility, and short-form content creation
-
-Feedback directly shaped the final refinements, confirming future development value across industry and research contexts.
-
----
-
-## Future Work
-
-Building on these prototypes, future research with ITV will explore how **structured media metadata — including subtitles, scripts, and audio descriptions — can drive automation, adaptive rendering, and enhanced engagement in Virtual Production workflows**.
-
-There is clear opportunity to develop:
-
-- adaptive editing pipelines
-- real-time narrative visualisation
-- archive search + retrieval tools
-- accessibility-first content transformations
-
----
+You can [watch our webinar](https://youtu.be/zul8YS_zWSU?t=927) to see the tools in action.

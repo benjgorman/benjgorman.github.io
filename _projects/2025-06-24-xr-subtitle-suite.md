@@ -7,7 +7,7 @@ card_image: "/assets/images/thumbs/xr-bridge-comic.webp"
 thumb_alt: "A four-panel comic of a couple arguing on a bridge. She points a robot hand at him and asks why he won’t admit he’s freaked out by it. “I’m not freaked out by- it’s...” “...alright! Fine!” “I’m freaked out! I have nightmares that I’m being chased...”"
 excerpt: "Exploring new ways of experiencing television through subtitle data."
 hero_caption: "Thom and Celia’s conversation from Tears of Steel, presented as a comic."
-home_excerpt: "Turning subtitle data into tools for virtual production."
+home_excerpt: "Exploring new ways of experiencing television through subtitle data."
 thumb_position: "left"
 category: "Research Projects"
 description: "Research prototypes exploring new ways of experiencing television through subtitle data. A project with Michael Crabb and ITV, funded by XR Network+."
@@ -21,6 +21,8 @@ funding: "XR Network+ (Prototyping, Impact & Acceleration, Round 2)"
 ---
 
 Much of my research has explored how we can change the way subtitles are presented to improve people’s experiences of watching video content. Building on my previous work on [Adaptive Subtitles](/projects/adaptive-subtitles), I was interested in exploring what else we could do with subtitle data.
+
+Subtitles already exist for most television, and they’ve usually been checked by a person, so they seemed like a good place to start.
 
 Working with Dr Michael Crabb at the University of Dundee and ITV, we developed a series of research prototypes exploring alternative ways of presenting, navigating and interacting with television content.
 
@@ -42,7 +44,7 @@ PrintedMedia allows video content to be presented in a variety of formats, inclu
 
 ### Segment Explorer
 
-Segment Explorer explores how we can give viewers more control over the video content they consume.
+Segment Explorer gives viewers more control over the video content they consume.
 
 The example below demonstrates how someone can create an alternative edit of a scene by selecting a particular character.
 
@@ -60,13 +62,13 @@ Sorry, Thom.
 
 ### Emotive Subtitles
 
-Perhaps the closest to my previous work on Adaptive Subtitles, this prototype explores how the visual presentation of subtitles can communicate more than the words being spoken.
+Perhaps the closest to my previous work on Adaptive Subtitles, this prototype looks at how the visual presentation of subtitles can communicate more than the words being spoken.
 
 We’ve been experimenting with different ways of presenting emotional information through subtitles and how this might influence the viewing experience.
 
 <figure>
 <video src="/assets/images/project_images/xr-emotive-subtitles.mp4" poster="/assets/images/project_images/xr-emotive-subtitles-poster.jpg" width="1280" height="684" playsinline controls preload="none" aria-label="Thom and Celia arguing on the bridge, with subtitles that move. Angry lines shake in orange, happy ones bob in yellow, frightened ones pulse in purple, and “We’re done.” sinks and fades away in blue."></video>
-<figcaption>An example of Emotive Subtitles in action.</figcaption>
+<figcaption>An example of Emotive Subtitles in action, with a different colour and movement for each emotion.</figcaption>
 </figure>
 
 <p class="media-credit">The examples above use Tears of Steel, (CC) Blender Foundation | <a href="https://mango.blender.org">mango.blender.org</a>, licensed under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The footage has been adapted to demonstrate our research prototypes.</p>

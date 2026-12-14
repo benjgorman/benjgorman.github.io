@@ -5,7 +5,7 @@
 # position: which part of the picture to keep when it is cropped.
 # A card not listed here, or with no tint, fills the frame.
 "/projects/xr-subtitle-suite": { tint: blue, position: left }
-"/projects/cluedo-mysterycalls": { tint: purple }
+"/projects/foul-play": { tint: purple }
 "/projects/emoji-accessibility": { tint: pink }
 "/projects/mirrormirror": { tint: purple, phones: [mm-video, mm-words] }
 "/projects/speechreading-acqusition-tools": { tint: green, fit: contain }

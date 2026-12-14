@@ -197,8 +197,8 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </section>
 
 <section class="fp-s fp-nbs">
-<h2 class="fp-h"><span class="fp-num">7</span>What testing told me</h2>
-<h3>Living with the frogs</h3>
+<h2 class="fp-h"><span class="fp-num">7</span>Living with the frogs</h2>
+<h3>What testing told me</h3>
 <p class="fp-measure">I'd try something in the browser, try it on my phone, change it and repeat. Having my actual tasks on the screen made quite a difference to how I looked at the interface.</p>
 <div class="fp-nb-days">
 <figure class="fp-day">
@@ -271,15 +271,21 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-paper fp-tear-t fp-tear-b fp-finale-sheet">
 <span aria-hidden="true" class="fp-tape fp-tape-blue fp-tape-tc"></span>
 <h2 class="fp-h fp-h-hand">Thirteen days later</h2>
-<p>That's how long it took to get from ten pages of frog ideas to closed testing. Testing isn't finished and I'm still fiddling, which is why a couple of the screenshots are newer.</p>
+<p>I've thoroughly enjoyed building Three Frogs. It's been a lovely excuse to explore some slightly ridiculous ideas, experiment with new ways of developing software and build something I genuinely enjoy using.</p>
 
-<p>I've thoroughly enjoyed building it, arguing with Claude and taking very silly things very seriously.</p>
+<p>It turns out that making productivity software doesn't have to be quite so serious.</p>
 
-<p>Developing with AI feels a lot like sketching. I've been able to explore hundreds of little ideas, change my mind and try again. ChatGPT has been my junior creative strategist and Claude my rather patient senior programmer.</p>
+<p><strong>Fancy making your task list a little froggier?</strong></p>
 
-<p>Is your brain a little too froggy with tasks? Three Frogs is coming soon to Google Play, for Android. Until then, there's a small pond you can play with.</p>
+<p>Three Frogs is coming soon to Android. Until then, you can play with the pond.</p>
 
-<p class="fp-cta"><a class="fp-button" href="/three-frogs/">Visit the pond</a></p>
+<p class="fp-cta"><a class="fp-button" href="/three-frogs/">Try Three Frogs</a></p>
+
+<p><strong>Imagine what I could do with something other than frogs.</strong></p>
+
+<p>If you're interested in working with someone who enjoys bringing together design, technology and a little imagination, I'd love to hear from you.</p>
+
+<p class="fp-cta"><a class="fp-button" href="/consultancy">Let's work together</a></p>
 <details class="fp-reading">
 <summary>Further reading</summary>
 <ul>

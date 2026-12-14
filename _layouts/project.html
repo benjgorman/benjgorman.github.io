@@ -2,7 +2,7 @@
 layout: default
 ---
 {%- comment -%}
-Optional front matter: video (embed URL) or demo (mp4) replaces the lead image, hero overrides it,
+Optional front matter: video (embed URL) or demo (mp4) replaces the lead image, hero overrides it (hero: false leaves it out),
 intro: false hides the description when the body already introduces the project,
 partners and funding add to the facts panel, answer puts a direct answer under the title.
 {%- endcomment -%}
@@ -14,6 +14,7 @@ partners and funding add to the facts panel, answer puts a direct answer under t
     {% if page.answer %}<p class="project-answer">{{ page.answer }}</p>{% endif %}
   </header>
 
+  {% unless page.hero == false %}
   <div class="project-hero{% if page.video %} project-hero-video{% endif %}">
     {% if page.video %}
       <iframe src="{{ page.video }}" title="{{ page.title }} video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
@@ -23,6 +24,7 @@ partners and funding add to the facts panel, answer puts a direct answer under t
       <img src="{{ page.hero | default: page.image }}" alt="{{ page.thumb_alt }}">
     {% endif %}
   </div>
+  {% endunless %}
 
   {% if page.role or page.technologies or page.partners or page.funding or page.collaborators %}
     <dl class="project-facts">

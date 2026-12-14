@@ -8,7 +8,7 @@ groups:
   - id: apps
     title: "Apps and AI prototypes"
     blurb: "Mobile and web apps I design and build, including AI voice and chat experiences and apps made with AI-assisted development."
-    projects: ["/three-frogs/", "/projects/cluedo-mysterycalls", "/projects/chatbots-with-character"]
+    projects: ["/projects/three-frogs", "/projects/cluedo-mysterycalls", "/projects/chatbots-with-character"]
   - id: media
     title: "Subtitles, media and emoji"
     blurb: "Prototypes and studies that make video and online messages work better for the people watching and reading them."
@@ -25,12 +25,6 @@ groups:
     title: "Design and illustration"
     blurb: "Logos, diagrams and other visual work."
     projects: ["/projects/dundee-uni-surf-club", "/projects/thesis-images"]
-# Cards for work that isn't an entry in _projects.
-extra:
-  - url: "/three-frogs/"
-    title: "Three Frogs"
-    image: "/assets/images/thumbs/feature-graphic.webp"
-    text: "A playful task app built with AI-assisted development."
 ---
 <article class="consult projects">
 
@@ -57,9 +51,6 @@ extra:
           {% assign image = item.card_image | default: item.image %}
           {% assign text = item.home_excerpt | default: item.excerpt | strip_html %}
           {% include work_card.html url=item.url title=item.title image=image text=text %}
-        {% else %}
-          {% assign card = page.extra | where: "url", url | first %}
-          {% if card %}{% include work_card.html url=card.url title=card.title image=card.image text=card.text %}{% endif %}
         {% endif %}
       {% endfor %}
     </div>

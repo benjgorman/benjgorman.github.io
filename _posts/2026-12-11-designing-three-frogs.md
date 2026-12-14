@@ -15,7 +15,6 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-lede">
 <p>As a young boy growing up in Dundee, I would often gaze wistfully into ponds, unaware that my destiny lay in amphibian-based productivity software.</p>
 <p class="fp-hand fp-lede-turn"><span class="fp-hl">None of this is true.</span> Here is what actually happened.</p>
-<svg class="fp-arr fp-lede-arr" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
 <!-- <p class="fp-paper fp-tear-b fp-smallprint"><span class="fp-tape fp-tape-yellow fp-tape-tl" aria-hidden="true"></span><b>Small print.</b> I built Three Frogs with Claude Code, which did a great deal of the typing. This notebook is about the design: the problems, the arguments and the changes of mind.</p>
 <svg class="fp-reeds fp-lede-reeds" aria-hidden="true"><use href="#fp-reeds"/></svg> -->
 </div>
@@ -92,14 +91,12 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 
 <section class="fp-s fp-s6">
 <div class="fp-band fp-band-compact">
-<div class="fp-nb-open">
-<div>
 <h2 class="fp-h"><span class="fp-num">4</span>Sketch first, code later</h2>
+<div class="fp-nb-open">
 <p>I've built apps before, but I was curious how working with Claude would change my design process. I asked him to produce whiteboard-style sketches so I could explore a few different ways of arranging my frogs before committing to an interface.</p>
 <div class="fp-nb-milestone">
 <p>When we moved on to writing code, Claude built an entire task engine. Impressive, but a little premature.</p>
 <div class="fp-receipt"><span class="fp-receipt-head">Milestone 1</span><span>✓ 52 tests passing</span><span>✗ 0 things to look at</span></div>
-</div>
 </div>
 </div>
 <h3>Nine buttons. For three frogs?!</h3>
@@ -126,10 +123,10 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-look-4.jpg"><img src="/assets/images/post_images/threefrogs-nb-look-4.jpg" width="560" height="420" loading="lazy" alt="Sketched Big Frog wearing a lily pad as a hat, noted: it hasn’t noticed."></a></figure>
 </div>
 <svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
-<figure class="fp-snap fp-tr fp-nb-real"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-paperwork.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-paperwork.jpg" width="420" height="360" loading="lazy" alt="The finished Big Frog in the app: wide eyes, a flat straight mouth, holding three sheets of paper."></a><figcaption>The one that got the job</figcaption></figure>
+<figure class="fp-snap fp-tr fp-nb-real"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><div class="fp-real-stage" role="img" aria-label="The finished Big Frog, sitting on a lily pad with wide eyes and a flat straight mouth."><img src="/three-frogs/assets/frogs/pad.svg" alt=""><img src="/three-frogs/assets/frogs/big.svg" alt=""></div><figcaption>The one that got the job</figcaption></figure>
 </div>
-<aside class="fp-paper fp-quest-in">
-<span class="fp-tape fp-tape-blue fp-tape-tc" aria-hidden="true"></span>
+<div class="fp-nb-atoms">
+<aside class="fp-stick">
 <div>
 <h3>Side quest: the two-headed frog</h3>
 <p>I'd briefly considered making the Big Frog grow another head if you added a second big task. Funny, but why would two unrelated tasks share a body?</p>
@@ -137,22 +134,25 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </div>
 <img class="fp-doodle" src="/assets/images/post_images/threefrogs-doodle-two-heads.jpg" width="764" height="412" loading="lazy" alt="Crayon drawing of one wide frog with two heads, four eyes and two flat, unimpressed mouths.">
 </aside>
-<div class="fp-nb-atoms">
+<div class="fp-atoms-copy">
 <h3>From atoms to amphibians</h3>
 <p>Once I had a functional app, I spent much of my time fiddling with how it looked and felt. I used to teach Atomic Design, so I'd built a little developer gallery where I could experiment with the individual components before seeing them together on my phone.</p>
-<div class="fp-cast-pair">
-<figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef.jpg" width="420" height="360" loading="lazy" alt="Frog on a lily pad wearing a chef’s hat and holding a wooden spoon."></a><figcaption>Cooking dinner</figcaption></figure>
-<svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
-<figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg"><img src="/assets/images/post_images/threefrogs-shot-frog-chef-dive.jpg" width="420" height="360" loading="lazy" alt="A chef’s hat and two eyes sinking into rings on the night pond."></a><figcaption>Dinner: done</figcaption></figure>
-</div>
 <p>By this point I was having remarkably serious conversations about whether a frog should be able to wear a Christmas hat and carry a shopping bag at the same time. Of course he should.</p>
-<figure class="fp-snap fp-tr fp-cast-star"><span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg"><img src="/assets/images/post_images/threefrogs-nb-frog-christmas.jpg" width="315" height="270" loading="lazy" alt="A deadpan Big Frog wearing a Santa hat and holding a bag of shopping."></a><figcaption>Christmas presents</figcaption></figure>
 </div>
-<div class="fp-nb-eyes">
-<p class="fp-quote">Those are eyeballs.</p>
-<figure class="fp-snap fp-tl"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-before.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-before.jpg" width="470" height="256" loading="lazy" alt="A lily pad holding three large white eyes with black pupils, one replaced by a tick, labelled Car Insurance, 1 of 3."></a><figcaption>30 November. Eyeballs.</figcaption></figure>
+<div class="fp-cast">
+<div class="fp-pond-wave" aria-hidden="true"></div>
+<figure class="fp-cast-frog fp-cast-chef"><div class="fp-cast-art"><img class="fp-cast-pad" src="/three-frogs/assets/frogs/pad.svg" alt=""><img class="fp-cast-body" src="/three-frogs/assets/frogs/cook.svg" alt="Frog on a lily pad wearing a chef’s hat and holding a wooden spoon."></div><figcaption>Cooking dinner</figcaption></figure>
 <svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
-<figure class="fp-snap fp-tr"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-after.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-after.jpg" width="470" height="256" loading="lazy" alt="The same lily pad holding three pale green, see-through eggs with small dark centres, labelled Car Insurance, 0 of 3."></a><figcaption>3 December. Frogspawn.</figcaption></figure>
+<figure class="fp-cast-frog fp-cast-done"><div class="fp-cast-art"><img class="fp-cast-under" src="/three-frogs/assets/frogs/cook.svg" alt=""><img class="fp-cast-ring" src="/three-frogs/assets/frogs/ripple.svg" alt=""><img class="fp-cast-body" src="/three-frogs/assets/frogs/cook.svg" alt="A chef’s hat and two eyes sinking into rings on the pond."></div><figcaption>Dinner: done</figcaption></figure>
+<figure class="fp-cast-frog fp-cast-xmas"><div class="fp-cast-art"><img class="fp-cast-body" src="/assets/images/post_images/threefrogs-nb-frog-christmas-cutout.png" alt="A deadpan Big Frog wearing a Santa hat and holding a bag of shopping."></div><figcaption>Christmas presents</figcaption></figure>
+</div>
+<div class="fp-paper fp-tear-b fp-lined fp-nb-eyes">
+<span class="fp-tape fp-tape-yellow fp-tape-tc" aria-hidden="true"></span>
+<p class="fp-quote">Those are eyeballs.</p>
+<figure class="fp-spawn"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-before.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-before.jpg" width="470" height="256" loading="lazy" alt="A lily pad holding three large white eyes with black pupils, one replaced by a tick, labelled Car Insurance, 1 of 3."></a><figcaption>30 November. Eyeballs.</figcaption></figure>
+<svg class="fp-arr fp-go" aria-hidden="true"><use href="#fp-arr-flat"/></svg>
+<figure class="fp-spawn"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-nb-spawn-after.jpg"><img src="/assets/images/post_images/threefrogs-nb-spawn-after.jpg" width="470" height="256" loading="lazy" alt="The same lily pad holding three pale green, see-through eggs with small dark centres, labelled Car Insurance, 0 of 3."></a><figcaption>3 December. Frogspawn.</figcaption></figure>
+</div>
 </div>
 </div>
 </section>
@@ -190,10 +190,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 
 <section class="fp-s fp-nbs">
 <h2 class="fp-h"><span class="fp-num">6</span>A frog is just a task, Claude</h2>
-<div class="fp-models-intro">
 <p class="fp-measure">The frogs had made their way into the database design too. Claude's model was rather froggy, so I asked ChatGPT for a second opinion. Somehow, that was even froggier.</p>
-<p class="fp-model-key"><img src="/assets/images/post_images/threefrogs-model-key.svg" width="360" height="82" loading="lazy" alt="Key to the line ends: two bars mean exactly one; a ring and bar mean zero or one; a foot and bar mean one or many; a ring and foot mean zero or many."></p>
-</div>
 <div class="fp-models">
 <figure class="fp-paper fp-model fp-model-no"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-model-claude.svg"><img src="/assets/images/post_images/threefrogs-model-claude.svg" width="380" height="440" loading="lazy" alt="Claude’s model. A user owns many frogs and many big_frogs. A big_frog, with arrived_at and vanquished_on, has one or more heads in frog; a frog has at most one big_frog. A frog has pad, swam_away_at, big_frog_id and clutch_id, can have many deferrals (counts_toward_growth), and can be split into at most one clutch (head_frog_id), which holds one or more frogspawn."></a><span class="fp-stamp fp-stamp-no">Rejected</span><figcaption>1. Claude’s model, third draft</figcaption></figure>
 <figure class="fp-paper fp-model fp-model-no"><a class="fp-zoom" href="/assets/images/post_images/threefrogs-model-gpt.svg"><img src="/assets/images/post_images/threefrogs-model-gpt.svg" width="396" height="536" loading="lazy" alt="ChatGPT’s model. A FROG table, with name and style_id, has many FROG_PLACEMENT rows (slot, frog_day), many FROG_DEFERRAL rows (qualifies_for_growth), many FROG_SUBDIVISION rows as parent and as child (parent_frog_id, child_frog_id), and many FROG_RESOLUTION rows (resolved_at), plus reference tables including frog_style."></a><span class="fp-stamp fp-stamp-no">Rejected</span><figcaption>2. ChatGPT’s proposed fix</figcaption></figure>
@@ -279,7 +276,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </section>
 
 <section class="fp-finale">
-<div aria-hidden="true" class="fp-finale-frogs"><img alt="" src="/three-frogs/assets/frogs/plain.svg"/><img alt="" src="/three-frogs/assets/frogs/big.svg"/><img alt="" src="/three-frogs/assets/frogs/plain.svg"/></div>
+<div aria-hidden="true" class="fp-finale-frogs"><img alt="" src="/three-frogs/assets/frogs/write.svg"/><img alt="" src="/three-frogs/assets/frogs/big.svg"/><img alt="" src="/three-frogs/assets/frogs/bonus.svg"/></div>
 <div class="fp-paper fp-tear-t fp-tear-b fp-finale-sheet">
 <span aria-hidden="true" class="fp-tape fp-tape-blue fp-tape-tc"></span>
 <h2 class="fp-h fp-h-hand">Thirteen days later</h2>

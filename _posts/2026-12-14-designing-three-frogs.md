@@ -1,6 +1,6 @@
 ---
 title: "Behind the Frogs: how to build a frog in 13 days"
-date: "2026-12-11"
+date: "2026-12-14"
 layout: post
 article_class: frog-post
 header_art: frog-hero.html
@@ -270,13 +270,15 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-paper fp-tear-t fp-tear-b fp-finale-sheet">
 <span aria-hidden="true" class="fp-tape fp-tape-blue fp-tape-tc"></span>
 <h2 class="fp-h fp-h-hand">Thirteen days later</h2>
-<p>Three Frogs is now in closed testing. I've thoroughly enjoyed building it, arguing with Claude and having some remarkably serious conversations about very silly things.</p>
+<p>That's how long it took to get from ten pages of frog ideas to closed testing. Testing isn't finished and I'm still fiddling, which is why a couple of the screenshots are newer.</p>
+
+<p>I've thoroughly enjoyed building it, arguing with Claude and taking very silly things very seriously.</p>
 
 <p>Developing with AI feels a lot like sketching. I've been able to explore hundreds of little ideas, change my mind and try again. ChatGPT has been my junior creative strategist and Claude my rather patient senior programmer.</p>
 
-<p>Is your brain a little too froggy with tasks?</p>
+<p>Is your brain a little too froggy with tasks? Three Frogs is coming soon to Google Play, for Android. Until then, there's a small pond you can play with.</p>
 
-<p class="fp-cta"><a class="fp-button" href="/three-frogs/">Try Three Frogs</a></p>
+<p class="fp-cta"><a class="fp-button" href="/three-frogs/">Visit the pond</a></p>
 <details class="fp-reading">
 <summary>Further reading</summary>
 <ul>

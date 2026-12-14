@@ -1123,16 +1123,19 @@ PROJECT PAGES
 .project-body .bar-chart figcaption { margin: 0 0 .8em; font-size: 1rem; }
 .project-body .media-credit { margin-top: 2em; font-size: .85rem; color: #555; }
 
-/* An app's explainer and website card beside a phone recording; stacked on phones. */
+/* An app's explainer and link cards beside a phone recording; stacked on phones. */
 .app-intro { display: grid; grid-template-columns: 1fr 270px; grid-template-rows: auto 1fr; gap: 1.4em 2.5em; }
 .app-intro-video { grid-column: 2; grid-row: 1 / span 2; }
-.app-intro .app-card { max-width: 420px; margin-top: 1.6em; }
+.app-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin-top: 1.6em; }
 .app-intro .app-card .service-art { aspect-ratio: 720 / 352; }
 .app-intro .app-card .service-art img { margin: 0; border-radius: 0; }
 .app-card .work-card-foot { width: 100%; }
 .app-card-title { margin-bottom: .4rem; font-family: Kreon, serif; font-size: 1.15rem; line-height: 1.25; color: #4A4A4A; }
 @media only screen and (max-width: 700px) {
   .app-intro { display: block; }
-  .app-intro .app-card { max-width: none; margin-bottom: 1.8em; }
+  .app-cards { margin-bottom: 1.8em; }
   .app-intro-video video { max-width: 270px; width: 100%; }
+}
+@media only screen and (max-width: 480px) {
+  .app-cards { grid-template-columns: 1fr; }
 }

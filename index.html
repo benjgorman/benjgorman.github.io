@@ -7,18 +7,18 @@ description: "Dr Benjamin Gorman is a technology researcher and Principal Academ
 person_schema: true
 # The three project cards, in order. Listed here so a card can point at any page.
 projects:
+  - title: "Three Frogs"
+    url: "/projects/three-frogs"
+    image: "/assets/images/thumbs/feature-graphic.webp"
+    text: "A to-do app with a limit: pick three tasks a day, and then you’ve done enough."
   - title: "XR Subtitle Suite"
     url: "/projects/xr-subtitle-suite"
     image: "/assets/images/thumbs/xr-network-thumb.webp"
     text: "Turning subtitle data into tools for virtual production."
-  - title: "Chatbots with Character"
-    url: "/projects/chatbots-with-character"
-    image: "/assets/images/thumbs/chatbots-with-character.webp"
-    text: "Playful conversational experiences built to inspire creativity in software engineering."
-  - title: "Three Frogs"
-    url: "/projects/three-frogs"
-    image: "/assets/images/thumbs/feature-graphic.webp"
-    text: "A playful task app built with AI-assisted development."
+  - title: "Foul Play: Mystery Calls"
+    url: "/projects/foul-play"
+    image: "/assets/images/thumbs/foul-play-thumb.webp"
+    text: "Just for fun: a murder mystery where AI-voiced suspects ring your phone."
 ---
 <article class="consult home">
 
@@ -52,6 +52,7 @@ projects:
     {% include work_card.html url=item.url title=item.title image=item.image text=item.text %}
   {% endfor %}
 </div>
+<p class="context-link">How do you build a frog in 13 days? <a href="{% post_url 2026-12-14-designing-three-frogs %}">Read Behind the Frogs <span aria-hidden="true">→</span></a></p>
 
 <section class="consult-contact" id="media">
   <svg class="consult-handshake" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4l3 .5L16 19V5L6 9.500zM7 15l1.500 5h2.500l-1-4.200M19 8l2-1.500M19.500 12H22M19 16l2 1.500"/></svg>

@@ -50,11 +50,16 @@ We planned to improve some prototypes we already had. We ended up with three sep
 <figcaption>A film scene, turned into a comic.</figcaption>
 </figure>
 
-**Segment Explorer** lets you make your own cut of a programme. If you only want one character’s scenes, you can have them.
+**Segment Explorer** lets you make your own cut of a programme. If you only want one character’s scenes, you can have them. Here’s that argument again with Thom’s lines cut out.
 
 <figure>
-<img src="/assets/images/project_images/xr-segment-explorer.webp" alt="Segment Explorer showing a film still above a timeline, with a choice of speakers below. Thom is selected and his parts of the film are lit up in pink." width="1440" height="1115" loading="lazy">
-<figcaption>Just the bits with Thom in, please.</figcaption>
+<img src="/assets/images/project_images/xr-segment-explorer.webp" alt="Segment Explorer showing the couple on the bridge above a timeline. Celia is selected, so her three lines are lit up in purple and Thom’s are dimmed." width="1440" height="1102" loading="lazy">
+<figcaption>Keeping Celia, in purple.</figcaption>
+</figure>
+
+<figure>
+<video src="/assets/images/project_images/xr-segment-cut.mp4" poster="/assets/images/project_images/xr-segment-cut-poster.jpg" width="1280" height="684" playsinline controls preload="none" aria-label="The bridge argument with only Celia’s lines left in: “You’re a jerk, Thom.” “Why don’t you just admit that you’re freaked out by my robot hand?” “Whatever, Thom. We’re done.”"></video>
+<figcaption>Eight seconds, and not a word from Thom.</figcaption>
 </figure>
 
 **Emotive Subtitles** is the experimental one. What if subtitles felt the story, not just told it? A frightened line can pulse like a heartbeat.

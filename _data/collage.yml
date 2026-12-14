@@ -1,7 +1,7 @@
 # The "pile of work" beside the consultancy headline. Later items sit on top.
 # x, y: position as a % of the banner. w: width as a %. r: tilt in degrees.
-- { image: mm-video, style: phone, x: 8, y: 3, w: 26, r: -8, url: "/projects/mirrormirror", alt: "MirrorMirror, a speechreading practice app, showing a video of a speaker" }
-- { image: xr, x: 33, y: 1, w: 48, r: -2, url: "/projects/xr-subtitle-suite", alt: "XR Subtitle Suite turning video and subtitles into comic-style pages" }
-- { image: frogs, x: 5, y: 57, w: 33, r: -6, url: "/three-frogs/", alt: "Three Frogs, a to-do app" }
-- { image: chatbot, x: 39, y: 47, w: 29, r: 3, url: "/projects/chatbots-with-character", alt: "Chatbots with Character: the Scottish Pal web app" }
-- { image: emoji, x: 68, y: 24, w: 30, r: 6, url: "/projects/emoji-accessibility", alt: "Tweets full of emoji, from research on screen reader users" }
+- { image: glasses, x: 5, y: 2, w: 27, r: -7, url: "/projects/visaural", alt: "VisAural, a prototype pair of glasses with microphones and lights that show where sound is coming from" }
+- { image: subtitles, x: 31, y: 0, w: 40, r: -2, url: "/projects/adaptive-subtitles", alt: "Adaptive Subtitles, a phone app that controls the subtitles on the TV behind it" }
+- { image: speaking, x: 70, y: 9, w: 27, r: 6, url: "/talks", alt: "Ben giving a talk, holding a microphone" }
+- { image: big-frog, x: 4, y: 55, w: 45, r: -5, url: "/notebook/designing-three-frogs/", alt: "An illustration from designing Three Frogs: an enormous frog squashing a tiny lily pad, with the note “Same pad. Bigger frog.”" }
+- { image: chatbot, x: 51, y: 47, w: 28, r: 3, url: "/projects/chatbots-with-character", alt: "Chatbots with Character: the Scottish Pal web app" }

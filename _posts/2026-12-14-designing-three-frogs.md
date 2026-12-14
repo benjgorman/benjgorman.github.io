@@ -40,7 +40,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <span class="fp-poster-title">PhD<br>submission</span>
 <img src="/three-frogs/assets/frogs/big.svg" alt="" width="150" height="113">
 </div>
-<div class="fp-paper fp-postit"><div class="fp-postit-in"><s>Write 200 words. Any 200.</s><s>Read the supervisor comments.</s><span>Fix reference 47.</span></div></div>
+<div class="fp-paper fp-postit"><div class="fp-postit-in"><s>Recruit 15 participants.</s><s>Write up the data analysis.</s><span>Explain why the results aren't significant.</span></div></div>
 </div>
 <p>I still share this approach with my students. You don't need to finish everything today. You just need to make some progress.</p>
 </section>

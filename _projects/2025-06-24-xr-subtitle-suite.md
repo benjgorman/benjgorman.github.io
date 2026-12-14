@@ -47,7 +47,7 @@ We planned to improve some prototypes we already had. We ended up with three sep
 
 <figure>
 <img src="/assets/images/project_images/xr-printed-media.webp" alt="A four-panel comic of a couple arguing on a bridge. She points a robot hand at him and asks why he won’t admit he’s freaked out by it. “I’m not freaked out by- it’s...” “...alright! Fine!” “I’m freaked out! I have nightmares that I’m being chased...”" width="1440" height="981" loading="lazy">
-<figcaption>A film scene, turned into a comic.</figcaption>
+<figcaption>Thom and Celia’s argument, turned into a comic.</figcaption>
 </figure>
 
 **Segment Explorer** lets you make your own cut of a programme. If you only want one character’s scenes, you can have them. Here’s that argument again with Thom’s lines cut out.
@@ -66,7 +66,7 @@ We planned to improve some prototypes we already had. We ended up with three sep
 
 <figure>
 <video src="/assets/images/project_images/xr-emotive-subtitles.mp4" poster="/assets/images/project_images/xr-emotive-subtitles-poster.jpg" width="1280" height="684" playsinline controls preload="none" aria-label="The same couple arguing on the bridge, with subtitles that move. Angry lines shake in orange, happy ones bob in yellow, frightened ones pulse in purple, and “We’re done.” sinks and fades away in blue."></video>
-<figcaption>The same argument, with feeling.</figcaption>
+<figcaption>The same argument, with feeling. Here the colours are emotions, not people.</figcaption>
 </figure>
 
 <p class="media-credit">The film in these three examples is Tears of Steel, (CC) Blender Foundation | <a href="https://mango.blender.org">mango.blender.org</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. We’ve edited it to show what our tools can do.</p>

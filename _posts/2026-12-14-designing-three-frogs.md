@@ -5,6 +5,11 @@ layout: post
 article_class: frog-post
 header_art: frog-hero.html
 script: /assets/js/frog-moves.js
+image:
+  path: /assets/images/post_images/threefrogs-share.png
+  width: 1200
+  height: 627
+  alt: "An enormous, unimpressed frog squashing a tiny lily pad while two small frogs look on. A red note reads: Same pad. Bigger frog."
 doodles: true
 standfirst: "A peek at the development of my slightly froggy to-do app and why some of the design decisions weren't quite as simple as I thought they'd be."
 categories: notebook
@@ -56,7 +61,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-text">
 <h2 class="fp-h"><span class="fp-num">2</span>Thanks, Mel!</h2>
 <p>When I became Deputy Head of Department, my colleague Mel had a little frog sticker on her computer. We got chatting about ‘eating the big frog first’ – tackling your biggest task before the others.</p>
-<p>I'd heard of the concept before, but I'd never thought of my tasks as frogs.</p>
+<p>I'd heard of the concept before (Brian Tracy wrote a whole book about it), but I'd never thought of my tasks as frogs.</p>
 <p>My head has been fairly froggy ever since.</p>
 </div>
 </section>
@@ -92,7 +97,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-nb-open">
 <p>I've built apps before, but I was curious how working with Claude would change my design process. I asked him to produce whiteboard-style sketches so I could explore a few different ways of arranging my frogs before committing to an interface.</p>
 <div class="fp-nb-milestone">
-<p>When we moved on to writing code, Claude built an entire task engine. Impressive, but a little premature.</p>
+<p>When we moved on to writing code, Claude did a great deal of the typing. He started by building an entire task engine. Impressive, but a little premature.</p>
 <div class="fp-receipt"><span class="fp-receipt-head">Milestone 1</span><span>✓ 52 tests passing</span><span>✗ 0 things to look at</span></div>
 </div>
 </div>
@@ -293,7 +298,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-paper fp-tear-t fp-tear-b fp-finale-sheet">
 <span aria-hidden="true" class="fp-tape fp-tape-blue fp-tape-tc"></span>
 <h2 class="fp-h fp-h-hand">Thirteen days later</h2>
-<p>Thirteen days after writing down those first ideas, I had Three Frogs in closed testing. I've thoroughly enjoyed building it. It's been a lovely excuse to explore some slightly ridiculous ideas, experiment with new ways of developing software and build something I genuinely enjoy using.</p>
+<p>I wrote down those first ideas on 27th November. By 10th December, Three Frogs was in closed testing. I've thoroughly enjoyed building it. It's been a lovely excuse to explore some slightly ridiculous ideas, experiment with new ways of developing software and build something I genuinely enjoy using.</p>
 
 <p>It turns out that making productivity software doesn't have to be quite so serious.</p>
 
@@ -314,6 +319,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <li>Buxton, B. (2007). <i>Sketching User Experiences</i>. Morgan Kaufmann.</li>
 <li>Nielsen, J. (2006). <a href="https://www.nngroup.com/articles/progressive-disclosure/">Progressive Disclosure</a>.</li>
 <li>Norman, D. A. (2013). <i>The Design of Everyday Things</i>, revised edition. Basic Books.</li>
+<li>Tracy, B. (2001). <i>Eat That Frog!</i> Berrett-Koehler.</li>
 </ul>
 </details>
 </div>

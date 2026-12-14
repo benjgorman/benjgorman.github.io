@@ -25,8 +25,9 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <section class="fp-s fp-s1">
 <div class="fp-text">
 <h2 class="fp-h"><span class="fp-num">1</span>Coming soon</h2>
-<p>During my PhD, every time I would head to the cinema, every new Marvel trailer reminded me that my submission deadline was getting closer. The anxiety levels were high, but I told myself that every day a little progress took me closer towards submission.</p>
-<p>To make headway, I started writing three tasks on a Post-it each day. Once I finished all three, I would crumple the Post-it note and launch it into the bin. If I didn't finish all the tasks, it stayed on my desk. Unfortunately, it also stayed in my head.</p>
+<p>During my PhD, every new Marvel trailer at the cinema reminded me that my submission deadline was getting closer.</p>
+
+<p>To manage my anxiety, I'd write three tasks on a Post-it each day. Once I'd finished all three, it was launched into the bin. Otherwise, it stayed on my desk. Unfortunately, that unfinished Post-it also stayed in my head.</p>
 </div>
 <div class="fp-poster-wrap">
 <div class="fp-poster" aria-hidden="true">
@@ -36,7 +37,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </div>
 <div class="fp-paper fp-postit"><div class="fp-postit-in"><s>Write 200 words. Any 200.</s><s>Read the supervisor comments.</s><span>Fix reference 47.</span></div></div>
 </div>
-<p>Now, when final-year undergraduates ask me how to get started on their projects, I tell them about my three-things-a-day approach. You don't need to finish your dissertation today. You just need to make some progress.</p>
+<p>I still share this approach with my students. You don't need to finish everything today. You just need to make some progress.</p>
 </section>
 
 <section class="fp-s fp-s2">

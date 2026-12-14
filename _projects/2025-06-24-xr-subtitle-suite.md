@@ -45,9 +45,26 @@ We planned to improve some prototypes we already had. We ended up with three sep
 
 **PrintedMedia** turns video into something you can print. You could have an episode as a comic, a storyboard or a timeline. The picture at the top of this page came from it.
 
+<figure>
+<img src="/assets/images/project_images/xr-printed-media.webp" alt="A four-panel comic of a couple arguing on a bridge. She points a robot hand at him and asks why he won’t admit he’s freaked out by it. “I’m not freaked out by- it’s...” “...alright! Fine!” “I’m freaked out! I have nightmares that I’m being chased...”" width="1440" height="981" loading="lazy">
+<figcaption>A film scene, turned into a comic.</figcaption>
+</figure>
+
 **Segment Explorer** lets you make your own cut of a programme. If you only want one character’s scenes, you can have them.
 
+<figure>
+<img src="/assets/images/project_images/xr-segment-explorer.webp" alt="Segment Explorer showing a film still above a timeline, with a choice of speakers below. Thom is selected and his parts of the film are lit up in pink." width="1440" height="1115" loading="lazy">
+<figcaption>Just the bits with Thom in, please.</figcaption>
+</figure>
+
 **Emotive Subtitles** is the experimental one. What if subtitles felt the story, not just told it? A frightened line can pulse like a heartbeat.
+
+<figure>
+<img src="/assets/images/project_images/xr-emotive-subtitles.webp" alt="Two film stills with coloured subtitles. A man shouting “I love it! Come on, go!” in yellow, and a man with a robot hand against his face saying “I’m sorry.” in blue." width="1440" height="1784" loading="lazy">
+<figcaption>Yellow for happy, blue for sad.</figcaption>
+</figure>
+
+<p class="media-credit">The film in these three examples is Tears of Steel, (CC) Blender Foundation | <a href="https://mango.blender.org">mango.blender.org</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. We ran it through our tools.</p>
 
 ## What did people think?
 

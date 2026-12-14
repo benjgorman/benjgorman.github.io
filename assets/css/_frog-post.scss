@@ -585,7 +585,7 @@ html:has(.frog-post) { overflow-x: hidden; }
 
 /* little discoveries: today's screen in a phone, with notes pointing at it.
    The screen is 16rem x 34.64rem, so note and line positions line up in rem. */
-.fp-tour { position: relative; width: 100%; max-width: 49rem; min-height: 40rem; margin: .4rem auto 0; }
+.fp-tour { position: relative; width: 100%; max-width: 58rem; min-height: 40rem; margin: 1.6rem auto 0; }
 .frog-post figure.fp-tour-phone { width: 17rem; margin: 0 auto; }
 .fp-tour-screen { position: relative; border: .5rem solid #2c3442; border-radius: 1.9rem; background: #2c3442; box-shadow: 0 18px 28px -14px rgba(10, 30, 60, .6); }
 .frog-post .project-body .fp-tour-screen img { display: block; width: 100%; height: auto; margin: 0; border-radius: 1.4rem; }
@@ -606,13 +606,14 @@ html:has(.frog-post) { overflow-x: hidden; }
 .fp-l4 { top: 94.7%; width: unquote("calc(4rem + 30%)"); }
 .fp-l3::after, .fp-l4::after { left: -8px; border-right-color: var(--fp-red); }
 .frog-post .fp-tour .fp-pin-note { position: absolute; width: 12.5rem; }
+.frog-post .fp-tour .fp-t1, .frog-post .fp-tour .fp-t2 { width: 16.8rem; }
 .frog-post .project-body .fp-tour .fp-pin-note p { margin: 0; }
-.fp-t1 { left: 0; top: .4rem; }
-.fp-t2 { left: 0; top: 15.2rem; }
-.fp-t3 { right: 0; top: 0; }
-.fp-t4 { right: 0; top: 25rem; }
+.fp-t1 { right: unquote("calc(50% + 12.2rem)"); top: -1.2rem; }
+.fp-t2 { right: unquote("calc(50% + 12.2rem)"); top: 15.9rem; }
+.fp-t3 { left: unquote("calc(50% + 12rem)"); top: 0; }
+.fp-t4 { left: unquote("calc(50% + 12rem)"); top: 25rem; }
 .fp-tour .fp-tour-n { display: none; }
-@media only screen and (max-width: 900px) {
+@media only screen and (max-width: 1000px) {
   .fp-tour { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; min-height: 0; max-width: 34rem; }
   .frog-post figure.fp-tour-phone { grid-column: 1 / -1; width: unquote("min(17rem, 100%)"); justify-self: center; }
   .frog-post .fp-tour .fp-pin-note { position: relative; top: auto; left: auto; right: auto; width: auto; }

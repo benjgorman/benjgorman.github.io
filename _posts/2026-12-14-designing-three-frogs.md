@@ -64,8 +64,8 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <section class="fp-s fp-s3">
 <div class="fp-panel">
 <div class="fp-text">
-<h2 class="fp-h"><span class="fp-num">3</span>What if tasks could be visualised as lil froggos? <span class="fp-stage fp-stage-concept">Concept</span></h2>
-<p>Between my PhD, my task anxiety and Mel's frog sticker, I had a slightly silly idea. What if I could visualise my tasks as little frogs?</p>
+<h2 class="fp-h"><span class="fp-num">3</span>What if my tasks were frogs? <span class="fp-stage fp-stage-concept">Concept</span></h2>
+<p>Between my PhD, my task anxiety and Mel's frog sticker, I had a slightly silly idea.</p>
 <p>I wanted to build an app that helped people focus on a few tasks rather than manage hundreds of them. Every time I came up with a new feature, I had to consider whether it would make managing their tasks easier or just give them another thing to manage.</p>
 <p>By late evening on 27th November, I'd sketched out ten pages of ideas about frog-based productivity. Oops.</p>
 </div>
@@ -158,7 +158,9 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <h2 class="fp-h"><span class="fp-num">5</span>A froggy state of mind</h2>
 <div class="fp-nb-motion">
 <div>
-<p>I wanted people to understand what had happened to their task by watching what happened to their frog. Getting the frogs to behave like frogs was surprisingly difficult.</p>
+<p>I wanted people to understand what had happened to their task by watching what happened to their frog.</p>
+<p>Swimming away was the hardest. First, the rings around the frogs made them look like UFOs. Then the frog looked like it was being sucked down a plughole. Eventually I remembered they were frogs. They should just sink.</p>
+<p>Now he sinks, the water settles and an empty pad appears.</p>
 <p>Each move means something: right is tomorrow, left is letting it go, into the water is done, and under the surface is off to the Lake.</p>
 </div>
 <div class="fp-nb-play">
@@ -249,7 +251,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </figure>
 <div class="fp-pin-note fp-note-yellow fp-t1">
 <h4><b class="fp-tour-n" aria-hidden="true">1</b>Still employed at noon</h4>
-<p>‘Go enjoy your day!’ was lovely until I finished my frogs at lunchtime. ‘You’ve done enough’ works at any hour.</p>
+<p>My first message for finishing all three frogs was ‘You’ve done enough. Go enjoy your day!’ Lovely, until I finished mine by lunchtime on a workday. I couldn’t exactly go home. Now it just says ‘You’ve done enough’, which works at any hour.</p>
 </div>
 <div class="fp-pin-note fp-note-green fp-t2">
 <h4><b class="fp-tour-n" aria-hidden="true">2</b>Accidentally unproductive</h4>
@@ -271,15 +273,15 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-paper fp-tear-t fp-tear-b fp-finale-sheet">
 <span aria-hidden="true" class="fp-tape fp-tape-blue fp-tape-tc"></span>
 <h2 class="fp-h fp-h-hand">Thirteen days later</h2>
-<p>I've thoroughly enjoyed building Three Frogs. It's been a lovely excuse to explore some slightly ridiculous ideas, experiment with new ways of developing software and build something I genuinely enjoy using.</p>
+<p>Thirteen days after writing down those first ideas, I had Three Frogs in closed testing. I've thoroughly enjoyed building it. It's been a lovely excuse to explore some slightly ridiculous ideas, experiment with new ways of developing software and build something I genuinely enjoy using.</p>
 
 <p>It turns out that making productivity software doesn't have to be quite so serious.</p>
 
 <p><strong>Fancy making your task list a little froggier?</strong></p>
 
-<p>Three Frogs is coming soon to Android. Until then, you can play with the pond.</p>
+<p>Three Frogs is coming soon to Android. Until then, there's a pond to play with.</p>
 
-<p class="fp-cta"><a class="fp-button" href="/three-frogs/">Try Three Frogs</a></p>
+<p class="fp-cta"><a class="fp-button" href="/three-frogs/">Play with the pond</a></p>
 
 <p><strong>Imagine what I could do with something other than frogs.</strong></p>
 

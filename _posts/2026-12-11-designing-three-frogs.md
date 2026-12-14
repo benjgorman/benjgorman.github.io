@@ -12,12 +12,8 @@ published: true
 excerpt: "A peek at the development of my slightly froggy to-do app and why some of the design decisions weren't quite as simple as I thought they'd be."
 ---
 
-<div class="fp-lede">
-<p>As a young boy growing up in Dundee, I would often gaze wistfully into ponds, unaware that my destiny lay in amphibian-based productivity software.</p>
-<p class="fp-hand fp-lede-turn"><span class="fp-hl">None of this is true.</span> Here is what actually happened.</p>
 <!-- <p class="fp-paper fp-tear-b fp-smallprint"><span class="fp-tape fp-tape-yellow fp-tape-tl" aria-hidden="true"></span><b>Small print.</b> I built Three Frogs with Claude Code, which did a great deal of the typing. This notebook is about the design: the problems, the arguments and the changes of mind.</p>
 <svg class="fp-reeds fp-lede-reeds" aria-hidden="true"><use href="#fp-reeds"/></svg> -->
-</div>
 
 <!-- <div class="fp-map" role="list">
 <p class="fp-map-lead fp-hand">Three different jobs, easy to blur together:</p>
@@ -162,12 +158,6 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-nb-motion">
 <div>
 <p>I wanted people to understand what had happened to their task by watching what happened to their frog. Getting the frogs to behave like frogs was surprisingly difficult.</p>
-<p class="fp-hand fp-nb-label">Some of my feedback to Claude:</p>
-<ul class="fp-feedback">
-<li class="fp-fb1">“Their rings make em look like ufos.”</li>
-<li class="fp-fb2">“The frog basically looks like it gets sucked down a plughole.”</li>
-<li class="fp-fb3">“Actually they are frogs, they should just sink into their rings.”</li>
-</ul>
 <p>Each move means something: right is tomorrow, left is letting it go, into the water is done, and under the surface is off to the Lake.</p>
 </div>
 <div class="fp-nb-play">

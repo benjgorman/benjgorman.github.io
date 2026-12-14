@@ -55,12 +55,12 @@ html:has(.frog-post) { overflow-x: hidden; }
 .fp-num { flex: none; display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border: 2.5px solid var(--fp-blue); border-radius: 52% 48% 55% 45%; background: #fff; color: var(--fp-blue); font: 700 1.05rem/1 $font-family-sans-serif; }
 .fp-subhead { margin: -.4em 0 .8em !important; font-size: 1.2rem; }
 .fp-s { position: relative; display: grid; gap: 1.5rem unquote("clamp(1.5rem, 4vw, 4rem)"); margin: 0 0 unquote("clamp(3.5rem, 8vw, 6.5rem)"); }
-.fp-s > *, .fp-lede > * { min-width: 0; }
+.fp-s > * { min-width: 0; }
 .fp-s figure { margin: 0; }
 .fp-s img, .fp-hero-art img { display: block; max-width: 100%; height: auto; }
 
 /* ---------- hero ---------- */
-.frog-post .project-header { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); grid-template-areas: "kick art" "title art" "stand art" "meta art"; column-gap: unquote("clamp(1rem, 4vw, 4rem)"); align-content: center; padding: .5rem 0 3rem; }
+.frog-post .project-header { display: grid; grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr); grid-template-areas: "kick art" "title art" "stand art" "meta art"; column-gap: unquote("clamp(1rem, 4vw, 4rem)"); align-content: center; padding: .5rem 0 5.5rem; }
 .frog-post .project-kicker { grid-area: kick; justify-self: start; align-self: end; margin: 0 0 1rem; padding: .3em 1em; border-radius: 8px; background: #cfe2fa; font: 700 .95rem $font-family-sans-serif; color: var(--fp-blue); }
 .frog-post .project-kicker a { color: inherit; }
 .frog-post .project-title { grid-area: title; margin: 0 0 .5em; font-size: unquote("clamp(2.15rem, 4.3vw, 3.45rem)"); line-height: 1.16; letter-spacing: -.01em; color: #25314a; }
@@ -79,14 +79,9 @@ html:has(.frog-post) { overflow-x: hidden; }
 .fp-hero-burst { position: absolute; z-index: 1; left: 54%; top: 4%; width: 10%; aspect-ratio: 1; color: #f0b400; rotate: -8deg; }
 .fp-hero-reeds { position: absolute; z-index: 1; right: -1%; bottom: 0; width: 11%; aspect-ratio: 80 / 110; color: #6aa0d6; }
 
-/* ---------- lede + map ---------- */
-.fp-lede { position: relative; display: grid; justify-items: center; gap: .9rem; max-width: 44rem; margin: 0 auto 3.6rem; text-align: center; text-wrap: balance; font-size: 1.15rem; }
-.fp-lede-text { grid-column: 1; margin: 0 !important; padding: .2em 0 .2em 1.3rem; border-left: 4px solid var(--fp-blue); font-size: unquote("clamp(1.15rem, 2vw, 1.4rem)"); line-height: 1.5; font-style: italic; color: #2b374d; }
-.frog-post .project-body .fp-lede p { margin: 0; }
-.frog-post .project-body .fp-lede-turn { font-size: unquote("clamp(1.4rem, 5vw, 1.75rem)"); line-height: 1.3; rotate: -1.2deg; }
+/* ---------- map ---------- */
 .fp-smallprint { grid-column: 2; grid-row: 1 / span 2; margin: 0 !important; padding: 1.2rem 1.3rem 1.4rem; rotate: 1.8deg; font-family: var(--fp-hand); font-weight: 700; font-size: .98rem; line-height: 1.4; color: var(--fp-pencil); }
 .fp-smallprint b { color: var(--fp-red); }
-.fp-lede-reeds { position: absolute; right: -2.2rem; bottom: -1.6rem; width: 3.6rem; height: 5rem; color: #6aa0d6; }
 .fp-map { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 1.4rem; margin: 0 0 unquote("clamp(3.5rem, 7vw, 5.5rem)"); }
 .fp-map-lead { grid-column: 1 / -1; margin: 0 !important; font-size: 1.25rem; }
 .fp-map-step { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; padding: 1.05rem 1.15rem 1.15rem; border: 2px dashed #8eb6e6; border-radius: 16px 16px 16px 4px; background: rgba(255, 255, 255, .55); font-size: .95rem; line-height: 1.45; }
@@ -226,10 +221,6 @@ html:has(.frog-post) { overflow-x: hidden; }
 
 /* ---------- 7 motion ---------- */
 .fp-s7 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
-.fp-feedback { display: grid; gap: .8rem; margin: 1rem 0 1.4rem !important; padding: 0; list-style: none; }
-.fp-feedback li { position: relative; width: 92%; padding: .8rem 1.1rem; background: var(--fp-paper); box-shadow: 0 8px 12px -8px rgba(20, 40, 80, .45); font-family: var(--fp-hand); font-weight: 700; font-size: 1.02rem; line-height: 1.35; color: #3b3b3b; }
-.fp-feedback li::before { content: ""; position: absolute; top: -.5rem; left: 50%; width: 3rem; height: 1rem; margin-left: -1.5rem; background: rgba(255, 226, 122, .8); rotate: -3deg; }
-.fp-fb1 { rotate: -1.4deg; } .fp-fb2 { rotate: 1deg; margin-left: 8%; } .fp-fb3 { rotate: -.6deg; }
 .fp-moves { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); grid-template-areas: ". t ." "l c r" ". d ."; align-items: center; justify-items: center; gap: .6rem; min-height: 26rem; }
 .fp-mv { margin: 0 !important; text-align: center; font-size: 1.1rem; line-height: 1.25; }
 .fp-mv b { font-size: 1.35rem; color: #25314a; }
@@ -308,7 +299,7 @@ html:has(.frog-post) { overflow-x: hidden; }
 
 /* ---------- tablet / mobile ---------- */
 @media only screen and (max-width: 900px) {
-  .frog-post .project-header { grid-template-columns: 1fr; grid-template-areas: "kick" "title" "stand" "meta" "art"; padding-bottom: 2rem; }
+  .frog-post .project-header { grid-template-columns: 1fr; grid-template-areas: "kick" "title" "stand" "meta" "art"; padding-bottom: 3.5rem; }
   .fp-hero-art { margin-top: 2rem; width: unquote("min(30rem, 100%)"); justify-self: center; }
   .fp-smallprint { grid-column: 1; grid-row: auto; margin: 1rem .5rem 0 !important; }
   .fp-map { grid-template-columns: 1fr; }
@@ -554,9 +545,11 @@ html:has(.frog-post) { overflow-x: hidden; }
 .fp-receipt .fp-receipt-head { color: var(--fp-pencil); border-bottom: 1px dashed #b9b2a0; padding-bottom: .2rem; margin-bottom: .2rem; text-align: center; }
 
 
-.fp-nb-motion { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2rem; align-items: center; }
-.fp-nb-motion .fp-feedback { margin: .4rem 0 1.2rem !important; }
-.frog-post .project-body .fp-nb-label { margin: 0; }
+.fp-nb-motion { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 2rem; align-items: start; }
+// the demo rises level with the heading, so the text can sit straight under it
+@media only screen and (min-width: 901px) {
+  .fp-nb-play { margin-top: -3.6rem; }
+}
 .frog-post .project-body .fp-nb-go { visibility: hidden; margin-bottom: .4rem; }
 .frog-post .project-body .fp-nb-go.is-on { visibility: visible; }
 

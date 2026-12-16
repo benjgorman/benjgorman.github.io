@@ -6,6 +6,13 @@ title: "Beyond the Output: Designing AI for Learning"
 standfirst: "Page 2 of 2: what students told us, and what the assistant could change."
 description: "Dr Ben Gorman on student perceptions of AI in software engineering and a concept for learning-aware AI assistance."
 script: /assets/js/learning-demo.js
+image:
+  path: /assets/images/talks/slides/beyond-the-output/02.jpg
+  width: 1600
+  height: 900
+  alt: "Higher Education doesn’t have an AI problem. It has an output-generation problem."
+twitter:
+  card: summary_large_image
 ---
 
 ## What are our students telling us?

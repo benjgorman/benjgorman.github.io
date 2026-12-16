@@ -14,7 +14,14 @@ That inference was never safe. Producing something impressive has never guarante
 
 ## Changing what we assess
 
-If the final output can’t carry the whole judgement, we need to look at more than the output. Two examples from where I teach:
+If the final output can’t carry the whole judgement, we need to look at more than the output. I think of this as two lanes:
+
+- **Secure assessments**, such as exams and vivas, where students demonstrate their understanding independently, without AI.
+- **Open assessments**, where AI use is permitted, but we fundamentally rethink what we award marks for.
+
+Simply permitting AI in coursework is not assessment redesign. In the open lane, more of the marks need to go to understanding, decision-making, critical evaluation and justification, rather than just the quality of the final output.
+
+Two examples from where I teach:
 
 - **Across the School:** half of the assessment for the final-year dissertation is now a presentation or viva-style evaluation.
 - **In my Software Engineering unit:** students demonstrate their architecture, implementation decisions, user experience and engineering judgement, and we assess those as a whole.
@@ -68,6 +75,12 @@ Two things matter to me in this design. The support lives in the everyday conver
 Some will, some of the time. Students will always find shortcuts. But games have always had cheats, and players still choose the challenge.
 
 That leaves me with the question I care most about: **can we design AI experiences that make developing understanding more rewarding than simply producing the answer?**
+
+## The slides
+
+{% include slide_viewer.html deck="beyond-the-output" %}
+
+<p class="slides-note">Use the buttons, swipe, or select the slides and use the arrow keys. For a copy of the slides, {% include email.html label="email me" %}.</p>
 
 ---
 

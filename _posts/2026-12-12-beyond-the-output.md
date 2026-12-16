@@ -17,12 +17,12 @@ We have been rewarding outputs for decades: essays, reports, code, videos, disse
 
 That inference was never safe. Producing something impressive has never guaranteed understanding. Generative AI makes the gap much harder to ignore, because an impressive output is now easy to come by.
 
-If the final output can’t carry the whole judgement, we need to look at more than the output. I think of this as two lanes:
+If the final output can’t carry the whole judgement, we need to look at more than the output. I’m a proponent of the two-lane approach to assessment, as outlined by [Bridgeman and Liu (2024)](https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/) at the University of Sydney:
 
 - **Secure assessments**, such as exams and vivas, where students demonstrate their understanding independently, without AI.
-- **Open assessments**, where AI use is permitted, but we fundamentally rethink what we award marks for.
+- **Open assessments**, where AI use is permitted.
 
-Simply permitting AI in coursework is not assessment redesign. In the open lane, more of the marks need to go to understanding, decision-making, critical evaluation and justification, rather than just the quality of the final output.
+However, simply permitting AI in open assessments isn’t enough. We also need to fundamentally rethink what we award marks for, placing more value on understanding, decision-making, critical evaluation and justification, rather than just the quality of the final output.
 
 Two examples from where I teach:
 

@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Three Frogs: a reasonable amount of productivity</title>
-<meta name="description" content="Pick three frogs (tasks) each day. Finish them and enjoy your day.">
+<meta name="description" content="Pick three frogs (tasks) each day. Finish them, and you’ve done enough.">
 <meta property="og:title" content="Three Frogs">
-<meta property="og:description" content="Pick three frogs (tasks) each day. Finish them and enjoy your day.">
+<meta property="og:description" content="Pick three frogs (tasks) each day. Finish them, and you’ve done enough.">
 <meta property="og:image" content="https://benjgorman.com/three-frogs/assets/feature-graphic.png">
 <meta property="og:url" content="https://benjgorman.com/three-frogs/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/three-frogs/assets/favicon.png">
+<script>document.documentElement.classList.add('js');</script>
 <style>
   @font-face { font-family: Nunito; font-weight: 400; src: url(/three-frogs/assets/Nunito_400Regular.ttf) format("truetype"); font-display: swap; }
   @font-face { font-family: Nunito; font-weight: 400; font-style: italic; src: url(/three-frogs/assets/Nunito_400Regular_Italic.ttf) format("truetype"); font-display: swap; }
@@ -22,43 +23,100 @@
   body { margin: 0; font-family: Nunito, system-ui, sans-serif; font-size: 1.125rem; line-height: 1.55; color: var(--ink); background: var(--cream); }
   h1, h2 { font-weight: 800; line-height: 1.05; margin: 0 0 1rem; text-wrap: balance; }
   h1 { font-size: clamp(2.5rem, 7vw, 4.5rem); }
+  /* The logo stands in for the heading's text; its alt text is the heading for screen readers. */
+  h1.logo .logo-art { width: min(34rem, 100%); margin: 0 auto; }
+  h1.logo img { display: block; width: 100%; height: auto; }
+  /* The logo's frog smiles; hovered or tapped, he looks surprised (the logo's own face, under the smile). */
+  .logo-art { position: relative; display: block; }
+  .logo-art .smile { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  @media (hover: hover) { .logo-art:hover .smile { visibility: hidden; } }
+  .logo-art.surprised .smile { visibility: hidden; }
   h2 { font-size: clamp(2.25rem, 5.5vw, 3.75rem); }
 
   nav { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 1.25rem; padding: 0.5rem 1.25rem; background: var(--ink); color: var(--cream); }
   nav strong { margin-right: auto; font-weight: 800; font-size: 1.25rem; }
+  /* The wordmark, cream-outlined dark green on the bar. */
+  .brand { margin-right: auto; padding: 0; border-radius: 0.25rem; }
+  .brand img { display: block; height: 2.1rem; width: auto; }
   nav a { color: var(--cream); font-weight: 700; text-decoration: none; font-size: 1rem; padding: 0.6rem 0; }
   nav .soon { background: var(--cream); color: var(--ink); border-radius: 99px; padding: 0.35rem 0.9rem; font-weight: 700; font-size: 0.95rem; }
-  @media (max-width: 36rem) { nav a { display: none; } }
+  /* On phones the three items fold into a menu that opens in the bar, pushing the page down rather than covering it (only with JavaScript; without it they stay in the bar). */
+  .items { display: contents; }
+  .stowaway { display: none; }
+  .menu { display: none; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 0.9rem; font: 700 1rem Nunito, sans-serif; color: var(--cream); background: none; border: 2px solid rgb(247 244 232 / 0.5); border-radius: 99px; cursor: pointer; }
+  .menu:focus-visible, nav a:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+  .menu svg { width: 1.1rem; height: 1.1rem; }
+  .menu path { stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+  @media (max-width: 36rem) {
+    nav { flex-wrap: wrap; }
+    .js .menu { display: inline-flex; }
+    .js .items { display: none; }
+    .js .open .items { display: flex; flex-direction: column; align-items: flex-start; flex-basis: 100%; padding-bottom: 0.75rem; }
+    .js .open .items a { display: block; width: 100%; padding: 0.75rem 0; font-size: 1.1rem; border-bottom: 1px solid rgb(247 244 232 / 0.15); }
+    .js .open .items .soon { margin-top: 1rem; }
+    /* A frog sits at the bottom of the open menu, on the right, his feet just above its lower edge. */
+    .js .open .items { position: relative; }
+    .js .open .stowaway { display: block; position: absolute; right: 0; bottom: -0.6rem; width: 64px; }  /* his feet on the bar's lower edge: the bar has 0.5rem of padding below this, and the drawing a little space below his feet */
+  }
 
   /* The playable pond */
-  .hero { position: relative; text-align: center; background: linear-gradient(#E5F0F6, #CBE3EF); isolation: isolate; }
-  .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#F6E6DA, #FFD3B4 30%, #FFB48A 55%); opacity: 0; transition: opacity 1.2s; }
-  .hero.done::before { opacity: 1; }
-  .words { padding: 3.5rem 1.25rem 0; }
+  .hero { position: relative; text-align: center; }
+  /* The app's skies (pond-look.tsx): pale blue, brightest halfway down the hills; at sunset, cream warming through peach to orange in a band above them. */
+  .sky { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(#E5F0F6 60%, #CBE3EF calc(100% - 35px)); }
+  .sky::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(#F6E5D9, #F6E3D6 calc(100% - 205px), #FED0B3 calc(100% - 120px), #FDA778 calc(100% - 35px)); opacity: 0; transition: opacity 1.2s; }
+  .done .sky::before { opacity: 1; }
+  .clouds { position: absolute; inset: 0; z-index: -1; transition: opacity 1.2s; }
+  .clouds img { position: absolute; }
+  .clouds.sunset, .done .clouds.daytime { opacity: 0; }
+  .done .clouds.sunset { opacity: 1; }
+  .words { position: relative; z-index: 1; padding: 3.5rem 1.25rem 0; }
   .words p { max-width: 30rem; margin: 0 auto; font-size: 1.25rem; }
   .words .tagline { max-width: 40rem; margin-bottom: 0.75rem; font-size: clamp(1.4rem, 3.5vw, 2rem); line-height: 1.2; text-wrap: balance; }
   .horizon { position: relative; margin-top: 1rem; }
   .hills { display: block; width: 100%; height: 70px; position: relative; }
   .hills .back { fill: #B7CDAE; transition: fill 1.2s; } .hills .front { fill: #8FAF88; transition: fill 1.2s; }
-  .done .hills .back { fill: #8A6B78; } .done .hills .front { fill: #6E5A6E; }
-  .sun { position: absolute; left: 68%; bottom: 0; width: 110px; height: 110px; border-radius: 50%; background: #FFE9A0; transform: translateY(100%); opacity: 0; transition: transform 1.6s, opacity 1.6s; }
-  .done .sun { transform: translateY(15%); opacity: 1; }
+  .done .hills .back { fill: #8A6C78; } .done .hills .front { fill: #75677B; }
+  .sun, .halo { position: absolute; left: 66%; border-radius: 50%; opacity: 0; transition: transform 1.6s, opacity 1.6s; }
+  .sun { width: 120px; height: 120px; margin-left: -60px; bottom: -46px; background: linear-gradient(#FEE8A4, #FDE38C); transform: translateY(100%); }
+  .halo { width: 240px; height: 240px; margin-left: -120px; bottom: -106px; background: radial-gradient(closest-side, rgb(255 207 138 / 0.85) 50%, rgb(255 207 138 / 0)); }
+  .done .sun { transform: none; opacity: 1; } .done .halo { opacity: 1; }
   .sunwrap { position: absolute; inset: auto 0 0 0; height: 160px; overflow: hidden; }
-  .water { position: relative; background: var(--pond); padding: 1.5rem 1rem 3.5rem; }
-  .water::before { content: ""; position: absolute; inset: 0; background: linear-gradient(#7A6E80, #4F6980); opacity: 0; transition: opacity 1.2s; }
-  .done .water::before { opacity: 1; }
-  .water > * { position: relative; }
+  .water { position: relative; background: linear-gradient(#BADBD3, var(--pond) 30%, #7DB8B6); padding: 1.5rem 1rem 3.5rem; }
+  .surface, .surface > * { position: absolute; inset: 0; pointer-events: none; }
+  .surface > * { transition: opacity 1.2s; }
+  .surface .deep {
+    background:
+      linear-gradient(rgb(125 113 128 / 1), rgb(125 113 128 / 0.62) 20%, rgb(125 113 128 / 0.34) 40%, rgb(125 113 128 / 0.15) 60%, rgb(125 113 128 / 0.04) 80%, rgb(125 113 128 / 0)) top / 100% 65% no-repeat,
+      linear-gradient(#55708A, #4E6980 30%, #3E566C);
+  }
+  .surface .shore { bottom: auto; height: 10px; background: linear-gradient(rgb(244 248 241 / 0.9), rgb(244 248 241 / 0.55) 25%, rgb(244 248 241 / 0)); }
+  .surface .shore.sunset { background: linear-gradient(rgb(252 217 194 / 0.72), rgb(252 217 194 / 0.44) 25%, rgb(252 217 194 / 0)); }
+  .surface .bands { top: auto; width: 100%; height: 90px; }
+  .surface .bands path { fill: #5E9E9C; transition: fill 1.2s; }
+  .done .surface .bands path { fill: #2C4054; }
+  .surface .reflection { inset: 0 auto auto 66%; width: 135px; translate: -50% 0; }
+  .surface .sunset, .done .surface .shore.daytime { opacity: 0; }
+  .done .surface .sunset { opacity: 1; }
+  .water > :not(.surface) { position: relative; }
   .count { font-weight: 700; margin: 0 0 1rem; display: inline-block; background: var(--cream); border-radius: 99px; padding: 0.35rem 1.1rem; }
   .pads { display: grid; grid-template-columns: repeat(3, minmax(0, 13rem)); justify-content: center; gap: 0.5rem 2rem; }
-  @media (max-width: 36rem) { .pads { gap: 0.5rem; } }
+  /* On phones each column is as wide as its label, so the three fit on one line; they still wrap if the text is made larger. */
+  @media (max-width: 36rem) { .water { padding-inline: 0.5rem; } .pads { grid-template-columns: repeat(3, auto); justify-content: space-evenly; gap: 0.5rem 0.25rem; } }
+  /* The middle spot sits lower, so the three are staggered rather than in a row. */
+  .spot:nth-child(2) { margin-top: 3rem; }
+  @media (max-width: 36rem) { .spot:nth-child(2) { margin-top: 2rem; } }
   .spot button { all: unset; cursor: pointer; display: block; width: 100%; text-align: center; }
-  .scene { position: relative; display: block; height: 130px; }
+  /* Room below for the pad's ripple, so the label sits clear of it. */
+  .scene { position: relative; display: block; height: 130px; margin-bottom: 1.25rem; }
   .scene img { position: absolute; left: 50%; translate: -50% 0; }
   .pad { width: 150px; max-width: 100%; bottom: 0; transition: opacity 0.4s; }
+  /* 1.3 times the pad's width, centred a little below the pad's middle. */
+  .scene img.padrings { width: calc(1.3 * min(150px, 100%)); bottom: 0; translate: -50% 13.1%; transition: opacity 0.4s; }
+  .spot.done .padrings { opacity: 0; }
   .holder { position: absolute; inset: 0 0 18px 0; display: block; }
   .holder img { width: 100px; bottom: 0; }
   .ripple { width: 160px; max-width: 100%; bottom: 12px; opacity: 0; transition: opacity 0.3s 0.5s; }
-  .spot.done .pad { opacity: 0; } .spot.done .ripple { opacity: 1; }
+  .spot.done .pad { opacity: 0; } .spot.done .ripple { opacity: 1; } .done .spot.done .ripple { opacity: 0.8; }
   .spot.done .holder { clip-path: inset(-100px -50px 12px -50px); animation: hop 0.7s ease-in-out; }
   .spot.done .holder img { translate: -50% 14%; }
   @keyframes hop { 0% { clip-path: none; transform: none; } 45% { clip-path: none; transform: translateY(-55px) scale(1.05, 1.1); } 100% { transform: none; } }
@@ -66,7 +124,7 @@
   .box { flex: none; width: 1.4rem; height: 1.4rem; border: 3px solid #7FA552; border-radius: 0.4rem; background: #fff; display: grid; place-items: center; font-size: 0.9rem; color: #fff; }
   .done .box { background: var(--action); border-color: var(--action); }
   button:focus-visible .label { outline: 3px solid var(--ink); outline-offset: 3px; }
-  @media (max-width: 36rem) { .label { font-size: 0.85rem; padding: 0.4rem 0.6rem; gap: 0.4rem; } .holder img { width: 80px; } }
+  @media (max-width: 36rem) { .label { font-size: 0.8rem; padding: 0.4rem 0.5rem; gap: 0.3rem; } .label .box { width: 1.25rem; height: 1.25rem; } .holder img { width: 80px; } }
   .enough { min-height: 6.5rem; padding-top: 1.25rem; }
   .enough div { visibility: hidden; opacity: 0; transition: opacity 0.6s 0.8s; }
   .done .enough div { visibility: visible; opacity: 1; }
@@ -93,34 +151,72 @@
   .night { background: var(--ink); color: var(--cream); text-align: center; padding: 5rem 1.25rem 3rem; }
   .night a { color: #D6E8B0; font-weight: 700; }
   footer { margin-top: 3rem; font-size: 1rem; }
+  .copyright { margin: 1rem 0 0; font-size: 0.875rem; opacity: 0.8; }
+  /* The three frogs from the bottom of the app's Settings, at the same width. */
+  .footer-frogs { position: relative; display: block; width: 120px; margin: 1.5rem auto 0; }
+  .footer-frogs img { display: block; width: 100%; height: auto; }
+  /* Hovered or tapped, all three open their mouths, as in the app. */
+  .footer-frogs .gasp { position: absolute; inset: 0; width: 100%; height: 100%; visibility: hidden; pointer-events: none; }
+  @media (hover: hover) { .footer-frogs:hover .gasp { visibility: visible; } }
+  .footer-frogs.surprised .gasp { visibility: visible; }
 
   @media (prefers-reduced-motion: reduce) { *, *::before { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
 <nav aria-label="Main">
-  <strong>Three Frogs</strong>
-  <a href="#how">How it works</a>
-  <a href="/three-frogs/privacy/">Privacy</a>
-  <span class="soon">Soon on Google Play</span>
+  <a class="brand" href="/three-frogs/"><img src="/three-frogs/assets/wordmark.svg" width="2140" height="580" alt="Three Frogs home"></a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="nav-items">Menu
+    <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14"/></svg>
+  </button>
+  <div class="items" id="nav-items">
+    <a href="#how">How it works</a>
+    <a href="/three-frogs/frog-101/">Frog 101</a>
+    <a href="/three-frogs/privacy/">Privacy</a>
+    <span class="soon">Soon on Google Play</span>
+    <img class="stowaway" src="/three-frogs/assets/frogs/plain-look-left.svg" alt="">
+  </div>
 </nav>
 
 <main>
 <div class="hero" id="pond">
+  <div class="sky">
+  <div class="clouds daytime" aria-hidden="true">
+    <img src="/three-frogs/assets/frogs/cloud-day.svg" alt="" style="left: 66%; top: 50%; width: 24%">
+    <img src="/three-frogs/assets/frogs/cloud-day.svg" alt="" style="left: -6%; top: 78%; width: 17%">
+    <img src="/three-frogs/assets/frogs/cloud-day.svg" alt="" style="left: 84%; top: 80%; width: 12%">
+  </div>
+  <div class="clouds sunset" aria-hidden="true">
+    <img src="/three-frogs/assets/frogs/cloud-sun.svg" alt="" style="left: 73%; top: 44%; width: 27%">
+    <img src="/three-frogs/assets/frogs/cloud-sun.svg" alt="" style="left: -4%; top: 70%; width: 14%">
+    <img src="/three-frogs/assets/frogs/cloud-sun.svg" alt="" style="left: 12%; top: 84%; width: 10%">
+    <img src="/three-frogs/assets/frogs/cloud-sun.svg" alt="" style="left: 79%; top: 82%; width: 13%">
+  </div>
   <div class="words">
-    <h1>Three Frogs</h1>
+    <h1 class="logo"><span class="logo-art"><img src="/three-frogs/assets/logo.webp" width="1200" height="341" alt="Three Frogs"><svg class="smile" viewBox="0 0 1771 503" aria-hidden="true"><ellipse cx="1225" cy="260" rx="16" ry="21" fill="#8FB242"/><path d="M1198 251 Q1225 281 1252 251" fill="none" stroke="#294419" stroke-width="9" stroke-linecap="round"/></svg></span></h1>
     <p class="tagline"><strong>A reasonable amount of productivity.</strong></p>
-    <p>Pick three frogs (tasks) each day. Finish them and enjoy your day.</p>
+    <p>Pick three frogs (tasks) each day. Finish them, and you’ve done enough.</p>
     <p><em>Go on. Tick one.</em></p>
   </div>
   <div class="horizon">
-    <div class="sunwrap" aria-hidden="true"><div class="sun"></div></div>
+    <div class="sunwrap" aria-hidden="true"><div class="halo"></div><div class="sun"></div></div>
     <svg class="hills" viewBox="0 0 400 36" preserveAspectRatio="none" aria-hidden="true">
       <path class="back" d="M0 3C20 8 38 20 55 20C70 20 82 11 98 11C120 11 140 20 160 20C175 20 182 17 195 17C215 17 228 27 244 27C265 27 285 18 303 17C325 15 345 6 361 5C380 4 392 3 400 3V36H0Z"/>
       <path class="front" d="M0 25C8 23 15 22 22 22C35 22 45 30 60 31C120 32 200 31 255 34C285 35 300 31 322 29C350 27 380 26 400 26V36H0Z"/>
     </svg>
   </div>
+  </div>
   <div class="water">
+    <div class="surface" aria-hidden="true">
+      <div class="deep sunset"></div>
+      <img class="reflection sunset" src="/three-frogs/assets/frogs/sun-reflection.svg" alt="">
+      <svg class="bands" viewBox="0 0 400 90" preserveAspectRatio="none">
+        <path d="M0 34C70 22 150 20 220 30S340 40 400 18L400 90L0 90Z" opacity="0.22"/>
+        <path d="M0 58C80 50 170 70 260 62S370 52 400 58L400 90L0 90Z" opacity="0.26"/>
+      </svg>
+      <div class="shore daytime"></div>
+      <div class="shore sunset"></div>
+    </div>
     <p class="count" role="status">0 of 3 frogs in the pond</p>
     <div class="pads"></div>
     <div class="enough"><div><p>You’ve done enough.</p><button type="button">Start the day again</button></div></div>
@@ -129,28 +225,28 @@
 
 <section class="feature" id="how">
   <div class="inner">
-    <div class="text"><h2>Three. That’s the list.</h2><p>Each task is a frog on its own lily pad. Finish it and it jumps in. Finish all three and the sun sets: you’ve done enough.</p></div>
+    <div class="text"><h2>Three is the magic number.</h2><p>Each task is a frog on its own lily pad. Finish it and it jumps in. Finish all three and the sun sets: you’ve done enough.</p></div>
     <div class="loop"><div class="phone"><video src="/three-frogs/assets/videos/done.mp4" poster="/three-frogs/assets/videos/done.jpg" width="590" height="1344" muted loop playsinline preload="none" aria-label="Screen recording: three frogs are ticked off one at a time, each jumps into the pond, and the sky turns to sunset with “You’ve done enough.”"></video></div><button type="button" class="pause">Play</button></div>
   </div>
 </section>
 
 <section class="feature blue grow">
   <div class="inner flip">
-    <div class="text"><h2>Put it off and it grows.</h2><p>That task you keep avoiding is getting bigger. Vanquish these first.</p></div>
+    <div class="text"><h2>Put it off and it grows.</h2><p>That task you keep avoiding gets bigger every time. The lily pad doesn’t. Same pad. Bigger frog.</p></div>
     <div class="art"><img src="/three-frogs/assets/frogs/big.svg" alt="A very large, unimpressed frog."></div>
   </div>
 </section>
 
 <section class="feature">
   <div class="inner">
-    <div class="text"><h2>Several frogs in a trench coat.</h2><p>Big Frog staring you down? Divide it into frogspawn: smaller tasks. That counts as vanquishing it.</p></div>
+    <div class="text"><h2>Several frogs in a trench coat.</h2><p>Big Frog staring you down? Divide it into frogspawn: smaller tasks. That still counts.</p></div>
     <div class="loop"><div class="phone"><video src="/three-frogs/assets/videos/divide.mp4" poster="/three-frogs/assets/videos/divide.jpg" width="590" height="1344" muted loop playsinline preload="none" aria-label="Screen recording: a Big Frog, Sort out the bills, is divided into three steps and becomes frogspawn."></video></div><button type="button" class="pause">Play</button></div>
   </div>
 </section>
 
 <section class="feature blue bonus">
   <div class="inner flip">
-    <div class="text"><h2>Did something extra?</h2><p>Add a Bonus Frog. They’re celebrated, never expected.</p></div>
+    <div class="text"><h2>Did something extra?</h2><p>Add a Bonus Frog. It’s a bonus. No one’s counting.</p></div>
     <div class="art"><img src="/three-frogs/assets/frogs/bonus.svg" alt="A frog with a sparkle above its head."></div>
   </div>
 </section>
@@ -166,10 +262,12 @@
 <div class="night">
   <h2>No streaks. No scores.</h2>
   <p>No accounts, either. Your frogs stay on your phone.</p>
-  <p><em>Coming soon to Google Play, for Android.</em></p>
+  <p><em>Coming soon to Android. Until then, there’s a pond to play with (above).</em></p>
   <footer>
     <a href="/three-frogs/privacy/">Privacy policy</a><br>
     Made by <a href="https://benjgorman.com">Benjamin Gorman</a>. Say hello: <a href="mailto:hello@benjgorman.com">hello@benjgorman.com</a>
+    <p class="copyright">© 2026 Benjamin Gorman. All rights reserved.</p>
+    <span class="footer-frogs"><img src="/three-frogs/assets/three-frogs.png" width="320" height="230" alt=""><svg class="gasp" viewBox="90 210 834 600" aria-hidden="true"><g fill="#8CB559"><rect x="414" y="376" width="196" height="62" rx="20"/><rect x="202" y="676" width="196" height="62" rx="20"/><rect x="670" y="708" width="108" height="26" rx="10"/></g><g fill="#233D30"><ellipse cx="512" cy="415" rx="20.6" ry="26.9"/><ellipse cx="300" cy="715" rx="20.6" ry="26.9"/><ellipse cx="724" cy="724" rx="19.8" ry="25.9"/></g></svg></span>
   </footer>
 </div>
 
@@ -183,7 +281,7 @@
     const spot = document.createElement('div');
     spot.className = 'spot';
     spot.innerHTML = `<button type="button" aria-pressed="false">
-      <span class="scene"><img class="pad" src="${art('pad')}" alt=""><img class="ripple" src="${art('ripple')}" alt="">
+      <span class="scene"><img class="padrings" src="${art('pad-rings')}" alt=""><img class="pad" src="${art('pad')}" alt=""><img class="ripple" src="${art('ripple')}" alt="">
       <span class="holder"><img src="${art(frog)}" alt=""></span></span>
       <span class="label"><span class="box" aria-hidden="true"></span>${name}</span></button>`;
     spot.firstElementChild.addEventListener('click', () => toggle(spot));
@@ -202,6 +300,22 @@
   document.querySelector('.enough button').addEventListener('click', () => {
     spots.forEach((s) => toggle(s, false));
     spots[0].firstElementChild.focus();
+  });
+
+  // The phone menu: opens and closes from its button, and closes on Escape, on a link, or on a tap elsewhere.
+  const nav = document.querySelector('nav');
+  const menu = nav.querySelector('.menu');
+  const setMenu = (open) => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); };
+  menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  nav.querySelectorAll('.items a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); } });
+  addEventListener('click', (e) => { if (!nav.contains(e.target)) setMenu(false); });
+
+  // A tap on the logo surprises its frog for a moment, as the three frogs in the app's Settings do.
+  // The footer's three frogs do the same.
+  document.querySelectorAll('.logo-art, .footer-frogs').forEach((el) => {
+    let surprise;
+    el.addEventListener('pointerdown', () => { el.classList.add('surprised'); clearTimeout(surprise); surprise = setTimeout(() => el.classList.remove('surprised'), 1200); });
   });
 
   // Loops play while on screen, unless the visitor pauses them or asks for less motion.

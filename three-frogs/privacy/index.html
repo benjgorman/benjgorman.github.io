@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Three Frogs privacy policy</title>
+    <title>Three Frogs: Privacy Policy</title>
     <meta name="description" content="How the Three Frogs app handles your data.">
     <link rel="icon" type="image/png" href="/three-frogs/assets/favicon.png">
     <style>
@@ -14,24 +14,45 @@
       @font-face { font-family: Nunito; font-weight: 800; src: url(/three-frogs/assets/Nunito_800ExtraBold.ttf) format("truetype"); font-display: swap; }
       /* The app's colours (MobileApp/src/theme.ts and the everyday pond). */
       :root { --cream: #F7F4E8; --ink: #233D30; --muted: #5F725A; --pond: #A9D1C9; --action: #4C7230; }
+      /* No site nav on this page: it is opened from the app's Settings, so it stays a plain policy page. */
+      /* A green band at the foot of the page, the homepage's green, holding only the copyright. */
+      .band { min-height: 60px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; padding: 1rem 1.25rem; background: var(--ink); color: var(--cream); text-align: center; }
       body { margin: 0; font-family: Nunito, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: var(--ink); background: var(--cream); }
-      header { background: linear-gradient(#E5F0F6, #CBE3EF); text-align: center; padding-top: 2.5rem; }
-      header img { width: 160px; height: auto; display: block; margin: 0 auto 0.75rem; }
-      header .app { font-weight: 800; font-size: 2rem; line-height: 1.2; margin: 0 0 1.5rem; }
+      /* The app's daytime sky (pond-look.tsx): pale blue, brightest halfway down the hills, with its faint clouds. */
+      header { position: relative; isolation: isolate; overflow: hidden; background: linear-gradient(#E5F0F6 60%, #CBE3EF calc(100% - 1.5rem - 18px)); text-align: center; padding-top: 2.5rem; }
+      .clouds { position: absolute; inset: 0; z-index: -1; }
+      .clouds img { position: absolute; }
+      /* The logo and name lead back to the page about the app. */
+      .home { display: block; width: fit-content; margin: 0 auto 1.25rem; }
+      .home .logo { display: block; width: min(24rem, calc(100vw - 2.5rem)); height: auto; }
+      /* The logo's frog smiles; hovered or tapped, he looks surprised (the logo's own face, under the smile). */
+      .logo-art { position: relative; display: block; }
+      .logo-art .smile { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+      @media (hover: hover) { .logo-art:hover .smile { visibility: hidden; } }
+      .logo-art.surprised .smile { visibility: hidden; }
+      .home:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 0.5rem; }
       .hills { display: block; width: 100%; height: 36px; }
-      .water { height: 1.5rem; background: var(--pond); }
+      /* The top of the app's water (water-surface.tsx): lighter at the horizon, with its bright shoreline. */
+      .water { height: 1.5rem; background: linear-gradient(rgb(244 248 241 / 0.9), rgb(244 248 241 / 0.55) 2.5px, rgb(244 248 241 / 0) 10px), linear-gradient(#BADBD3, var(--pond)); }
       main { max-width: 40rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
       main h1 { font-weight: 800; font-size: 1.75rem; line-height: 1.25; margin: 0 0 0.25rem; }
       .updated { color: var(--muted); font-style: italic; margin-top: 0; }
       h2 { font-weight: 800; font-size: 1.25rem; margin: 2rem 0 0.5rem; }
       ul { padding-left: 1.25rem; }
       a { color: var(--action); font-weight: 700; }
+      .copyright { margin: 0; font-size: 0.875rem; opacity: 0.8; }
     </style>
   </head>
   <body>
     <header>
-      <img src="/three-frogs/assets/three-frogs.png" alt="">
-      <p class="app">Three Frogs</p>
+      <div class="clouds" aria-hidden="true">
+        <img src="/three-frogs/assets/frogs/cloud-day.svg" alt="" style="left: 66%; top: 50%; width: 24%">
+        <img src="/three-frogs/assets/frogs/cloud-day.svg" alt="" style="left: -6%; top: 78%; width: 17%">
+        <img src="/three-frogs/assets/frogs/cloud-day.svg" alt="" style="left: 84%; top: 80%; width: 12%">
+      </div>
+      <a class="home" href="/three-frogs/">
+        <span class="logo-art"><img class="logo" src="/three-frogs/assets/logo.webp" width="1200" height="341" alt="Three Frogs"><svg class="smile" viewBox="0 0 1771 503" aria-hidden="true"><ellipse cx="1225" cy="260" rx="16" ry="21" fill="#8FB242"/><path d="M1198 251 Q1225 281 1252 251" fill="none" stroke="#294419" stroke-width="9" stroke-linecap="round"/></svg></span>
+      </a>
       <!-- The hills on the horizon, as on the app's pond. -->
       <svg class="hills" viewBox="0 0 400 36" preserveAspectRatio="none" aria-hidden="true">
         <path fill="#B7CDAE" d="M0 3 C 20 8, 38 20, 55 20 C 70 20, 82 11, 98 11 C 120 11, 140 20, 160 20 C 175 20, 182 17, 195 17 C 215 17, 228 27, 244 27 C 265 27, 285 18, 303 17 C 325 15, 345 6, 361 5 C 380 4, 392 3, 400 3 L 400 36 L 0 36 Z"/>
@@ -40,8 +61,8 @@
       <div class="water"></div>
     </header>
     <main>
-      <h1>Privacy policy</h1>
-      <p class="updated">Last updated: 7 December 2026</p>
+      <h1>Three Frogs: Privacy Policy</h1>
+      <p class="updated">Last updated: 17 December 2026</p>
       <p>Three Frogs is an app for choosing three things to do each day. It is made by Benjamin Gorman. This policy explains what the app does with your information. The short version: everything stays on your phone.</p>
       <h2>What the app stores</h2>
       <p>To work, Three Frogs keeps the following on your phone:</p>
@@ -75,5 +96,6 @@
       <h2>Contact</h2>
       <p>Questions about this policy: <a href="mailto:hello@benjgorman.com">hello@benjgorman.com</a>.</p>
     </main>
+    <footer class="band"><p class="copyright">© 2026 Benjamin Gorman. All rights reserved.</p></footer>
   </body>
 </html>

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frog 101 | Three Frogs</title>
+<meta name="description" content="Everything you need to know about frogs. Well, some things.">
+<meta property="og:title" content="Frog 101 | Three Frogs">
+<meta property="og:description" content="Everything you need to know about frogs. Well, some things.">
+<meta property="og:image" content="https://benjgorman.com/three-frogs/assets/feature-graphic.png">
+<meta property="og:url" content="https://benjgorman.com/three-frogs/frog-101/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/three-frogs/assets/favicon.png">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  @font-face { font-family: Nunito; font-weight: 400; src: url(/three-frogs/assets/Nunito_400Regular.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: Nunito; font-weight: 400; font-style: italic; src: url(/three-frogs/assets/Nunito_400Regular_Italic.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: Nunito; font-weight: 700; src: url(/three-frogs/assets/Nunito_700Bold.ttf) format("truetype"); font-display: swap; }
+  @font-face { font-family: Nunito; font-weight: 800; src: url(/three-frogs/assets/Nunito_800ExtraBold.ttf) format("truetype"); font-display: swap; }
+  /* Libertinus (SIL Open Font License), the open successor to the Linux Libertine and Biolinum fonts in ACM papers. */
+  @font-face { font-family: "Libertinus Serif"; font-weight: 400; font-style: normal; src: url(/three-frogs/assets/libertinus/LibertinusSerif-Regular.woff2) format("woff2"); font-display: swap; }
+  @font-face { font-family: "Libertinus Serif"; font-weight: 400; font-style: italic; src: url(/three-frogs/assets/libertinus/LibertinusSerif-Italic.woff2) format("woff2"); font-display: swap; }
+  @font-face { font-family: "Libertinus Serif"; font-weight: 700; font-style: normal; src: url(/three-frogs/assets/libertinus/LibertinusSerif-Bold.woff2) format("woff2"); font-display: swap; }
+  @font-face { font-family: "Libertinus Sans"; font-weight: 400; font-style: normal; src: url(/three-frogs/assets/libertinus/LibertinusSans-Regular.woff2) format("woff2"); font-display: swap; }
+  @font-face { font-family: "Libertinus Sans"; font-weight: 700; font-style: normal; src: url(/three-frogs/assets/libertinus/LibertinusSans-Bold.woff2) format("woff2"); font-display: swap; }
+  :root { --cream: #F7F4E8; --ink: #233D30; --muted: #5F725A; --pond: #A9D1C9; --action: #557F35; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: Nunito, system-ui, sans-serif; font-size: 1.125rem; line-height: 1.6; color: var(--ink); background: var(--cream); }
+
+  /* The nav bar, as on the homepage. */
+  nav { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 1.25rem; padding: 0.5rem 1.25rem; background: var(--ink); color: var(--cream); }
+  .brand { margin-right: auto; padding: 0; border-radius: 0.25rem; }
+  .brand img { display: block; height: 2.1rem; width: auto; }
+  nav a { color: var(--cream); font-weight: 700; text-decoration: none; font-size: 1rem; padding: 0.6rem 0; }
+  nav a[aria-current] { text-decoration: underline; text-underline-offset: 0.3em; }
+  nav .soon { background: var(--cream); color: var(--ink); border-radius: 99px; padding: 0.35rem 0.9rem; font-weight: 700; font-size: 0.95rem; }
+  .items { display: contents; }
+  .stowaway { display: none; }
+  .menu { display: none; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 0.9rem; font: 700 1rem Nunito, sans-serif; color: var(--cream); background: none; border: 2px solid rgb(247 244 232 / 0.5); border-radius: 99px; cursor: pointer; }
+  .menu:focus-visible, nav a:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
+  .menu svg { width: 1.1rem; height: 1.1rem; }
+  .menu path { stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+  @media (max-width: 36rem) {
+    nav { flex-wrap: wrap; }
+    .js .menu { display: inline-flex; }
+    .js .items { display: none; }
+    .js .open .items { display: flex; flex-direction: column; align-items: flex-start; flex-basis: 100%; padding-bottom: 0.75rem; position: relative; }
+    .js .open .items a { display: block; width: 100%; padding: 0.75rem 0; font-size: 1.1rem; border-bottom: 1px solid rgb(247 244 232 / 0.15); }
+    .js .open .items .soon { margin-top: 1rem; }
+    .js .open .stowaway { display: block; position: absolute; right: 0; bottom: -0.6rem; width: 64px; }
+  }
+
+  /* The page is a two-column conference paper (in the style of an ACM CHI paper), lying on the site like a printed sheet. */
+  main { padding: 2.5rem 1.25rem 4rem; background: linear-gradient(#E5F0F6, var(--cream) 18rem); }
+  .paper { max-width: 52rem; margin: 0 auto; padding: 3.75rem 4rem 4rem; background: #fff; color: #111; box-shadow: 0 1px 3px rgb(0 0 0 / 0.12), 0 1.25rem 3rem rgb(35 61 48 / 0.14);
+    font-family: "Libertinus Serif", Georgia, "Times New Roman", serif; font-size: 0.98rem; line-height: 1.38; }
+  .paper .sans, .paper h1, .paper h2, .paper .label, .paper figcaption b { font-family: "Libertinus Sans", "Helvetica Neue", Arial, sans-serif; }
+  .paper h1 { font-size: 1.85rem; font-weight: 700; line-height: 1.15; margin: 0 0 1.25rem; }
+  .paper .authors { margin: 0 0 1.75rem; line-height: 1.3; text-align: center; }
+  .authors .name { font-size: 1.1rem; }
+  .authors .place { font-size: 0.9rem; }
+  .paper h2 { font-size: 0.98rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em; margin: 1.1rem 0 0.35rem; break-after: avoid; }
+  .paper h2 .n, .paper h3 .n { margin-right: 0.6rem; }
+  /* Subsections, as in ACM papers: bold, not in capitals. */
+  .paper h3 { font-family: "Libertinus Sans", "Helvetica Neue", Arial, sans-serif; font-size: 0.98rem; font-weight: 700; margin: 0.6rem 0 0.3rem; break-after: avoid; }
+  .paper p { margin: 0 0 0.5rem; text-align: justify; hyphens: auto; text-wrap: pretty; }
+  .abstract { margin-bottom: 0.75rem; }
+  .abstract h2 { margin-top: 0; }
+  .ccs, .keywords { margin: 0 0 0.4rem; font-size: 0.9rem; text-align: left; }
+  .keywords { margin-bottom: 0.9rem; }
+  /* The reference block under the keywords, as on the first page of an ACM paper. */
+  .acmref { margin: 0 0 1.5rem; font-size: 0.85rem; text-align: left; }
+  .acmref .label { display: block; font-weight: 700; }
+  .ccs .label, .keywords .label { font-weight: 700; }
+  .columns { column-count: 2; column-gap: 2.1rem; }
+  .columns h2:first-child { margin-top: 0; }
+  .columns.end { margin-top: 1.1rem; }
+  .contributions { margin: 0 0 0.5rem; padding-left: 1.4rem; }
+  .contributions li { margin-bottom: 0.2rem; padding-left: 0.2rem; text-align: left; }
+  .paper a { color: inherit; font-weight: inherit; text-decoration-color: rgb(0 0 0 / 0.35); }
+  .paper .ref { color: #1F5F99; text-decoration: none; white-space: nowrap; }
+  .paper a:focus-visible { outline: 2px solid #1F5F99; outline-offset: 2px; }
+
+  /* Figures: the app's pond water in a plain box, with a numbered caption underneath. */
+  figure { margin: 0.75rem 0 1rem; break-inside: avoid; }
+  figure.wide { column-span: all; margin: 1rem 0 1.25rem; }
+  .plate { background: var(--pond); border: 1px solid rgb(0 0 0 / 0.15); overflow: hidden; }
+  figcaption { margin-top: 0.45rem; font-size: 0.85rem; text-align: justify; hyphens: auto; }
+  .scene { position: relative; height: 12rem; }
+  .scene img { position: absolute; left: 50%; translate: -50% 0; }
+  .scene .pad { width: 150px; bottom: 1.25rem; }
+  /* A frog's feet sit 18px above the bottom of a 150px pad, as on the homepage. */
+  .scene .frog { bottom: calc(1.25rem + 18px); }
+  .sleeping { height: 8.5rem; }
+  .sleeping .frog { width: 100px; }
+  /* The Goliath illustration: the usual pad, a frog several times too big for it. */
+  .goliath { height: 22rem; }
+  .goliath .frog { width: min(26rem, 88%); bottom: calc(1.25rem + 30px); }  /* feet on the back half of the pad, so the little pad shows beneath him */
+  figure video { display: block; width: 100%; height: auto; }
+  .pause { font: 700 0.85rem "Libertinus Sans", "Helvetica Neue", Arial, sans-serif; display: block; min-height: 44px; margin: -0.25rem auto 0; padding: 0 1rem; background: none; border: 0; color: #1F5F99; text-decoration: underline; cursor: pointer; }
+  .pause:focus-visible { outline: 2px solid #1F5F99; outline-offset: 2px; }
+
+  .references { font-size: 0.82rem; line-height: 1.3; }
+  .references ol { list-style: none; padding: 0; margin: 0; counter-reset: ref; }
+  .references li { position: relative; padding-left: 2rem; margin-bottom: 0.35rem; overflow-wrap: anywhere; counter-increment: ref; text-align: left; }
+  .references li::before { content: "[" counter(ref) "]"; position: absolute; left: 0; }
+  .references li:target { background: #FFF6C9; }
+
+  /* On phones the paper is a single column, set ragged-right, so the lines stay readable. */
+  @media screen and (max-width: 44rem) {
+    main { padding: 1.25rem 0.75rem 3rem; }
+    .paper { padding: 2rem 1.25rem 2.5rem; font-size: 1.02rem; line-height: 1.45; }
+    .paper h1 { font-size: 1.55rem; }
+    .columns { column-count: 1; }
+    .paper p { text-align: left; }
+    .goliath { height: 17rem; }
+  }
+
+  /* A green band at the foot of the page, as on the privacy page. */
+  .band { min-height: 60px; display: flex; align-items: center; justify-content: center; padding: 1rem 1.25rem; background: var(--ink); color: var(--cream); text-align: center; }
+  .band { flex-direction: column; gap: 0.25rem; }
+  .copyright { margin: 0; font-size: 0.875rem; opacity: 0.8; }
+  .disclaimer { margin: 0; font-size: 0.7rem; opacity: 0.7; }
+
+  /* PDF and Cite, above the paper, as on a digital library's paper page. */
+  .tools { max-width: 52rem; margin: 0 auto 0.75rem; display: flex; justify-content: flex-end; gap: 0.5rem; }
+  .tools a, .tools button, dialog button { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding: 0 1rem; font: 700 0.95rem Nunito, sans-serif; color: var(--ink); background: #fff; border: 2px solid rgb(35 61 48 / 0.2); border-radius: 99px; text-decoration: none; cursor: pointer; }
+  .tools a:hover, .tools button:hover, dialog button:hover { border-color: var(--ink); }
+  .tools a:focus-visible, .tools button:focus-visible, dialog button:focus-visible, dialog a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .tools svg { width: 1rem; height: 1rem; }
+  dialog { width: min(36rem, calc(100vw - 2rem)); padding: 1.5rem; border: 0; border-radius: 1rem; color: var(--ink); background: var(--cream); box-shadow: 0 1.5rem 3rem rgb(35 61 48 / 0.3); }
+  dialog::backdrop { background: rgb(35 61 48 / 0.45); }
+  dialog h2 { margin: 0 0 0.75rem; font-size: 1.25rem; font-weight: 800; }
+  dialog pre { margin: 0 0 1rem; padding: 1rem; overflow-x: auto; background: #fff; border-radius: 0.5rem; font-size: 0.85rem; line-height: 1.5; }
+  dialog .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+  dialog .actions a { margin-right: auto; color: var(--action); font-weight: 700; }
+  .print-only { display: none; }
+
+  /* The printed paper, from which the PDF is made: US Letter, two columns, nothing of the website around it. */
+  @page { size: letter; margin: 0.75in 0.7in; }
+  @media print {
+    nav, .tools, dialog, .band, .pause, figure video { display: none !important; }
+    body, main { background: #fff; padding: 0; }
+    .paper { max-width: none; padding: 0; box-shadow: none; font-size: 9pt; line-height: 1.3; }
+    .paper h1 { font-size: 17pt; }
+    .print-only { display: block; width: 100%; height: auto; }
+    .scene { height: 1.7in; }
+    .goliath { height: 2.9in; }
+    .goliath .frog { width: 3.6in; }
+    .sleeping { height: 1.3in; }
+    .paper a { text-decoration: none; }
+    .columns { column-fill: balance; }
+  }
+
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <a class="brand" href="/three-frogs/"><img src="/three-frogs/assets/wordmark.svg" width="2140" height="580" alt="Three Frogs home"></a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="nav-items">Menu
+    <svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14"/></svg>
+  </button>
+  <div class="items" id="nav-items">
+    <a href="/three-frogs/#how">How it works</a>
+    <a href="/three-frogs/frog-101/" aria-current="page">Frog 101</a>
+    <a href="/three-frogs/privacy/">Privacy</a>
+    <span class="soon">Soon on Google Play</span>
+    <img class="stowaway" src="/three-frogs/assets/frogs/plain-look-left.svg" alt="">
+  </div>
+</nav>
+
+<main>
+<!-- frog-101.pdf is this page printed: rebuild it after changing the paper (headless Chrome, print to PDF, no headers or footers). -->
+<div class="tools">
+  <a href="/three-frogs/frog-101/frog-101.pdf" download><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m-3.5-3.5L8 10l3.5-3.5M3 13h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>PDF</a>
+  <button type="button" class="cite">Cite</button>
+</div>
+<dialog id="cite" aria-labelledby="cite-title">
+  <h2 id="cite-title">Cite this paper</h2>
+  <pre><code>@misc{gorman2026frog101,
+  author       = {Gorman, Benjamin M.},
+  title        = {Frog 101: Understanding Frogs `in the Wild&#x27;},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://benjgorman.com/three-frogs/frog-101/}},
+  note         = {Three Frogs website}
+}</code></pre>
+  <div class="actions">
+    <a href="/three-frogs/frog-101/frog-101.bib" download>Download .bib</a>
+    <button type="button" class="copy" autofocus>Copy BibTeX</button>
+    <button type="button" class="close">Close</button>
+  </div>
+</dialog>
+<article class="paper">
+  <h1>Frog 101: Understanding Frogs ‘in the Wild’</h1>
+  <p class="authors sans"><span class="name">Benjamin M. Gorman</span><br><span class="place">Bournemouth, UK<br><a href="mailto:hello@benjgorman.com">hello@benjgorman.com</a></span></p>
+
+  <section class="abstract" aria-labelledby="abstract">
+    <h2 id="abstract">Abstract</h2>
+    <p>Frogs are among the world’s most recognisable amphibians, yet they remain underexplored in the context of personal productivity. In this paper, we review the existing literature (<i>N</i>&nbsp;=&nbsp;8) on frog anatomy, diet, rest and reproduction, and on the frog’s long-standing relationship with the lily pad. We find that frogs breathe partly through their skin, eat mostly invertebrates, rest when they need to, and do not require a separate lily pad for each task. Evidence on whether frogs procrastinate remains inconclusive. Our findings suggest that frogs already practise a reasonable amount of productivity. We discuss implications for design, and for frogs. In summary: everything you need to know about frogs. Well, some things.</p>
+  </section>
+  <p class="ccs"><span class="label sans">CCS Concepts:</span> •&nbsp;<b>Human-centered computing</b> → <b>Amphibian–computer interaction</b>; Empirical studies in lily pad design; Touch screens, webbed; •&nbsp;<b>Hardware</b> → Tongue-based input devices; •&nbsp;<b>Information systems</b> → Task hopping; •&nbsp;<b>Applied computing</b> → Metamorphosis; •&nbsp;<b>Social and professional topics</b> → Procrastination (insufficient evidence).</p>
+  <p class="keywords"><span class="label sans">Keywords:</span> frogs, lily pads, productivity</p>
+  <p class="acmref"><span class="label sans">AFM Reference Format:</span>Benjamin M. Gorman. 2026. Frog 101: Understanding Frogs ‘in the Wild’. In <i>Proceedings of the Conference on Reasonable Outputs and Amphibian Knowledge (CROAK ’26), December 17, 2026, The Pond.</i> Association for Frog Machinery, The Pond, 3 pages. https://doi.org/10.FROG/0003</p>
+
+  <div class="columns">
+    <h2><span class="n">1</span>Introduction</h2>
+    <p>Frogs have coexisted with humans for millennia, yet they remain largely absent from the HCI literature. While a great deal of research has examined how people manage their tasks, comparatively little attention has been paid to the amphibians those tasks are increasingly named after. As productivity tools adopt frog-based metaphors, understanding the frog itself becomes not only timely but, arguably, overdue.</p>
+    <p>Frogs also raise pressing socio-technical questions. They occupy liminal spaces between land and water. They undergo radical, irreversible transitions in form. They rarely, if ever, check their email. Such characteristics invite us to reconsider prevailing assumptions about what it means to be productive, and who, or what, productivity is for.</p>
+    <p>Following recent calls in HCI to look beyond the human, we adopt a frog-centred approach. This paper makes three contributions:</p>
+    <ol class="contributions">
+      <li>a synthesis of current knowledge on frogs, drawn from the literature (<i>N</i>&nbsp;=&nbsp;8);</li>
+      <li>an analysis of lily pad use, including the finding that one pad is generally sufficient;</li>
+      <li>implications for the design of amphibian–computer interaction, chief among them that frogs typically do not have phones.</li>
+    </ol>
+    <p>The remainder of this paper is structured as follows. Section&nbsp;2 provides background on what a frog is. Sections&nbsp;3 to 8 address lily pads, size, procrastination, rest, diet and reproduction. Section&nbsp;9 considers whether frogs can use Three Frogs.</p>
+
+    <h2><span class="n">2</span>Background</h2>
+    <h3><span class="n">2.1</span>What is a frog?</h3>
+    <p>The <i>Oxford Advanced Learner’s Dictionary</i> defines a frog as “a small animal with smooth skin, that lives both on land and in water” <a class="ref" href="#ref-8" aria-label="Reference 8">[8]</a>.</p>
+    <p>Frogs are amphibians. They typically have four legs, excellent jumping abilities and very little interest in productivity.</p>
+    <p>Their permeable skin allows them to absorb water and breathe through their skin as well as their lungs. <a class="ref" href="#ref-1" aria-label="Reference 1">[1]</a></p>
+
+    <h2><span class="n">3</span>Why do frogs sit on lily pads?</h2>
+    <p>Lily pads can provide frogs with somewhere to rest above the surface of the water. Pond vegetation also provides shelter from predators. <a class="ref" href="#ref-2" aria-label="Reference 2">[2]</a></p>
+    <p>Frogs do not generally require a separate lily pad for each task.</p>
+
+    <h2><span class="n">4</span>How big can frogs get?</h2>
+    <p>The Goliath frog (<i>Conraua goliath</i>) is the world’s largest living frog. It can reach approximately 32&nbsp;cm in length and weigh up to 3.3&nbsp;kg. <a class="ref" href="#ref-3" aria-label="Reference 3">[3]</a></p>
+    <figure class="wide">
+      <div class="plate scene goliath">
+        <img class="pad" src="/three-frogs/assets/frogs/pad.svg" alt="">
+        <img class="frog" src="/three-frogs/assets/frogs/plain.svg" alt="A very large frog sitting on an ordinary lily pad, which it covers almost completely.">
+      </div>
+      <figcaption><b>Figure 1:</b> A frog of considerable size seated on a lily pad of standard size. The pad was not designed for this use case but continues to function. Frog not to scale. Pad to scale.</figcaption>
+    </figure>
+    <p>There is no evidence that this is the result of repeatedly postponing tasks.</p>
+
+    <h2><span class="n">5</span>Do frogs procrastinate?</h2>
+    <p>There is currently insufficient scientific evidence.</p>
+
+    <h2><span class="n">6</span>Do frogs rest?</h2>
+    <p>Many UK amphibians shelter during the day and emerge at night to feed. During winter, common frogs may spend extended periods resting in sheltered locations. <a class="ref" href="#ref-4" aria-label="Reference 4">[4</a>, <a class="ref" href="#ref-5" aria-label="Reference 5">5]</a></p>
+    <figure>
+      <div class="plate scene sleeping">
+        <img class="pad" src="/three-frogs/assets/frogs/pad.svg" alt="">
+        <img class="frog" src="/three-frogs/assets/frogs/sleeping.svg" alt="A frog asleep on a lily pad, eyes closed, smiling.">
+      </div>
+      <figcaption><b>Figure 2:</b> A frog in a resting state, with eyes closed and the mouth in a neutral-positive configuration. No tasks were completed during the observation period. We consider this a success.</figcaption>
+    </figure>
+    <p>Even frogs need a break. Three Frogs formalises this: once the day’s three frogs are done, the sky turns to sunset and the frogs close their eyes; after dark, they rest by moonlight. We interpret this as an invitation to stop. Real frogs, being most active at night <a class="ref" href="#ref-4" aria-label="Reference 4">[4]</a>, are likely to interpret it as the start of their working day.</p>
+
+    <h2><span class="n">7</span>What do frogs eat?</h2>
+    <p>Adult frogs commonly eat insects, spiders, worms and slugs. Many species catch their prey using a sticky tongue. <a class="ref" href="#ref-1" aria-label="Reference 1">[1</a>, <a class="ref" href="#ref-6" aria-label="Reference 6">6]</a></p>
+    <figure class="loop">
+      <div class="plate"><img class="print-only" src="/three-frogs/assets/videos/fly.jpg" width="720" height="452" alt=""><video src="/three-frogs/assets/videos/fly.mp4" poster="/three-frogs/assets/videos/fly.jpg" width="720" height="452" muted loop playsinline preload="none" aria-label="Animation: a fly circles a frog on a lily pad. The frog catches it with its tongue, blinks as it swallows, and smiles."></video></div>
+      <figcaption><b>Figure 3:</b> A frog catching a fly, over 2.8 seconds. (a) The fly enters from the top right. (b) The frog’s eyes track the fly. (c) The tongue is deployed. (d) The frog blinks to swallow, since frogs use their eyes to help swallow, and resumes smiling as if nothing happened. The fly was unavailable for comment.</figcaption>
+      <button type="button" class="pause">Play</button>
+    </figure>
+
+    <h2><span class="n">8</span>Where do little frogs come from?</h2>
+    <p>Many frog species begin life as eggs laid in water. These hatch into tadpoles, which gradually develop legs and lose their tails through a process called metamorphosis. <a class="ref" href="#ref-7" aria-label="Reference 7">[7]</a></p>
+    <p>Unlike in Three Frogs, this process does not involve dividing a large frog into smaller tasks.</p>
+
+    <h2><span class="n">9</span>Can frogs use Three Frogs?</h2>
+    <p>Unfortunately, Three Frogs is currently only available for Android. Frogs typically do not have phones.</p>
+
+  </div>
+
+  <!-- A column block of its own, so its two columns balance on the last printed page. -->
+  <div class="columns end">
+    <section class="acknowledgments" aria-labelledby="acknowledgments">
+      <h2 id="acknowledgments">Acknowledgments</h2>
+      <p>We thank the frogs, without whom this paper would not have been possible, and who were not consulted. We are grateful to the lily pad for its continued support. We also thank the anonymous reviewers, who were frogs. Particular thanks go to the fly in Figure&nbsp;3, whose contribution to this work was substantial and, in hindsight, final. No frogs were harmed in this work, including those ‘vanquished’ or divided into frogspawn. This work received no funding. The author declares one conflict of interest, which is available on Android. Any remaining errors are the frogs’ own.</p>
+    </section>
+
+    <section class="references" aria-labelledby="references">
+      <h2 id="references">References</h2>
+      <ol>
+        <li id="ref-1">PBS Nature. 2021. Frog fact sheet. WNET. Retrieved from <a href="https://www.pbs.org/wnet/nature/blog/frog-fact-sheet/">https://www.pbs.org/wnet/nature/blog/frog-fact-sheet/</a></li>
+        <li id="ref-2">Anne Bolen. 2012. Frogs need our help, so hop to it! <i>National Wildlife</i>. National Wildlife Federation. Retrieved from <a href="https://www.nwf.org/Magazines/National-Wildlife/2012/AprilMay/Animals/Save-the-Frogs-Day">https://www.nwf.org/Magazines/National-Wildlife/2012/AprilMay/Animals/Save-the-Frogs-Day</a></li>
+        <li id="ref-3">San Diego Zoo Wildlife Alliance. n.d. Goliath frog. <i>Animals and Plants</i>. Retrieved from <a href="https://animals.sandiegozoo.org/node/165">https://animals.sandiegozoo.org/node/165</a></li>
+        <li id="ref-4">Froglife. n.d. Common frog (<i>Rana temporaria</i>). Retrieved from <a href="https://www.froglife.org/info-advice/amphibians-and-reptiles/common-frog-2/">https://www.froglife.org/info-advice/amphibians-and-reptiles/common-frog-2/</a></li>
+        <li id="ref-5">Amphibian and Reptile Conservation. 2020. Where do frogs go in winter? Retrieved from <a href="https://www.arc-trust.org/where-do-frogs-go-in-winter">https://www.arc-trust.org/where-do-frogs-go-in-winter</a></li>
+        <li id="ref-6">Alexis C. Noel, Hao-Yuan Guo, Mark Mandica and David L. Hu. 2017. Frogs use a viscoelastic tongue and non-Newtonian saliva to catch prey. <i>Journal of the Royal Society Interface</i> 14, 127 (2017), 20160764. <a href="https://doi.org/10.1098/rsif.2016.0764">https://doi.org/10.1098/rsif.2016.0764</a></li>
+        <li id="ref-7">Paul Teasdale and Lisa Hendry. n.d. How to find frogspawn, tadpoles and froglets. Natural History Museum. Retrieved from <a href="https://www.nhm.ac.uk/discover/frogspawn-tadpoles-and-froglets.html">https://www.nhm.ac.uk/discover/frogspawn-tadpoles-and-froglets.html</a></li>
+        <li id="ref-8">Oxford University Press. n.d. Frog, noun. <i>Oxford Advanced Learner’s Dictionary</i>. Retrieved December 17, 2026 from <a href="https://www.oxfordlearnersdictionaries.com/definition/english/frog">https://www.oxfordlearnersdictionaries.com/definition/english/frog</a></li>
+      </ol>
+    </section>
+  </div>
+</article>
+</main>
+
+<footer class="band"><p class="copyright">© 2026 Benjamin Gorman. All rights reserved.</p><p class="disclaimer">This paper is a joke. It was not pier reviewed, not even by frogs. If you have cited it in your own paper, I’m not sorry.</p></footer>
+
+<script>
+  // The phone menu, as on the homepage.
+  const nav = document.querySelector('nav');
+  const menu = nav.querySelector('.menu');
+  const setMenu = (open) => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); };
+  menu.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  nav.querySelectorAll('.items a').forEach((a) => a.addEventListener('click', () => setMenu(false)));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); } });
+  addEventListener('click', (e) => { if (!nav.contains(e.target)) setMenu(false); });
+
+  // The fly-catching loop plays while on screen, unless the visitor pauses it or asks for less motion.
+  const video = document.querySelector('.loop video');
+  const button = document.querySelector('.pause');
+  let wanted = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let seen = false;
+  const sync = () => (wanted && seen ? video.play().catch(() => {}) : video.pause());
+  video.addEventListener('play', () => (button.textContent = 'Pause'));
+  video.addEventListener('pause', () => (button.textContent = 'Play'));
+  button.addEventListener('click', () => { wanted = video.paused; seen = true; sync(); });
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; sync(); }, { threshold: 0.4 }).observe(video);
+
+  // Cite: the BibTeX in a dialog, to copy or download.
+  const cite = document.getElementById('cite');
+  document.querySelector('.cite').addEventListener('click', () => cite.showModal());
+  cite.querySelector('.close').addEventListener('click', () => cite.close());
+  cite.addEventListener('click', (e) => { if (e.target === cite) cite.close(); });
+  const copy = cite.querySelector('.copy');
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(cite.querySelector('code').textContent); copy.textContent = 'Copied'; }
+    catch { copy.textContent = 'Select the text to copy'; }
+    setTimeout(() => (copy.textContent = 'Copy BibTeX'), 2000);
+  });
+</script>
+</body>
+</html>

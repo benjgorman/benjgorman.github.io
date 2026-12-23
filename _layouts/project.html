@@ -19,7 +19,7 @@ partners and funding add to the facts panel, answer puts a direct answer under t
     {% if page.video %}
       <iframe src="{{ page.video }}" title="{{ page.title }} video" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
     {% elsif page.demo %}
-      <video src="{{ page.demo }}" autoplay loop muted playsinline controls preload="metadata" aria-label="{{ page.title }} demo"></video>
+      <video src="{{ page.demo }}" autoplay loop muted playsinline controls preload="metadata" aria-label="{% if page.demo_alt %}{{ page.demo_alt | escape }}{% else %}{{ page.title }} demo{% endif %}"></video>
     {% else %}
       <img src="{{ page.hero | default: page.image }}" alt="{{ page.thumb_alt }}">
     {% endif %}

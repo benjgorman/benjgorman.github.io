@@ -8,6 +8,8 @@ thumb_alt: "Three Frogs: a reasonable amount of productivity. Three smiling frog
 excerpt: "A reasonable amount of productivity."
 home_excerpt: "A to-do app with a limit: pick three tasks a day, and then you’ve done enough."
 category: "Personal Projects"
+role: "Concept, product design, development and testing"
+technologies: "React Native, Expo, TypeScript, SQLite, Claude Code"
 description: "Three Frogs is a playful to-do app for Android. Pick three tasks each day, finish them and enjoy your day."
 hero: false
 intro: false

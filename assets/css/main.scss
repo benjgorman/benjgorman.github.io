@@ -299,7 +299,7 @@ FOOTERS
 .footer-links a:focus-visible { outline: 3px solid $main-blue; outline-offset: 4px; }
 .footer .footer-small { max-width: 42rem; margin: 0 auto .5em; font-size: 12px; line-height: 1.5; color: #555; }
 // Darker than $main-blue, which only reaches 4.09:1 on the pale blue panels.
-.footer .footer-small a, .consult-contact .consult-email a { &:link, &:visited, &:hover, &:focus { color: #1b5fae; } }
+.footer .footer-small a, .consult-contact .consult-email a, .story-panel a { &:link, &:visited, &:hover, &:focus { color: #1b5fae; } }
 @media (prefers-reduced-motion: reduce) {
   .footer-links a { transition: none; }
   .footer-links a:hover { transform: none; }
@@ -695,7 +695,8 @@ $pale-blue: #eaf2ff;
 .consult-contact .consult-email { margin-top: .6em; }
 .consult-actions { display: flex; flex-direction: column; gap: .8em; padding-left: 1.2em; border-left: 1px solid #c3d2ee; }
 .consult-button, .consult-button:visited, .consult-button:hover, .consult-button:active { display: flex; align-items: center; gap: .6em; white-space: nowrap; padding: .6em 1em; border: 2px solid $bright-blue; border-radius: 10px; background: #fff; color: $bright-blue; text-shadow: none; }
-.consult-button:hover { text-decoration: none; background: $pale-blue; color: $bright-blue; }
+// Darker text for the pale blue, and a doubled class so the site-wide a:visited:hover colour can't undo it.
+.consult-button.consult-button:hover { text-decoration: none; background: $pale-blue; color: #1b5fae; }
 .consult-button svg { width: 24px; height: 24px; }
 // Doubled class so the site-wide a:visited:hover and a:focus colours can't turn the label blue on blue.
 .consult-button.consult-button-primary { &, &:visited, &:focus, &:active { background: $bright-blue; border-color: $bright-blue; color: #fff; text-shadow: none; } }
@@ -935,7 +936,8 @@ Marker handwriting and an arrow, drawn in once the visitor scrolls.
 @media only screen and (max-width: 700px) {
   /* Stacked layout: keep room under the coin so the note covers nothing. */
   .home .home-photo { padding-bottom: 48px; }
-  .coin-note { top: auto; bottom: 0; margin-top: 0; margin-left: -112px; }
+  /* It starts 112px left of centre, so on the narrowest screens it has to shrink to stay on the page. */
+  .coin-note { top: auto; bottom: 0; max-width: calc(50vw + 108px); margin-top: 0; margin-left: -112px; }
   /* The longer replies wrap inside the note rather than running off the screen. */
   .coin-note .coin-note-text { min-width: 0; white-space: normal; font-size: 1.15rem; line-height: 1.2; }
 }
@@ -1029,7 +1031,7 @@ PROJECT PAGES
 .project-facts div { flex: 1 1 0; min-width: 9rem; }
 .project-facts dt { font-family: Kreon, serif; font-size: 1rem; font-weight: 700; color: #4A4A4A; }
 .project-facts dd { margin: .2em 0 0; font-size: .95rem; }
-.project-body { padding: 1.8em 0 1em; font-size: 1.05rem; line-height: 1.65; }
+.project-body { padding: 1.8em 0 1em; font-size: 1.05rem; line-height: 1.65; overflow-wrap: break-word; }
 .project-body h2 { padding: .8em 0 .5em; }
 .project-body hr { display: none; }
 .project-body img, .project-body video { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 6px; }

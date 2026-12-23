@@ -15,4 +15,4 @@ summary: "Emoji are everywhere, but they can get in the way when a screen reader
 thumb: "/assets/images/project_images/emoji-thumbnail.png"
 ---
 ## CHI 2020 Presentation Recording
-<iframe class="wrap" width="560" height="315" src="https://www.youtube.com/embed/uIbPcZq6izk" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe class="wrap" width="560" height="315" src="https://www.youtube.com/embed/uIbPcZq6izk" title="Video: the CHI 2020 presentation on Emoji Accessibility" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

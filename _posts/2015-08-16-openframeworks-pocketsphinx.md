@@ -208,6 +208,4 @@ You can download the full example from Github, but remember you need to follow t
 
 Leave a comment and let me know if this all works out for you. I'll be adding a similar tutorial for getting microphone intput in to work as well.
 
-[Find this full example on Github.
-
-](https://github.com/benjgorman/ofSphinxExample)
+[Find this full example on Github.](https://github.com/benjgorman/ofSphinxExample)

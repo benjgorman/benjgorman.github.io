@@ -12,6 +12,6 @@ short-venue: "CHI 2017"
 doodle: "🧩"
 thumb: "/assets/images/publications/framework.jpg"
 ---
-<iframe src="//www.slideshare.net/slideshow/embed_code/key/aRP9MAG46KLdpI" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/bengorman/chi-2017-presentation" title="Chi 2017 presentation" target="_blank">CHI 2017 presentation</a> </strong> </div>
+<iframe src="//www.slideshare.net/slideshow/embed_code/key/aRP9MAG46KLdpI" title="Slides: the CHI 2017 presentation on Speechreading Acquisition Tools" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe> <div style="margin-bottom:5px"> <strong> <a href="//www.slideshare.net/bengorman/chi-2017-presentation" title="Chi 2017 presentation" target="_blank">CHI 2017 presentation</a> </strong> </div>
 
 <strong><a target="_blank" href="https://www.dropbox.com/s/qts1g2nguj6xixv/CHI_2017_Presentation.key?dl=0">Download the full Keynote</a></strong>

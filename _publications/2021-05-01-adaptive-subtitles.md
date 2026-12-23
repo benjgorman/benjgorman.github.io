@@ -15,4 +15,4 @@ summary: "What if you could choose whose lines are subtitled while you watch? Ou
 thumb: "/assets/images/project_images/adaptive-subs-thumb.png"
 ---
 ## CHI 2021 Presentation Recording
-<iframe class="wrap" width="560" height="315" src="https://www.youtube.com/embed/KVdB-1amzd4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe class="wrap" width="560" height="315" src="https://www.youtube.com/embed/KVdB-1amzd4" title="Video: the CHI 2021 presentation on Adaptive Subtitles" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

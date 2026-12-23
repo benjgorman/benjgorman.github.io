@@ -13,9 +13,9 @@ doodle: "🪞"
 thumb: "/assets/images/publications/mirrormirror.jpg"
 ---
 ## CHI 2018 Presentation Recording
-<iframe class="wrap" width="560" height="315" src="https://www.youtube.com/embed/ldKJsMhFbwE" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe class="wrap" width="560" height="315" src="https://www.youtube.com/embed/ldKJsMhFbwE" title="Video: the CHI 2018 presentation on MirrorMirror" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## CHI 2018 Presentation Slidedeck
-<iframe src="//www.slideshare.net/slideshow/embed_code/key/n3NDkE5UrV5FM5" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe>
+<iframe src="//www.slideshare.net/slideshow/embed_code/key/n3NDkE5UrV5FM5" title="Slides: the CHI 2018 presentation on MirrorMirror" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" style="border:1px solid #CCC; border-width:1px; margin-bottom:5px; max-width: 100%;" allowfullscreen> </iframe>
 
 <a href="https://www.slideshare.net/bengorman/mirrormirror-a-mobile-application-to-improve-speechreading-acquisition">Download CHI 2018 Slides</a>

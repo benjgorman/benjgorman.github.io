@@ -761,6 +761,7 @@ a.work-card:link, a.work-card:visited, a.work-card:hover, a.work-card:active { c
 .home .home-hero { grid-template-columns: 8fr 5fr; padding-top: .5em; padding-bottom: 2em; }
 .consult.home .home-hero .consult-title { font-size: unquote("clamp(2rem, 6vw, 2.5rem)"); margin-bottom: 1rem; }
 .home .home-role { font-size: .9rem; margin: 1em 0 1.3em; }
+.home .home-proof { margin-top: -.3em; }
 .home .home-actions { gap: 1em; }
 .home .home-actions .consult-button { min-width: 12em; padding-top: .65em; padding-bottom: .65em; }
 .home .consult-hero .consult-intro { max-width: none; }
@@ -1111,6 +1112,8 @@ PROJECT PAGES
 .project-body .footnote { font-size: .9rem; color: #555; }
 .big-stat { margin: 1.6em 0; padding: .9em 1.2em; background: #f1f6fd; border-radius: 10px; font-size: 1.25rem; line-height: 1.45; }
 .big-stat strong { display: block; font-family: Kreon, serif; font-size: 2.8rem; line-height: 1.1; color: $main-blue; }
+.stat-cards .link-card p strong { display: block; font-family: Kreon, serif; font-size: 2.2rem; line-height: 1.1; color: $main-blue; }
+.stat-cards .link-card p { margin-bottom: 1em; font-family: $font-family-sans-serif; font-size: .95rem; font-weight: 400; text-align: left; }
 .bar-chart { margin: 0 0 1.5em; }
 .bar-chart figcaption { margin-bottom: .8em; color: #555; }
 .project-body .bar-chart ul { list-style: none; margin: 0; padding: 0; }

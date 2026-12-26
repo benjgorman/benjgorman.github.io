@@ -275,7 +275,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 <div class="fp-doubts">
 <div class="fp-doubts-text">
 <h4>Where do the accessories stop?</h4>
-<p>I got a family member to try the app, and the dressed-up frogs were one of his favourite parts. The original draft had 24 of them, including a frog for going on a date. Only some made it into the app. Do I need a gardening frog? Is a meeting frog different from a call frog? What does a lecture frog even hold? They're all cute, but working out the right one from a task name is hard.</p>
+<p>I got a family member to try the app, and the dressed-up frogs were one of his favourite parts. The original draft had 24 of them, and only nine made it into the first version. There are now 35. The gardening frog has a watering can, the meeting frog has a laptop, and the lecture frog has a book, unless you're the one giving the lecture. They're all cute, but working out the right one from a task name is still hard. In testing, ‘Agree launch date with Ben’ got a love letter.</p>
 <h4>Will anyone find the growing frogs?</h4>
 <p>You can turn any task into a Big Frog yourself, and that's clear enough. But frogs also grow when you skip them, and I'm not sure people will discover that. It's a core part of the idea, so that's a bit of a problem.</p>
 <h4>Is three really three?</h4>
@@ -304,9 +304,9 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 
 <p><strong>Fancy making your task list a little froggier?</strong></p>
 
-<p>Three Frogs is <a href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs">out now on Android</a>. There's also a pond to play with.</p>
+<p>Three Frogs is <a href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs">out now on Android</a>.</p>
 
-<p class="fp-cta"><a class="fp-button fp-button-pond" href="/three-frogs/">Play with the pond</a></p>
+<p class="fp-cta"><a class="fp-button fp-button-pond" href="/three-frogs/">See how it works</a></p>
 
 <p class="fp-finale-next"><strong>Imagine what I could do with something other than frogs.</strong></p>
 

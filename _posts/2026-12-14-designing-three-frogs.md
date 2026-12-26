@@ -304,7 +304,7 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 
 <p><strong>Fancy making your task list a little froggier?</strong></p>
 
-<p>Three Frogs is coming soon to Android. Until then, there's a pond to play with.</p>
+<p>Three Frogs is <a href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs">out now on Android</a>. There's also a pond to play with.</p>
 
 <p class="fp-cta"><a class="fp-button fp-button-pond" href="/three-frogs/">Play with the pond</a></p>
 

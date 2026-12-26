@@ -42,7 +42,9 @@
   .brand { margin-right: auto; padding: 0; border-radius: 0.25rem; }
   .brand img { display: block; height: 2.1rem; width: auto; }
   nav a { color: var(--cream); font-weight: 700; text-decoration: none; font-size: 1rem; padding: 0.6rem 0; }
-  nav .soon { background: var(--cream); color: var(--ink); border-radius: 99px; padding: 0.35rem 0.9rem; font-weight: 700; font-size: 0.95rem; }
+  /* Google's badge, not to be recoloured, cropped or redrawn: its grey edge is part of it. */
+  nav .play { padding: 0; border-radius: 0.35rem; }
+  .play img { display: block; height: 2.5rem; width: auto; }
   /* On phones the three items fold into a menu that opens in the bar, pushing the page down rather than covering it (only with JavaScript; without it they stay in the bar). */
   .items { display: contents; }
   .stowaway { display: none; }
@@ -56,7 +58,8 @@
     .js .items { display: none; }
     .js .open .items { display: flex; flex-direction: column; align-items: flex-start; flex-basis: 100%; padding-bottom: 0.75rem; }
     .js .open .items a { display: block; width: 100%; padding: 0.75rem 0; font-size: 1.1rem; border-bottom: 1px solid rgb(247 244 232 / 0.15); }
-    .js .open .items .soon { margin-top: 1rem; }
+    .js .open .items .play { width: auto; margin-top: 1rem; padding: 0; border-bottom: 0; }
+    .js .open .items .play img { height: 3rem; }
     /* A frog sits at the bottom of the open menu, on the right, his feet just above its lower edge. */
     .js .open .items { position: relative; }
     .js .open .stowaway { display: block; position: absolute; right: 0; bottom: -0.6rem; width: 64px; }  /* his feet on the bar's lower edge: the bar has 0.5rem of padding below this, and the drawing a little space below his feet */
@@ -155,6 +158,9 @@
   .pause { font: 700 1rem Nunito, sans-serif; min-height: 44px; margin-top: 0.5rem; padding: 0 1.25rem; background: none; border: 0; color: var(--ink); text-decoration: underline; cursor: pointer; }
   .night { background: var(--ink); color: var(--cream); text-align: center; padding: 5rem 1.25rem 3rem; }
   .night a { color: #D6E8B0; font-weight: 700; }
+  .night .play { display: block; width: fit-content; margin: 1.5rem auto; border-radius: 0.5rem; }
+  .night .play img { height: 3.75rem; }
+  .night .play:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
   footer { margin-top: 3rem; font-size: 1rem; }
   .copyright { margin: 1rem 0 0; font-size: 0.875rem; opacity: 0.8; }
   /* The three frogs from the bottom of the app's Settings, at the same width. */
@@ -178,7 +184,7 @@
     <a href="#how">How it works</a>
     <a href="/three-frogs/frog-101/">Frog 101</a>
     <a href="/three-frogs/privacy/">Privacy</a>
-    <span class="soon">Soon on Google Play</span>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs"><img src="/three-frogs/assets/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="239" height="71" alt="Get it on Google Play"></a>
     <img class="stowaway" src="/three-frogs/assets/frogs/plain-look-left.svg" alt="">
   </div>
 </nav>
@@ -267,7 +273,8 @@
 <div class="night">
   <h2>No streaks, scores or accounts</h2>
   <p>Your frogs stay on your phone.</p>
-  <p><em>Coming soon to Android. Not available on Amphroid. Until then, you can play with the pond at the top.</em></p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs"><img src="/three-frogs/assets/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="239" height="71" alt="Get it on Google Play"></a>
+  <p><em>Out now on Android. Not available on Amphroid.</em></p>
   <footer>
     <a href="/three-frogs/privacy/">Privacy policy</a><br>
     Made by <a href="https://benjgorman.com">Benjamin Gorman</a>. Say hello: <a href="mailto:hello@benjgorman.com">hello@benjgorman.com</a>

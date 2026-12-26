@@ -19,7 +19,7 @@ intro: false
 <div class="app-intro-text">
 <p>Three Frogs is a to-do app with a limit. You pick three tasks each day, and each one becomes a frog on its own lily pad. Finish a task and its frog jumps into the pond. Finish all three and the sun sets: you’ve done enough.</p>
 <p>Keep putting a task off and its frog gets bigger. You can tackle a Big Frog in one go, or divide it into smaller tasks.</p>
-<p>There are no streaks, scores or accounts. It’s coming soon to Google Play, for Android.</p>
+<p>There are no streaks, scores or accounts. It’s out now on <a href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs">Google Play</a>, for Android.</p>
 </div>
 <figure class="app-intro-video">
 <video id="frogs-demo" src="/three-frogs/assets/videos/done.mp4" poster="/three-frogs/assets/videos/done.jpg" width="590" height="1344" muted loop playsinline controls preload="metadata" aria-label="Screen recording: three frogs are ticked off one at a time, each jumps into the pond, and the sky turns to sunset with “You’ve done enough.”"></video>

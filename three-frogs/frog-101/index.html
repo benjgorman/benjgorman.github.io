@@ -34,7 +34,9 @@
   .brand img { display: block; height: 2.1rem; width: auto; }
   nav a { color: var(--cream); font-weight: 700; text-decoration: none; font-size: 1rem; padding: 0.6rem 0; }
   nav a[aria-current] { text-decoration: underline; text-underline-offset: 0.3em; }
-  nav .soon { background: var(--cream); color: var(--ink); border-radius: 99px; padding: 0.35rem 0.9rem; font-weight: 700; font-size: 0.95rem; }
+  /* Google's badge, not to be recoloured, cropped or redrawn: its grey edge is part of it. */
+  nav .play { padding: 0; border-radius: 0.35rem; }
+  .play img { display: block; height: 2.5rem; width: auto; }
   .items { display: contents; }
   .stowaway { display: none; }
   .menu { display: none; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 0.9rem; font: 700 1rem Nunito, sans-serif; color: var(--cream); background: none; border: 2px solid rgb(247 244 232 / 0.5); border-radius: 99px; cursor: pointer; }
@@ -47,7 +49,8 @@
     .js .items { display: none; }
     .js .open .items { display: flex; flex-direction: column; align-items: flex-start; flex-basis: 100%; padding-bottom: 0.75rem; position: relative; }
     .js .open .items a { display: block; width: 100%; padding: 0.75rem 0; font-size: 1.1rem; border-bottom: 1px solid rgb(247 244 232 / 0.15); }
-    .js .open .items .soon { margin-top: 1rem; }
+    .js .open .items .play { width: auto; margin-top: 1rem; padding: 0; border-bottom: 0; }
+    .js .open .items .play img { height: 3rem; }
     .js .open .stowaway { display: block; position: absolute; right: 0; bottom: -0.6rem; width: 64px; }
   }
 
@@ -176,7 +179,7 @@
     <a href="/three-frogs/#how">How it works</a>
     <a href="/three-frogs/frog-101/" aria-current="page">Frog 101</a>
     <a href="/three-frogs/privacy/">Privacy</a>
-    <span class="soon">Soon on Google Play</span>
+    <a class="play" href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs"><img src="/three-frogs/assets/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="239" height="71" alt="Get it on Google Play"></a>
     <img class="stowaway" src="/three-frogs/assets/frogs/plain-look-left.svg" alt="">
   </div>
 </nav>

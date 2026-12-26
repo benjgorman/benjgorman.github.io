@@ -283,12 +283,12 @@ excerpt: "A peek at the development of my slightly froggy to-do app and why some
 </div>
 <figure class="fp-draft-frogs">
 <div class="fp-draft-grid">
-<div class="fp-snap fp-tl"><img src="/assets/images/post_images/threefrogs-draft-date.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Date, with a flat mouth, holding an envelope sealed with a red heart."></div>
-<div class="fp-snap fp-tr"><img src="/assets/images/post_images/threefrogs-draft-party.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Party, wearing a striped party hat among confetti and looking unmoved."></div>
-<div class="fp-snap fp-tr"><img src="/assets/images/post_images/threefrogs-draft-rest.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Rest, in a nightcap, hugging a pillow."></div>
-<div class="fp-snap fp-tl"><img src="/assets/images/post_images/threefrogs-draft-wildcard.jpg" width="176" height="244" loading="lazy" alt="Draft frog labelled Wildcard, with a large question mark above its head."></div>
+<div class="fp-snap fp-tl"><img src="/assets/images/post_images/threefrogs-draft-date.jpg" width="176" height="244" loading="lazy" alt="The first draft of the Date frog, with a flat mouth, holding an envelope sealed with a red heart."></div>
+<div class="fp-snap fp-tr"><img src="/assets/images/post_images/threefrogs-new-date.jpg" width="176" height="244" loading="lazy" alt="The Date frog in the app now, just as deadpan, holding its love letter in one paw, with a lipstick kiss on its cheek."></div>
+<div class="fp-snap fp-tr"><img src="/assets/images/post_images/threefrogs-draft-rest.jpg" width="176" height="244" loading="lazy" alt="The first draft of the Rest frog, in a pale green nightcap that covers one eye, behind a big pillow."></div>
+<div class="fp-snap fp-tl"><img src="/assets/images/post_images/threefrogs-new-rest.jpg" width="176" height="244" loading="lazy" alt="The Rest frog in the app now, in a blue nightcap with both eyes showing, hugging a smaller pillow."></div>
 </div>
-<figcaption>Four of the original 24</figcaption>
+<figcaption>Before and after</figcaption>
 </figure>
 </div>
 </section>

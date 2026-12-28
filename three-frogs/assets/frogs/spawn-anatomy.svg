@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="710" viewBox="0 0 760 710" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" stroke-linejoin="round">
+<rect width="760" height="710" fill="#fff"/>
+<path d="M20 262 q14.67 -5 29.33 0 q14.67 5 29.33 0 q14.67 -5 29.33 0" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M44 274 q17 -5 34 0 q17 5 34 0" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M12 288 q14.67 -5 29.33 0 q14.67 5 29.33 0 q14.67 -5 29.33 0" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M640 256 q12.75 -5 25.5 0 q12.75 5 25.5 0 q12.75 -5 25.5 0 q12.75 5 25.5 0" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M632 269 q14 -5 28 0 q14 5 28 0 q14 -5 28 0" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M646 283 q12.75 -5 25.5 0 q12.75 5 25.5 0 q12.75 -5 25.5 0 q12.75 5 25.5 0" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<path d="M628 297 q15.5 -5 31 0 q15.5 5 31 0" fill="none" stroke="#8a8a8a" stroke-width="1.5"/>
+<g transform="translate(122 150) scale(3.6000)"><path d="M111 9 C99 6 84 5 70 5 C32 5 3 16 3 30 C3 44 33 53 72 53 C109 53 140 43 140 30 C140 26 138 23 134 20 L77 25 Z" fill="#AECB7D" stroke="#7FA552" stroke-width="3.3" stroke-linejoin="round"/><g fill="none" stroke="#7FA552" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity=".7"><path d="M77 25 Q51 28 20 31"/><path d="M56 27 L35 19"/><path d="M56 27 L41 40"/><path d="M77 25 L61 13"/><path d="M77 25 Q77 35 75 44"/><path d="M95 23 L112 36"/></g></g>
+<circle cx="259.15" cy="242.85" r="36.2" fill="#E8F2E0" fill-opacity=".85" stroke="#C9DDB8" stroke-width="3.84"/><circle cx="258.42" cy="234.16" r="8.69" fill="#233D30"/>
+<circle cx="315.13" cy="224.06" r="36.2" fill="#E8F2E0" fill-opacity=".85" stroke="#C9DDB8" stroke-width="3.84"/><circle cx="307.89" cy="218.63" r="8.69" fill="#233D30"/>
+<circle cx="371.12" cy="242.85" r="36.2" fill="#E8F2E0" fill-opacity=".85" stroke="#C9DDB8" stroke-width="3.84"/><circle cx="378.36" cy="236.33" r="8.69" fill="#233D30"/>
+<circle cx="287.14" cy="284.19" r="36.2" fill="#E8F2E0" fill-opacity=".85" stroke="#C9DDB8" stroke-width="3.84"/><circle cx="281.71" cy="291.43" r="8.69" fill="#233D30"/>
+<circle cx="343.13" cy="284.19" r="36.2" fill="#E8F2E0" fill-opacity=".85" stroke="#C9DDB8" stroke-width="3.84"/><circle cx="347.47" cy="276.23" r="8.69" fill="#233D30"/>
+<circle cx="399.11" cy="284.19" r="36.2" fill="#E8F2E0" fill-opacity=".85" stroke="#C9DDB8" stroke-width="3.84"/><circle cx="391.15" cy="287.81" r="8.69" fill="#233D30"/>
+<g transform="translate(352 536) scale(2)"><path d="M14 -12 C40 -22 34 -48 60 -56 C66 -28 48 8 18 16 Z" fill="#1A2A21" fill-opacity=".25" stroke="#1A2A21" stroke-opacity=".45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 -10 C36 -14 44 -28 54 -46 C50 -24 40 -4 20 8 Z" fill="#1A2A21" fill-opacity=".6"/><ellipse cx="0" cy="0" rx="33" ry="28" fill="#5F8F4C" stroke="#1A2A21" stroke-width="2.4"/><circle cx="-13" cy="-7" r="10" fill="#fff"/><circle cx="-13" cy="-6" r="4.5" fill="#233D30"/><circle cx="13" cy="-7" r="10" fill="#fff"/><circle cx="13" cy="-6" r="4.5" fill="#233D30"/><path d="M-10 9 Q0 21 10 9" fill="none" stroke="#233D30" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="12" y="46" text-anchor="start" font-size="25">Jelly</text>
+<path d="M74 58 236.7 220.41" stroke="#000" stroke-width="5" fill="none"/>
+<text x="330" y="46" text-anchor="start" font-size="25">Embryo</text>
+<path d="M364 58 311.89 212.63" stroke="#000" stroke-width="5" fill="none"/>
+<text x="748" y="74" text-anchor="end" font-size="25">Frogspawn</text>
+<text x="748" y="102" text-anchor="end" font-size="25">(Egg Mass)</text>
+<path d="M664 114 424.45 259.58" stroke="#000" stroke-width="5" fill="none"/>
+<text x="748" y="206" text-anchor="end" font-size="25">Water</text>
+<text x="748" y="234" text-anchor="end" font-size="25">Surface</text>
+<path d="M704 240 692 262" stroke="#000" stroke-width="5" fill="none"/>
+<text x="12" y="392" text-anchor="start" font-size="25">Lily Pad</text>
+<path d="M92 368 166 316" stroke="#000" stroke-width="5" fill="none"/>
+<text x="12" y="468" text-anchor="start" font-size="25">Eye</text>
+<path d="M62 468 284 518" stroke="#000" stroke-width="5" fill="none"/>
+<path d="M283 517.8 L308 522" stroke="#000" stroke-width="2" fill="none"/>
+<text x="12" y="624" text-anchor="start" font-size="25">Mouth</text>
+<path d="M94 612 291 567.2" stroke="#000" stroke-width="5" fill="none"/>
+<path d="M290 567.6 L328 557" stroke="#000" stroke-width="2" fill="none"/>
+<text x="748" y="434" text-anchor="end" font-size="25">Tail Fin</text>
+<path d="M644 428 474 448" stroke="#000" stroke-width="5" fill="none"/>
+<text x="748" y="528" text-anchor="end" font-size="25">Tail Muscle</text>
+<path d="M596 518 467 498" stroke="#000" stroke-width="5" fill="none"/>
+<path d="M468 498 L441 496" stroke="#000" stroke-width="2" fill="none"/>
+<path d="M284 638 V664 H416 V638" stroke="#808080" stroke-width="5" fill="none"/>
+<text x="350.0" y="694" text-anchor="middle" font-size="22">Body</text>
+<path d="M430 638 V664 H476 V638" stroke="#808080" stroke-width="5" fill="none"/>
+<text x="453.0" y="694" text-anchor="middle" font-size="22">Tail</text>
+</svg>

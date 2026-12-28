@@ -78,6 +78,7 @@
   .ccs .label, .keywords .label { font-weight: 700; }
   .columns { column-count: 2; column-gap: 2.1rem; }
   .columns h2:first-child { margin-top: 0; }
+  .columns .acknowledgments h2 { margin-top: 1.1rem; }
   .columns.end { margin-top: 1.1rem; }
   .paper .notice { margin: 1.5rem 0 0; padding-top: 0.5rem; border-top: 0.5px solid #111; width: min(100%, 24rem); font-size: 0.72rem; line-height: 1.3; text-align: left; break-inside: avoid; }
   .contributions { margin: 0 0 0.5rem; padding-left: 1.4rem; }
@@ -96,14 +97,35 @@
   .scene .pad { width: 150px; bottom: 1.25rem; }
   /* A frog's feet sit 18px above the bottom of a 150px pad, as on the homepage. */
   .scene .frog { bottom: calc(1.25rem + 18px); }
-  .sleeping { height: 8.5rem; }
-  .sleeping .frog { width: 100px; }
+  .resting { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px; background: #fff; }
+  .panel { position: relative; }
+  .panel img { display: block; width: 100%; height: auto; }
+  .panel .label { position: absolute; top: 0.2rem; left: 0.45rem; font-size: 0.85rem; font-weight: 700; }
+  .night .label { color: #F4EEDF; }
   /* The Goliath illustration: the usual pad, a frog several times too big for it. */
   .goliath { height: 22rem; }
-  .goliath .frog { width: min(26rem, 88%); bottom: calc(1.25rem + 30px); }  /* feet on the back half of the pad, so the little pad shows beneath him */
+  .goliath .frog { width: min(24.5rem, 86%); bottom: calc(1.25rem + 30px); }  /* feet on the back half of the pad, so the little pad shows beneath him */
   figure video { display: block; width: 100%; height: auto; }
+  .drawing img { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0 auto; }
   .pause { font: 700 0.85rem "Libertinus Sans", "Helvetica Neue", Arial, sans-serif; display: block; min-height: 44px; margin: -0.25rem auto 0; padding: 0 1rem; background: none; border: 0; color: #1F5F99; text-decoration: underline; cursor: pointer; }
   .pause:focus-visible { outline: 2px solid #1F5F99; outline-offset: 2px; }
+
+  /* Footnotes: under their section on screen, at the foot of the column on paper. */
+  .paper sup { font-size: 0.7em; line-height: 0; }
+  .paper .fn, .paper .back { color: #1F5F99; text-decoration: none; }
+  .footnotes { margin: 0.75rem 0; padding-top: 0.4rem; border-top: 0.5px solid #111; }
+  .paper .footnote { margin: 0 0 0.35rem; font-size: 0.82rem; line-height: 1.3; text-align: left; }
+  .real-citation { width: min(100%, 24rem); margin: 1.5rem 0 0; }
+  .footnote:target { background: #FFF6C9; }
+  .footnote, .fn { scroll-margin-top: 6rem; }
+
+  /* Tables, as in ACM papers: caption above, three rules and no box. */
+  .paper table { width: 100%; margin: 0.75rem 0 1rem; border-collapse: collapse; border-bottom: 1px solid #111; font-size: 0.85rem; line-height: 1.3; break-inside: avoid; }
+  .paper caption { margin-bottom: 0.45rem; text-align: left; }
+  .paper caption b { font-family: "Libertinus Sans", "Helvetica Neue", Arial, sans-serif; }
+  .paper th, .paper td { padding: 0.12rem 0.25rem; font-weight: 400; text-align: left; }
+  .paper thead th { font-weight: 700; border-top: 1px solid #111; border-bottom: 1px solid #111; }
+  .paper thead th:last-child, .paper td { text-align: right; }
 
   .references { font-size: 0.82rem; line-height: 1.3; }
   .references ol { list-style: none; padding: 0; margin: 0; counter-reset: ref; }
@@ -148,22 +170,45 @@
   dialog pre { margin: 0 0 1rem; padding: 1rem; overflow-x: auto; background: #fff; border-radius: 0.5rem; font-size: 0.85rem; line-height: 1.5; }
   dialog .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
   dialog .actions a { margin-right: auto; color: var(--action); font-weight: 700; }
-  .print-only { display: none; }
+  .storyboard { display: none; }
 
   /* The printed paper, from which the PDF is made: US Letter, two columns, nothing of the website around it. */
   @page { size: letter; margin: 0.75in 0.7in; }
   @media print {
     nav, .tools, dialog, .band, .pause, figure video { display: none !important; }
     body, main { background: #fff; padding: 0; }
-    .paper { max-width: none; padding: 0; box-shadow: none; font-size: 9pt; line-height: 1.3; }
-    .paper h1 { font-size: 17pt; }
-    .print-only { display: block; width: 100%; height: auto; }
+    .paper { max-width: none; padding: 0; box-shadow: none; font-size: 9pt; line-height: 1.22; }
+    .paper h1 { font-size: 17pt; margin-bottom: 0.7rem; }
+    .paper .authors { margin-bottom: 1rem; }
+    .acmref { margin-bottom: 1rem; }
+    .loop { column-span: all; }
+    .storyboard { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: #fff; }
+    .panel .label { top: 2pt; left: 4pt; font-size: 8pt; }
+    .panel .time { font-weight: 400; }
     .scene { height: 1.7in; }
-    .goliath { height: 2.9in; }
-    .goliath .frog { width: 3.6in; }
-    .sleeping { height: 1.3in; }
+    .paper figure.wide + h2 { margin-top: 0; }
+    .goliath { height: 3.0in; }
+    .goliath .frog { width: 3.15in; }
     .paper a { text-decoration: none; }
     .columns { column-fill: balance; }
+    /* Used twice: Section 2 starts page 1's second column, which leaves room for the permissions notice under Section 1; and Section 9 and Figure 6 fill one column, Section 10 and the acknowledgments the next. */
+    .next-column { break-before: column; }
+    .columns.end { break-before: page; margin-top: 0; }
+    .references { font-size: 7.5pt; }
+    .ccs, .keywords, .acmref { font-size: 8.5pt; }
+    .next-column + p, .paper p:has(+ .contributions) { text-wrap: wrap; }
+    /* Page 1 ends as an ACM paper's does: the permissions notice at the foot of the first column, the footnotes at the foot of the second. Section 3 starts page 2 to make room. Both are placed by hand: check they still clear the text if Sections 1 or 2 change length. */
+    .new-page { break-before: column; }
+    .paper .at-top { margin-top: 0; }
+    .paper { position: relative; }
+    .footnotes { position: absolute; top: 8.13in; right: 0; width: calc(50% - 1.05rem); margin: 0; padding-top: 3pt; }
+    /* The third footnote follows the references, a column wide. */
+    .footnotes.real-citation { position: static; width: calc(50% - 1.05rem); margin: 0.3in 0 0; }
+    .real-citation a { white-space: nowrap; }
+    .paper .notice { position: absolute; top: 8.61in; left: 0; width: calc(50% - 1.05rem); margin: 0; padding-top: 3pt; font-size: 7pt; line-height: 1.22; }
+    .paper .footnote { margin-bottom: 2pt; font-size: 7.5pt; line-height: 1.25; }
+    .paper .back { display: none; }
+    .paper table, figcaption { font-size: 8pt; }
   }
 
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -212,85 +257,145 @@
 
   <section class="abstract" aria-labelledby="abstract">
     <h2 id="abstract">Abstract</h2>
-    <p>Frogs are among the world’s most recognisable amphibians, yet they remain underexplored in the context of personal productivity. In this paper, we review the existing literature (<i>N</i>&nbsp;=&nbsp;8) on frog anatomy, diet, rest and reproduction, and on the frog’s long-standing relationship with the lily pad. We find that frogs breathe partly through their skin, eat mostly invertebrates, rest when they need to, and do not require a separate lily pad for each task. Evidence on whether frogs procrastinate remains inconclusive. Our findings suggest that frogs already practise a reasonable amount of productivity. We discuss implications for design, and for frogs. In summary: everything you need to know about frogs. Well, some things.</p>
+    <p>Frogs are among the world’s most recognisable amphibians, yet they remain underexplored in the context of personal productivity. In this paper, we review the existing literature (<i>N</i>&nbsp;=&nbsp;27) on frog anatomy, seating, diet, rest and reproduction, and on the frog’s long-standing relationship with the lily pad. We find that frogs breathe partly through their skin, eat mostly invertebrates, rest when they need to, and do not require a separate lily pad for each task. Evidence on whether frogs procrastinate remains inconclusive. Our findings suggest that frogs already practise a reasonable amount of productivity. We discuss implications for design, and for frogs. In summary: everything you need to know about frogs. Well, some things.</p>
   </section>
   <p class="ccs"><span class="label sans">CCS Concepts:</span> •&nbsp;<b>Human-centered computing</b> → <b>Amphibian–computer interaction</b>; Empirical studies in lily pad design; Touch screens, webbed; •&nbsp;<b>Hardware</b> → Tongue-based input devices; •&nbsp;<b>Information systems</b> → Task hopping; •&nbsp;<b>Applied computing</b> → Metamorphosis; •&nbsp;<b>Social and professional topics</b> → Procrastination (insufficient evidence).</p>
   <p class="keywords"><span class="label sans">Keywords:</span> frogs, lily pads, productivity</p>
-  <p class="acmref"><span class="label sans">AFM Reference Format:</span>Benjamin M. Gorman. 2026. Frog 101: Understanding Frogs ‘in the Wild’. In <i>Proceedings of the Conference on Reasonable Outputs and Amphibian Knowledge (CROAK ’26), December 17, 2026, The Pond.</i> Association for Frog Machinery, The Pond, 3 pages. https://doi.org/10.FROG/0003</p>
+  <p class="acmref"><span class="label sans">AFM Reference Format:</span>Benjamin M. Gorman. 2026. Frog 101: Understanding Frogs ‘in the Wild’. In <i>Proceedings of the Conference on Reasonable Outputs and Amphibian Knowledge (CROAK ’26), December 28, 2026, The Pond.</i> Association for Frog Machinery, The Pond, 5 pages. https://doi.org/10.FROG/0003</p>
 
   <div class="columns">
     <h2><span class="n">1</span>Introduction</h2>
     <p>Frogs have coexisted with humans for millennia, yet they remain largely absent from the HCI literature. While a great deal of research has examined how people manage their tasks, comparatively little attention has been paid to the amphibians those tasks are increasingly named after. As productivity tools adopt frog-based metaphors, understanding the frog itself becomes not only timely but, arguably, overdue.</p>
     <p>Frogs also raise pressing socio-technical questions. They occupy liminal spaces between land and water. They undergo radical, irreversible transitions in form. They rarely, if ever, check their email. Such characteristics invite us to reconsider prevailing assumptions about what it means to be productive, and who, or what, productivity is for.</p>
-    <p>Following recent calls in HCI to look beyond the human, we adopt a frog-centred approach. This paper makes three contributions:</p>
+    <p>Following recent calls in HCI to look beyond the human, we adopt a frog-centred approach. This paper makes three contri&shy;butions:</p>
     <ol class="contributions">
-      <li>a synthesis of current knowledge on frogs, drawn from the literature (<i>N</i>&nbsp;=&nbsp;8);</li>
+      <li>a synthesis of current knowledge on frogs, drawn from the literature (<i>N</i>&nbsp;=&nbsp;27);</li>
       <li>an analysis of lily pad use, including the finding that one pad is generally sufficient;</li>
       <li>implications for the design of amphibian–computer interaction, chief among them that Three Frogs does not yet support Amphroid.</li>
     </ol>
-    <p>The remainder of this paper is structured as follows. Section&nbsp;2 provides background on what a frog is. Sections&nbsp;3 to 8 address lily pads, size, procrastination, rest, diet and reproduction. Section&nbsp;9 considers whether frogs can use Three Frogs.</p>
+    <p>The remainder of this paper is structured as follows. Section&nbsp;2 provides background on what a frog is. Sections&nbsp;3 to 9 address seating, lily pads, size, procrastination, rest, diet and reproduction. Section&nbsp;10 considers whether frogs can use Three Frogs.</p>
 
-    <h2><span class="n">2</span>Background</h2>
+    <h2 class="next-column at-top"><span class="n">2</span>Background</h2>
     <h3><span class="n">2.1</span>What is a frog?</h3>
     <p>The <i>Oxford Advanced Learner’s Dictionary</i> defines a frog as “a small animal with smooth skin, that lives both on land and in water” <a class="ref" href="#ref-8" aria-label="Reference 8">[8]</a>.</p>
-    <p>Frogs are amphibians. They typically have four legs, excellent jumping abilities and very little interest in productivity.</p>
-    <p>Their permeable skin allows them to absorb water and breathe through their skin as well as their lungs. <a class="ref" href="#ref-1" aria-label="Reference 1">[1]</a></p>
+    <p>Frogs are amphibians.<sup><a class="fn" id="fnref-1" href="#fn-1" aria-label="Footnote 1">1</a></sup> They typically have four legs (Figure&nbsp;1), excellent jumping abilities and very little reported interest in productivity.</p>
+    <p>Their permeable skin allows them to absorb water and breathe through their skin as well as their lungs <a class="ref" href="#ref-1" aria-label="Reference 1">[1]</a>.</p>
+    <figure class="drawing">
+      <img src="/three-frogs/assets/frogs/frog-anatomy.svg" width="760" height="424" alt="Pen-and-ink drawing of the pale green frog from the Three Frogs app, with a dark outline and light hatching. He sits facing forwards, smiling. A single line points to him, labelled: frog.">
+      <figcaption><b>Figure 1:</b> A typical frog. In this case he is smiling and green. Nostrils too small to be visible on a touchscreen.</figcaption>
+    </figure>
+    <div class="footnotes">
+      <p class="footnote" id="fn-1"><sup>1</sup> Frogs are amphibians, yes. So are toads. Are frogs and toads the same thing? No. Every toad is technically a frog, but not every frog is a toad <a class="ref" href="#ref-1" aria-label="Reference 1">[1]</a>. Toads are therefore entitled to sit on anything in Section&nbsp;3. Frogs, strictly speaking, have no claim to the toadstool, but they prefer lily pads anyway, as explained in Section&nbsp;3.<sup><a class="fn" id="fnref-2" href="#fn-2" aria-label="Footnote 2">2</a></sup> <a class="back" href="#fnref-1" aria-label="Back to the text">↩</a></p>
+      <p class="footnote" id="fn-2"><sup>2</sup> Readers may ask why the app is not called Three Toads, which alliterates. It does so only on paper. Out loud, ‘Three Frogs’ comes closer: in one listening test, with enough background noise, people heard ‘th’ as ‘f’ more often than as ‘th’ <a class="ref" href="#ref-26" aria-label="Reference 26">[26]</a>, and in some London accents the app is already called Free Frogs <a class="ref" href="#ref-27" aria-label="Reference 27">[27]</a>. Frogs are also funnier. <a class="back" href="#fnref-2" aria-label="Back to footnote 1">↩</a></p>
+    </div>
 
-    <h2><span class="n">3</span>Why do frogs sit on lily pads?</h2>
-    <p>Lily pads can provide frogs with somewhere to rest above the surface of the water. Pond vegetation also provides shelter from predators. <a class="ref" href="#ref-2" aria-label="Reference 2">[2]</a></p>
-    <p>Frogs do not generally require a separate lily pad for each task.</p>
+    <h2 class="new-page at-top"><span class="n">3</span>What do frogs sit on? Do frogs sit on lily pads?</h2>
+    <p>To be blunt, yes, of course they do (also shown in Figures&nbsp;3, 4 and 5). The mink frog (<i>Lithobates septentrionalis</i>) uses lily pads as “stepping stones” for basking, feeding and shelter, and gets about by hopping from pad to pad <a class="ref" href="#ref-9" aria-label="Reference 9">[9]</a>. They are not, however, the only seating available. Depending on species and habitat, frogs may also be found on logs <a class="ref" href="#ref-10" aria-label="Reference 10">[10]</a>, on rocks <a class="ref" href="#ref-11" aria-label="Reference 11">[11]</a>, among deep leaf litter <a class="ref" href="#ref-12" aria-label="Reference 12">[12]</a> or perched on other vegetation <a class="ref" href="#ref-13" aria-label="Reference 13">[13]</a>.</p>
 
-    <h2><span class="n">4</span>How big can frogs get?</h2>
-    <p>The Goliath frog (<i>Conraua goliath</i>) is the world’s largest living frog. It can reach approximately 32&nbsp;cm in length and weigh up to 3.3&nbsp;kg. <a class="ref" href="#ref-3" aria-label="Reference 3">[3]</a></p>
+    <h3><span class="n">3.1</span>Natural seating</h3>
+    <p>The best-known natural seat is the lily pad, whose anatomy is shown in Figure&nbsp;2.</p>
+    <figure class="drawing">
+      <img src="/three-frogs/assets/frogs/pad-anatomy.svg" width="760" height="944" alt="Labelled line drawing of a water lily, in the style of an anatomical diagram. A pale green lily pad floats in the centre, with a flower behind it and a stalk running down to a rhizome with roots. Labels: petals; stamens; frog seating area, a dashed oval on the pad; fly; sinus, the notch in the pad; splash zone; margin, the edge of the pad; midrib; vein; future seating, a young leaf still rolled up; petiole (stalk); rhizome; roots. Brackets underneath divide the pad into outer pad, inner pad and outer pad.">
+      <figcaption><b>Figure 2:</b> Anatomy of the lily pad. Not to scale. The seating area was vacant at the time of drawing.</figcaption>
+    </figure>
+    <p>The most detailed seating census we found, in a search that was not exhaustive, is Hedeen’s 1970 doctoral thesis on the mink frog <a class="ref" href="#ref-10" aria-label="Reference 10">[10]</a>. It records the resting places of 311 frogs on a Minnesota lake over six weeks in the summer of 1966 (Table&nbsp;1). Most were sitting on sedge. Only three were sitting on a lily pad. We consider three frogs to be the correct number.</p>
+    <table>
+      <caption><b>Table 1:</b> What 311 mink frogs were sitting on. Adapted from Hedeen <a class="ref" href="#ref-10" aria-label="Reference 10">[10]</a>. Two frogs were recorded as resting on water, which we have chosen not to question.</caption>
+      <thead><tr><th scope="col">Seat</th><th scope="col">Frogs</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Sedge (<i>Carex</i> spp.)</th><td>200</td></tr>
+        <tr><th scope="row">Vegetation mat</th><td>52</td></tr>
+        <tr><th scope="row">Upside-down sedge island</th><td>26</td></tr>
+        <tr><th scope="row">Moss (Bryophyta)</th><td>13</td></tr>
+        <tr><th scope="row">Log</th><td>11</td></tr>
+        <tr><th scope="row">Lily pad (<i>Nymphaea tuberosa</i>)</th><td>3</td></tr>
+        <tr><th scope="row">Iris (<i>Iris versicolor</i>)</th><td>2</td></tr>
+        <tr><th scope="row">Water</th><td>2</td></tr>
+        <tr><th scope="row">Bulrush (<i>Typha latifolia</i>)</th><td>1</td></tr>
+        <tr><th scope="row">Bogbean (<i>Menyanthes trifoliata</i>)</th><td>1</td></tr>
+      </tbody>
+    </table>
+    <p>This should not be mistaken for a poor review of the lily pad. The frogs used whatever was locally available, and nearly three-quarters of the places where mink frogs were seen had no water lilies at all <a class="ref" href="#ref-10" aria-label="Reference 10">[10]</a>. The thesis does not report whether a couch was available.</p>
+    <p>Other species have made other arrangements. Male water lily frogs (<i>Hyperolius pusillus</i>) gather in dense choruses on floating vegetation, and the eggs are laid between overlapping lily leaves <a class="ref" href="#ref-14" aria-label="Reference 14">[14]</a>. In the floating meadows of the central Amazon, each of 15 species was found to call from particular types of vegetation <a class="ref" href="#ref-15" aria-label="Reference 15">[15]</a>, which suggests that frogs, too, have a usual seat. Floating mats of plants, water lilies among them, give frogs cover and somewhere to rest <a class="ref" href="#ref-16" aria-label="Reference 16">[16]</a>, and plants in general have a strong influence on where amphibians live and how well they do <a class="ref" href="#ref-17" aria-label="Reference 17">[17]</a>.</p>
+    <p>Sitting may also begin early. Three striped marsh frog tadpoles (<i>Limnodynastes peronii</i>) have been seen resting on top of floating water fern and duckweed, despite not yet having legs <a class="ref" href="#ref-18" aria-label="Reference 18">[18]</a>. The authors describe their findings as preliminary. None of the tadpoles was on a lily pad.</p>
+
+    <h3><span class="n">3.2</span>Structural considerations</h3>
+    <p>Whether a lily pad makes a good seat depends partly on its size, and partly on how much frog is involved. The leaves of giant Amazonian water lilies (<i>Victoria</i>) can grow to three metres across and support the weight of a small child <a class="ref" href="#ref-19" aria-label="Reference 19">[19</a>, <a class="ref" href="#ref-20" aria-label="Reference 20">20]</a>. Their branching veins hold up a very large leaf using relatively little material <a class="ref" href="#ref-19" aria-label="Reference 19">[19]</a>, and air trapped between the ribs underneath helps them to float <a class="ref" href="#ref-20" aria-label="Reference 20">[20]</a>. This research was not undertaken with frogs in mind, and its results should not be applied to ordinary lily pads (but see Figure&nbsp;3).</p>
+    <p>Branches present a different problem. In one laboratory study, tree frogs jumping to a wooden stick sometimes caught it with only their toes and cartwheeled around it, at an estimated force of up to fourteen times their body weight <a class="ref" href="#ref-21" aria-label="Reference 21">[21]</a>. We do not classify this as sitting.</p>
+
+    <h3><span class="n">3.3</span>Furniture</h3>
+    <p>Anecdotal and representational evidence suggests that the amphibian seating repertoire may extend to couches, park benches and, occasionally, tiny mushrooms. These observations come mostly from illustrations, staged photographs and garden ornaments, and should be interpreted with caution.</p>
+    <p>The couch potentially offers superior cushioning, but its limited availability in natural wetlands remains a significant barrier to widespread adoption. The evidence on soft seating is also mixed. When tree frogs jump from a perch that gives beneath them, they take off more slowly than from a flat surface, but much the same however soft the perch <a class="ref" href="#ref-22" aria-label="Reference 22">[22]</a>; the give also appears to disrupt the way their legs store energy <a class="ref" href="#ref-23" aria-label="Reference 23">[23]</a>. Neither study used a couch.</p>
+    <p>Park benches offer considerable communal seating capacity, although the extent to which frogs value this remains unclear. Frogs are not opposed to man-made accommodation in principle: tree frogs will shelter in lengths of white PVC pipe put out by researchers <a class="ref" href="#ref-24" aria-label="Reference 24">[24]</a>.</p>
+    <p>Tiny mushrooms may suit smaller frogs, subject to an appropriate load-bearing assessment. The only published case we found concerns the reverse arrangement, in which a frog in Karnataka, India, was seen with a small mushroom growing out of its side <a class="ref" href="#ref-25" aria-label="Reference 25">[25]</a>. It is not known which of them considered itself the furniture.</p>
+    <p>In summary, frogs can and do sit on lily pads, and otherwise on whatever is nearby. The relative importance of comfort, aesthetics and access to municipal seating remains an open research question.</p>
+
+    <h2><span class="n">4</span>Why do frogs sit on lily pads?</h2>
+    <p>As previously explained in Section 3, lily pads can provide frogs with somewhere to rest above the surface of the water. Pond vegetation also provides shelter from predators <a class="ref" href="#ref-2" aria-label="Reference 2">[2]</a>. Frogs do not generally require a separate lily pad for each task.</p>
+
+    <h2><span class="n">5</span>How big can frogs get?</h2>
+    <p>The Goliath frog (<i>Conraua goliath</i>) is the world’s largest living frog. It can reach approximately 32&nbsp;cm in length and weigh up to 3.3&nbsp;kg <a class="ref" href="#ref-3" aria-label="Reference 3">[3]</a>. There is no evidence that this is the result of repeatedly postponing tasks. The Goliath frog is typically far smaller than the frog displayed in Figure 3.</p>
     <figure class="wide">
       <div class="plate scene goliath">
         <img class="pad" src="/three-frogs/assets/frogs/pad.svg" alt="">
-        <img class="frog" src="/three-frogs/assets/frogs/plain.svg" alt="A very large frog sitting on an ordinary lily pad, which it covers almost completely.">
+        <img class="frog" src="/three-frogs/assets/frogs/big.svg" alt="A very large frog with a blank stare and a flat, straight mouth, sitting on an ordinary lily pad, which it covers almost completely.">
       </div>
-      <figcaption><b>Figure 1:</b> A frog of considerable size seated on a lily pad of standard size. The pad was not designed for this use case but continues to function.</figcaption>
+      <figcaption><b>Figure 3:</b> A frog of considerable size seated on a lily pad of standard size. The pad was not designed for this use case but continues to function.</figcaption>
     </figure>
-    <p>There is no evidence that this is the result of repeatedly postponing tasks.</p>
 
-    <h2><span class="n">5</span>Do frogs procrastinate?</h2>
+    <h2><span class="n">6</span>Do frogs procrastinate?</h2>
     <p>There is currently insufficient scientific evidence.</p>
 
-    <h2><span class="n">6</span>Do frogs rest?</h2>
-    <p>Many UK amphibians shelter during the day and emerge at night to feed. During winter, common frogs may spend extended periods resting in sheltered locations. <a class="ref" href="#ref-4" aria-label="Reference 4">[4</a>, <a class="ref" href="#ref-5" aria-label="Reference 5">5]</a></p>
-    <figure>
-      <div class="plate scene sleeping">
-        <img class="pad" src="/three-frogs/assets/frogs/pad.svg" alt="">
-        <img class="frog" src="/three-frogs/assets/frogs/sleeping.svg" alt="A frog asleep on a lily pad, eyes closed, smiling.">
-      </div>
-      <figcaption><b>Figure 2:</b> A frog in a resting state, with eyes closed and the mouth in a neutral-positive configuration. No tasks were completed during the observation period. We consider this a success.</figcaption>
-    </figure>
+    <h2><span class="n">7</span>Do frogs rest?</h2>
+    <p>Many UK amphibians shelter during the day and emerge at night to feed. During winter, common frogs may spend extended periods resting in sheltered locations <a class="ref" href="#ref-4" aria-label="Reference 4">[4</a>, <a class="ref" href="#ref-5" aria-label="Reference 5">5]</a>.</p>
     <p>Even frogs need a break. Three Frogs formalises this: once the day’s three frogs are done, the sky turns to sunset and the frogs close their eyes; after dark, they rest by moonlight. We interpret this as an invitation to stop. Real frogs, being most active at night <a class="ref" href="#ref-4" aria-label="Reference 4">[4]</a>, are likely to interpret it as the start of their working day.</p>
+    <figure>
+      <div class="plate resting">
+        <span class="panel"><span class="label sans">(a)</span><img src="/three-frogs/assets/frogs/rest-water.svg" width="320" height="300" alt="By day, a smiling frog floats in a pond, in the water up to its tummy, with ripples around it."></span>
+        <span class="panel night"><span class="label sans">(b)</span><img src="/three-frogs/assets/frogs/rest-night.svg" width="320" height="300" alt="At night, under a full moon and stars, the same frog sits on a lily pad with its eyes closed, smiling."></span>
+      </div>
+      <figcaption><b>Figure 4:</b> A frog in two resting states: (a) in the water by day and (b) on a lily pad at night, with eyes closed. The mouth is in a neutral-positive configuration. No tasks were completed during the observation period.</figcaption>
+    </figure>
 
-    <h2><span class="n">7</span>What do frogs eat?</h2>
-    <p>Adult frogs commonly eat insects, spiders, worms and slugs. Many species catch their prey using a sticky tongue. <a class="ref" href="#ref-1" aria-label="Reference 1">[1</a>, <a class="ref" href="#ref-6" aria-label="Reference 6">6]</a></p>
+    <h2><span class="n">8</span>What do frogs eat?</h2>
+    <p>Adult frogs commonly eat insects, spiders, worms and slugs. Many species catch their prey using a sticky tongue <a class="ref" href="#ref-1" aria-label="Reference 1">[1</a>, <a class="ref" href="#ref-6" aria-label="Reference 6">6]</a>.</p>
     <figure class="loop">
-      <div class="plate"><img class="print-only" src="/three-frogs/assets/videos/fly.jpg" width="720" height="452" alt=""><video src="/three-frogs/assets/videos/fly.mp4" poster="/three-frogs/assets/videos/fly.jpg" width="720" height="452" muted loop playsinline preload="none" aria-label="Animation: a fly circles a frog on a lily pad. The frog catches it with its tongue, blinks as it swallows, and smiles."></video></div>
-      <figcaption><b>Figure 3:</b> A frog catching a fly, over 2.8 seconds. (a) The fly enters from the top right. (b) The frog’s eyes track the fly. (c) The tongue is deployed. (d) The frog blinks to swallow, since frogs use their eyes to help swallow, and resumes smiling as if nothing happened. The fly was unavailable for comment.</figcaption>
+      <div class="plate">
+        <!-- On paper, where nothing moves, six frames from the animation stand in for it. -->
+        <div class="storyboard">
+          <span class="panel"><span class="label sans">(a) <span class="time">0.00&nbsp;s</span></span><img src="/three-frogs/assets/videos/fly-step-1.jpg" width="600" height="370" loading="lazy" alt="A frog sits smiling on a lily pad, with a small fly in the top right corner."></span>
+          <span class="panel"><span class="label sans">(b) <span class="time">1.00&nbsp;s</span></span><img src="/three-frogs/assets/videos/fly-step-2.jpg" width="600" height="370" loading="lazy" alt="The fly has come closer and the frog’s eyes have turned towards it."></span>
+          <span class="panel"><span class="label sans">(c) <span class="time">1.87&nbsp;s</span></span><img src="/three-frogs/assets/videos/fly-step-3.jpg" width="600" height="370" loading="lazy" alt="The frog’s tongue shoots out towards the fly."></span>
+          <span class="panel"><span class="label sans">(d) <span class="time">1.93&nbsp;s</span></span><img src="/three-frogs/assets/videos/fly-step-4.jpg" width="600" height="370" loading="lazy" alt="The tongue reaches the fly."></span>
+          <span class="panel"><span class="label sans">(e) <span class="time">2.40&nbsp;s</span></span><img src="/three-frogs/assets/videos/fly-step-5.jpg" width="600" height="370" loading="lazy" alt="The fly has gone and the frog’s eyes are shut in a blink."></span>
+          <span class="panel"><span class="label sans">(f) <span class="time">2.80&nbsp;s</span></span><img src="/three-frogs/assets/videos/fly-step-6.jpg" width="600" height="370" loading="lazy" alt="The frog’s eyes are open and it is smiling again."></span>
+        </div>
+        <video src="/three-frogs/assets/videos/fly.mp4" poster="/three-frogs/assets/videos/fly.jpg" width="720" height="452" muted loop playsinline preload="none" aria-label="Animation: a fly circles a frog on a lily pad. The frog catches it with its tongue, blinks as it swallows, and smiles."></video>
+      </div>
+      <figcaption><b>Figure 5:</b> A frog catching a fly, over 2.8 seconds. (a) The fly enters from the top right. (b) The frog’s eyes track the fly. (c) The tongue is deployed. (d) Contact is made. (e) The frog blinks to swallow, since frogs use their eyes to help swallow. (f) The frog resumes smiling as if nothing happened. The fly was unavailable for comment.</figcaption>
       <button type="button" class="pause">Play</button>
     </figure>
 
-    <h2><span class="n">8</span>Where do little frogs come from?</h2>
-    <p>Many frog species begin life as eggs laid in water. These hatch into tadpoles, which gradually develop legs and lose their tails through a process called metamorphosis. <a class="ref" href="#ref-7" aria-label="Reference 7">[7]</a></p>
-    <p>Unlike in Three Frogs, this process does not involve dividing a large frog into smaller tasks.</p>
+    <h2><span class="n">9</span>Where do little frogs come from?</h2>
+    <p>Many frog species begin life as eggs laid in water. These hatch into tadpoles, which gradually develop legs and lose their tails through a process called metamorphosis <a class="ref" href="#ref-7" aria-label="Reference 7">[7]</a>. Unlike in Three Frogs, this process does not involve dividing a large frog into smaller tasks. The first two stages are shown in Figure 6.</p>
+    <figure class="drawing">
+      <img src="/three-frogs/assets/frogs/spawn-anatomy.svg" width="760" height="710" loading="lazy" alt="Labelled diagram in two parts, using the drawings from the Three Frogs app. At the top, six pale, see-through eggs, each with a dark dot, sit in a clump on a green lily pad. Labels: jelly; embryo; frogspawn (egg mass); lily pad; water surface. Below, a small round green tadpole faces us, smiling, with its tail curving up to the right. Labels: eye; mouth; tail fin; tail muscle. Brackets underneath mark the body and the tail.">
+      <figcaption><b>Figure 6:</b> Anatomy of frogspawn (top) and tadpole (bottom). Not to scale.</figcaption>
+    </figure>
 
-    <h2><span class="n">9</span>Can frogs use Three Frogs?</h2>
+    <h2 class="next-column"><span class="n">10</span>Can frogs use Three Frogs?</h2>
     <p>Unfortunately, Three Frogs is currently only available for Android. Frogs typically use Amphroid, which is not yet supported.</p>
 
-  </div>
-
-  <!-- A column block of its own, so its two columns balance on the last printed page. -->
-  <div class="columns end">
     <section class="acknowledgments" aria-labelledby="acknowledgments">
       <h2 id="acknowledgments">Acknowledgments</h2>
-      <p>We thank the frogs, without whom this paper would not have been possible, and who were not consulted. We are grateful to the lily pad for its continued support. Particular thanks go to the fly in Figure&nbsp;3, whose contribution to this work was substantial and, in hindsight, final. No frogs were harmed in this work, including those ‘vanquished’ or divided into frogspawn. This work received no funding. The author declares one conflict of interest, which is available on Android. Any remaining errors are the frogs’ own.</p>
+      <p>We thank the frogs, without whom this paper would not have been possible, and who were not consulted. We are grateful to the lily pad for its continued support. Particular thanks go to the fly in Figure&nbsp;5, whose contribution to this work was substantial and, in hindsight, final. No frogs were harmed in this work, including those ‘vanquished’ or divided into frogspawn. This work received no funding. The author declares one conflict of interest, which is available on Android. Any remaining errors are the frogs’ own.</p>
     </section>
+  </div>
 
+  <!-- A column block of its own, so its two columns balance on the last printed page, which holds only the references. -->
+  <div class="columns end">
     <section class="references" aria-labelledby="references">
-      <h2 id="references">References</h2>
+      <h2 id="references">References<sup><a class="fn" id="fnref-3" href="#fn-3" aria-label="Footnote 3">3</a></sup></h2>
       <ol>
         <li id="ref-1">PBS Nature. 2021. Frog fact sheet. WNET. Retrieved from <a href="https://www.pbs.org/wnet/nature/blog/frog-fact-sheet/">https://www.pbs.org/wnet/nature/blog/frog-fact-sheet/</a></li>
         <li id="ref-2">Anne Bolen. 2012. Frogs need our help, so hop to it! <i>National Wildlife</i>. National Wildlife Federation. Retrieved from <a href="https://www.nwf.org/Magazines/National-Wildlife/2012/AprilMay/Animals/Save-the-Frogs-Day">https://www.nwf.org/Magazines/National-Wildlife/2012/AprilMay/Animals/Save-the-Frogs-Day</a></li>
@@ -300,11 +405,34 @@
         <li id="ref-6">Alexis C. Noel, Hao-Yuan Guo, Mark Mandica and David L. Hu. 2017. Frogs use a viscoelastic tongue and non-Newtonian saliva to catch prey. <i>Journal of the Royal Society Interface</i> 14, 127 (2017), 20160764. <a href="https://doi.org/10.1098/rsif.2016.0764">https://doi.org/10.1098/rsif.2016.0764</a></li>
         <li id="ref-7">Paul Teasdale and Lisa Hendry. n.d. How to find frogspawn, tadpoles and froglets. Natural History Museum. Retrieved from <a href="https://www.nhm.ac.uk/discover/frogspawn-tadpoles-and-froglets.html">https://www.nhm.ac.uk/discover/frogspawn-tadpoles-and-froglets.html</a></li>
         <li id="ref-8">Oxford University Press. n.d. Frog, noun. <i>Oxford Advanced Learner’s Dictionary</i>. Retrieved December 17, 2026 from <a href="https://www.oxfordlearnersdictionaries.com/definition/english/frog">https://www.oxfordlearnersdictionaries.com/definition/english/frog</a></li>
+        <li id="ref-9">Minnesota Department of Natural Resources. n.d. Mink frog (<i>Lithobates septentrionalis</i>). Retrieved from <a href="https://www.dnr.state.mn.us/reptiles_amphibians/frogs_toads/truefrogs/mink.html">https://www.dnr.state.mn.us/reptiles_amphibians/frogs_toads/truefrogs/mink.html</a></li>
+        <li id="ref-10">Stanley Earl Hedeen. 1970. <i>The Ecology and Life History of the Mink Frog, Rana septentrionalis Baird</i>. Ph.D. Dissertation. University of Minnesota. Retrieved from <a href="https://core.ac.uk/download/211353628.pdf">https://core.ac.uk/download/211353628.pdf</a></li>
+        <li id="ref-11">T. Ulmar Grafe, Doris Preininger, Marc Sztatecsny, Rosli Kasah, J. Maximilian Dehling, Sebastian Proksch and Walter Hödl. 2012. Multimodal communication in a noisy environment: a case study of the Bornean rock frog <i>Staurois parvus</i>. <i>PLoS ONE</i> 7, 5 (2012), e37965. <a href="https://doi.org/10.1371/journal.pone.0037965">https://doi.org/10.1371/journal.pone.0037965</a></li>
+        <li id="ref-12">Tracy A. G. Rittenhouse and Raymond D. Semlitsch. 2007. Postbreeding habitat use of wood frogs in a Missouri oak-hickory forest. <i>Journal of Herpetology</i> 41, 4 (2007), 645–653. <a href="https://doi.org/10.1670/07-015.1">https://doi.org/10.1670/07-015.1</a></li>
+        <li id="ref-13">Tiago Gomes dos Santos and Denise de C. Rossa-Feres. 2007. Similarities in calling site and advertisement call among anuran amphibians in southeastern Brazil. <i>South American Journal of Herpetology</i> 2, 1 (2007), 17–30. <a href="https://doi.org/10.2994/1808-9798(2007)2%5B17:SICSAA%5D2.0.CO;2">https://doi.org/10.2994/1808-9798(2007)2[17:SICSAA]2.0.CO;2</a></li>
+        <li id="ref-14">Graham J. Alexander and Ryan M. Tippett. 2021. Water lily frog (<i>Hyperolius pusillus</i>). Biodiversity and Development Institute. Retrieved from <a href="https://thebdi.org/2021/11/16/water-lily-frog-hyperolius-pusillus/">https://thebdi.org/2021/11/16/water-lily-frog-hyperolius-pusillus/</a></li>
+        <li id="ref-15">Walter Hödl. 1977. Call differences and calling site segregation in anuran species from central Amazonian floating meadows. <i>Oecologia</i> 28, 4 (1977), 351–363. <a href="https://doi.org/10.1007/BF00345990">https://doi.org/10.1007/BF00345990</a></li>
+        <li id="ref-16">Chris Rombough. 2012. <i>Instruction Manual and Frog Survey Protocols for Region 1 National Wildlife Refuges, East-side Zone</i>, 30. Retrieved from <a href="https://soildistrict.org/wp-content/uploads/2023/06/Instruction_Manual_and_Frog_Survey_Protocols.pdf#page=30">https://soildistrict.org/wp-content/uploads/2023/06/Instruction_Manual_and_Frog_Survey_Protocols.pdf</a></li>
+        <li id="ref-17">Angela Burrow and John Maerz. 2022. How plants affect amphibian populations. <i>Biological Reviews</i> 97, 5 (2022), 1749–1767. <a href="https://doi.org/10.1111/brv.12861">https://doi.org/10.1111/brv.12861</a></li>
+        <li id="ref-18">John Gould, Claire Larkin and Colin McHenry. 2025. Like a fish out of water: temporary habitat switching detected in aquatic tadpoles resting above the water’s surface. <i>Ecology and Evolution</i> 15, 4 (2025), e71057. <a href="https://doi.org/10.1002/ece3.71057">https://doi.org/10.1002/ece3.71057</a></li>
+        <li id="ref-19">Finn Box, Alexander Erlich, Jian H. Guan and Chris Thorogood. 2022. Gigantic floating leaves occupy a large surface area at an economical material cost. <i>Science Advances</i> 8, 6 (2022), eabg3790. <a href="https://doi.org/10.1126/sciadv.abg3790">https://doi.org/10.1126/sciadv.abg3790</a></li>
+        <li id="ref-20">Royal Botanic Gardens, Kew. n.d. Giant waterlily (<i>Victoria amazonica</i>). Retrieved from <a href="https://www.kew.org/plants/giant-waterlily">https://www.kew.org/plants/giant-waterlily</a></li>
+        <li id="ref-21">Nienke N. Bijma, Stanislav N. Gorb and Thomas Kleinteich. 2016. Landing on branches in the frog <i>Trachycephalus resinifictrix</i> (Anura: Hylidae). <i>Journal of Comparative Physiology A</i> 202, 4 (2016), 267–276. <a href="https://doi.org/10.1007/s00359-016-1069-0">https://doi.org/10.1007/s00359-016-1069-0</a></li>
+        <li id="ref-22">Henry C. Astley, Alison Haruta and Thomas J. Roberts. 2015. Robust jumping performance and elastic energy recovery from compliant perches in tree frogs. <i>Journal of Experimental Biology</i> 218, 21 (2015), 3360–3363. <a href="https://doi.org/10.1242/jeb.121715">https://doi.org/10.1242/jeb.121715</a></li>
+        <li id="ref-23">Crystal M. Reynaga, Caitrin E. Eaton, Galatea A. Strong and Emanuel Azizi. 2019. Compliant substrates disrupt elastic energy storage in jumping tree frogs. <i>Integrative and Comparative Biology</i> 59, 6 (2019), 1535–1545. <a href="https://doi.org/10.1093/icb/icz069">https://doi.org/10.1093/icb/icz069</a></li>
+        <li id="ref-24">Robin G. Boughton, Jennifer Staiger and Richard Franz. 2000. Use of PVC pipe refugia as a sampling technique for hylid treefrogs. <i>The American Midland Naturalist</i> 144, 1 (2000), 168–177. <a href="https://doi.org/10.1674/0003-0031(2000)144%5B0168:UOPPRA%5D2.0.CO;2">https://doi.org/10.1674/0003-0031(2000)144[0168:UOPPRA]2.0.CO;2</a></li>
+        <li id="ref-25">Chinmay C. Maliye and Lohit Y. T. 2024. Mushroom sprouting out of a living frog. <i>Reptiles &amp; Amphibians</i> 31, 1 (2024), e20966. <a href="https://doi.org/10.17161/randa.v31i1.20966">https://doi.org/10.17161/randa.v31i1.20966</a></li>
+        <li id="ref-26">George A. Miller and Patricia E. Nicely. 1955. An analysis of perceptual confusions among some English consonants. <i>The Journal of the Acoustical Society of America</i> 27, 2 (1955), 338–352. <a href="https://doi.org/10.1121/1.1907526">https://doi.org/10.1121/1.1907526</a></li>
+        <li id="ref-27">Erik Schleef and Michael Ramsammy. 2013. Labiodental fronting of /θ/ in London and Edinburgh: a cross-dialectal study. <i>English Language and Linguistics</i> 17, 1 (2013), 25–54. <a href="https://doi.org/10.1017/S1360674312000317">https://doi.org/10.1017/S1360674312000317</a></li>
       </ol>
     </section>
   </div>
 
-  <!-- A permissions notice, like the one on an ACM paper's first page, set at the end. -->
+  <div class="footnotes real-citation">
+    <p class="footnote" id="fn-3"><sup>3</sup> This is a humorous article, but for a very real app (Three Frogs) made by a very real human. If you genuinely want to cite it, please do not use the AFM reference format, as the publisher, the conference and the DOI do not exist. Use this instead: Benjamin M. Gorman. 2026. Frog 101: Understanding Frogs ‘in the Wild’. Three Frogs website. Retrieved from <a href="https://benjgorman.com/three-frogs/frog-101/">https://benjgorman.com/three-frogs/frog-101/</a> <a class="back" href="#fnref-3" aria-label="Back to the references heading">↩</a></p>
+  </div>
+
+  <!-- A permissions notice, like the one on an ACM paper's first page. It is there in print; on screen, which has no pages, it comes at the end. -->
   <p class="notice">Permission to make digital or hard copies of all or part of this work for personal or pond use is granted without fee, provided that copies are not used to swat flies and that this notice is kept in full. This paper is a joke. It has not been published by the Association for Frog Machinery, which does not exist, at CROAK ’26, which also does not exist. It was not pier reviewed, not even by frogs. If you have cited it in your own paper, I’m not sorry.<br>© 2026 Benjamin M. Gorman. All rights reserved.</p>
 </article>
 </main>

@@ -107,6 +107,8 @@
   .goliath .frog { width: min(24.5rem, 86%); bottom: calc(1.25rem + 30px); }  /* feet on the back half of the pad, so the little pad shows beneath him */
   figure video { display: block; width: 100%; height: auto; }
   .drawing img { display: block; width: 100%; max-width: 30rem; height: auto; margin: 0 auto; }
+  .on-web { margin-top: 0; }
+  .in-print { display: none; }
   .pause { font: 700 0.85rem "Libertinus Sans", "Helvetica Neue", Arial, sans-serif; display: block; min-height: 44px; margin: -0.25rem auto 0; padding: 0 1rem; background: none; border: 0; color: #1F5F99; text-decoration: underline; cursor: pointer; }
   .pause:focus-visible { outline: 2px solid #1F5F99; outline-offset: 2px; }
 
@@ -175,7 +177,9 @@
   /* The printed paper, from which the PDF is made: US Letter, two columns, nothing of the website around it. */
   @page { size: letter; margin: 0.75in 0.7in; }
   @media print {
-    nav, .tools, dialog, .band, .pause, figure video { display: none !important; }
+    nav, .tools, dialog, .band, .pause, .on-web, figure video { display: none !important; }
+    .in-print { display: block; }
+    .columns .on-web + h2 { margin-top: 0; }  /* still the first thing in its column */
     body, main { background: #fff; padding: 0; }
     .paper { max-width: none; padding: 0; box-shadow: none; font-size: 9pt; line-height: 1.22; }
     .paper h1 { font-size: 17pt; margin-bottom: 0.7rem; }
@@ -265,6 +269,11 @@
   <p class="acmref"><span class="label sans">AFM Reference Format:</span>Benjamin M. Gorman. 2026. Frog 101: Understanding Frogs ‘in the Wild’. In <i>Proceedings of the Conference on Reasonable Outputs and Amphibian Knowledge (CROAK ’26), December 28, 2026, The Pond.</i> Association for Frog Machinery, The Pond, 5 pages. https://doi.org/10.FROG/0003</p>
 
   <div class="columns">
+    <!-- Figure 1 on the web page, high up so it is seen early. The PDF has its own copy in Section 2.1. -->
+    <figure class="drawing on-web">
+      <img src="/three-frogs/assets/frogs/frog-anatomy.svg" width="760" height="424" alt="Pen-and-ink drawing of the pale green frog from the Three Frogs app, with a dark outline and light hatching. He sits facing forwards, smiling. A single line points to him, labelled: frog.">
+      <figcaption><b>Figure 1:</b> A typical frog. In this case he is smiling and green. Nostrils too small to be visible on a touchscreen.</figcaption>
+    </figure>
     <h2><span class="n">1</span>Introduction</h2>
     <p>Frogs have coexisted with humans for millennia, yet they remain largely absent from the HCI literature. While a great deal of research has examined how people manage their tasks, comparatively little attention has been paid to the amphibians those tasks are increasingly named after. As productivity tools adopt frog-based metaphors, understanding the frog itself becomes not only timely but, arguably, overdue.</p>
     <p>Frogs also raise pressing socio-technical questions. They occupy liminal spaces between land and water. They undergo radical, irreversible transitions in form. They rarely, if ever, check their email. Such characteristics invite us to reconsider prevailing assumptions about what it means to be productive, and who, or what, productivity is for.</p>
@@ -281,7 +290,8 @@
     <p>The <i>Oxford Advanced Learner’s Dictionary</i> defines a frog as “a small animal with smooth skin, that lives both on land and in water” <a class="ref" href="#ref-8" aria-label="Reference 8">[8]</a>.</p>
     <p>Frogs are amphibians.<sup><a class="fn" id="fnref-1" href="#fn-1" aria-label="Footnote 1">1</a></sup> They typically have four legs (Figure&nbsp;1), excellent jumping abilities and very little reported interest in productivity.</p>
     <p>Their permeable skin allows them to absorb water and breathe through their skin as well as their lungs <a class="ref" href="#ref-1" aria-label="Reference 1">[1]</a>.</p>
-    <figure class="drawing">
+    <!-- The PDF's copy of Figure 1, where it sits beside the text about it. Keep it the same as the one above the Introduction. -->
+    <figure class="drawing in-print">
       <img src="/three-frogs/assets/frogs/frog-anatomy.svg" width="760" height="424" alt="Pen-and-ink drawing of the pale green frog from the Three Frogs app, with a dark outline and light hatching. He sits facing forwards, smiling. A single line points to him, labelled: frog.">
       <figcaption><b>Figure 1:</b> A typical frog. In this case he is smiling and green. Nostrils too small to be visible on a touchscreen.</figcaption>
     </figure>

@@ -110,7 +110,24 @@
     });
   }
 
-  function storage(states) {
+  // The screens are pictures, so what is on them is also written beside them, where only a screen reader finds it.
+  // news is the short version, announced when something changes.
+  function narrator(device) {
+    const words = device.querySelector('.ra-words');
+    const live = device.querySelector('.ra-live');
+    const element = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
+    let begun = false;
+    return (lines, rows, chosen, news) => {
+      const list = document.createElement('ul');
+      list.append(...(rows || []).map((row, i) => element('li', row + (i === chosen ? ' (selected)' : ''))));
+      words.replaceChildren(...lines.filter(Boolean).map(line => element('p', line)), ...(rows ? [list] : []));
+      if (begun && news) live.textContent = news;
+      begun = true;
+    };
+  }
+  const sentences = parts => parts.filter(Boolean).map(part => /[.?!…]$/.test(part) ? part : part + '.').join(' ');
+
+  function storage(states, words) {
     const meter = document.querySelector('.ra-meter');
     const display = meter.querySelector('.ra-storage img');
     const add = meter.querySelector('#ra-add');
@@ -119,6 +136,8 @@
     let fill = 60;
     let state = 0;
     let scan = 0;
+    const tell = narrator(meter);
+    let told = {};
     const file = n => 'rom/' + (typeof states[n][0] === 'number' ? 'card-' + fill + '-' + (states[n][0] + 1) : states[n][0]);
     const enable = controls(meter.querySelector('.ra-console'), press);
     function render() {
@@ -135,6 +154,17 @@
         'a' in moves && 'A Open', 'b' in moves && 'B Back', 'x' in moves && 'X Sort', !text && 'Y Rescan'
       ].filter(Boolean).join(' · '));
       enable(key => scan ? key === 'b' : key === 'y' || key in moves);
+      const now = words[scan ? 'scanning' : file(state).slice(4)];
+      if (now !== told.now) {
+        const {say, text: lines = [], rows, at, part, note} = now;
+        const heading = [label, note].filter(Boolean).join(', ');
+        const chosen = rows && [rows[at], part].filter(Boolean).join(', ');
+        const news = told.heading === heading
+          ? rows ? [chosen] : lines.filter(text => !told.lines.includes(text))
+          : [heading, 'ROM says: ' + say, ...(rows ? [lines[0], chosen] : lines)];
+        tell([[heading, part].filter(Boolean).join(', '), 'ROM says: ' + say, ...lines], rows, at, sentences(news));
+        told = {now, heading, lines};
+      }
       add.setAttribute('aria-disabled', fill === 100);
       remove.setAttribute('aria-disabled', fill === 20);
       if (!scan) Object.values(moves).forEach(next => picture(file(next)));
@@ -164,7 +194,7 @@
   }
 
   // eManuAL's own numbers, from view.py, reader.py and shelf.py
-  function reader({spots, covers, hits}) {
+  function reader({spots, covers, hits, pages, found: snippets, says}) {
     const handheld = document.querySelector('.ra-versions');
     const find = selector => handheld.querySelector(selector);
     const still = find('.ra-library');
@@ -356,6 +386,7 @@
         if (typed) drawAll((mode === 'ask' ? 'ask-' + book : 'title') + '-' + typed);
       }
       describe();
+      narrate();
     }
 
     // Time only passes while something is moving
@@ -517,7 +548,7 @@
       enable(buttons[mode]);
       const spotsToTap = mode === 'shelf' ? (found ? [['Open Sideways Sid', covers[0], () => open()]] :
         titles.map((title, b) => ['Open ' + title, covers[b], () => { book = b; open(); }])) :
-        mode === 'pages' ? Array.from({length: PAGES}, (_, n) => ['Open page ' + (n + 1), spots['cell-' + book + '-' + (n + 1)].slice(5).concat(spots['cell-' + book + '-' + (n + 1)].slice(3, 5)), () => { cursor = n; press.pages('a'); }]) :
+        mode === 'pages' ? Array.from({length: PAGES}, (_, n) => ['Open page ' + (n + 1) + ', ' + pages[book][n][0], spots['cell-' + book + '-' + (n + 1)].slice(5).concat(spots['cell-' + book + '-' + (n + 1)].slice(3, 5)), () => { cursor = n; press.pages('a'); }]) :
         mode === 'hits' ? hits[book].map((n, i) => ['Go to page ' + (n + 1), [14, 78 + i * 60, 612, 57], () => { cursor = i; press.hits('a'); }]) : [];
       targets.replaceChildren(...spotsToTap.map(([name, [x, y, w, h], go]) => {
         const button = Object.assign(document.createElement('button'), {type: 'button'});
@@ -526,6 +557,55 @@
         button.onclick = () => { last = performance.now(); go(); find('[data-key="a"]').focus({preventScroll: true}); wake(); };
         return button;
       }));
+    }
+
+    // The same for a screen reader: every row, and every word on the page
+    const tell = narrator(handheld);
+    let told = {};
+    function narrate() {
+      if (view?.began) return;
+      const kept = b => underWay(b) ? ', kept at page ' + (places[b].page + 1) : '';
+      const cover = b => titles[b] + kept(b) + '. ' + pages[b][0][1];
+      const said = mode === 'shelf' ? line?.say : mode !== 'read' ? mode : view.showing === 'open' || view.piece === 'zoom-said' && view.showing === 'zoom' ? view.piece : view.showing === 'end' && 'end';
+      const say = says[said];
+      let place, item = '', look = '', lines = [], rows, chosen;
+      if (mode === 'shelf') {
+        place = found ? 'Searching for “sid” found one manual' : 'The bookshelf';
+        item = titles[book] + kept(book);
+        rows = found ? [cover(2)] : titles.map((_, b) => cover(b));
+        chosen = found ? 0 : book;
+      } else if (mode === 'settings') {
+        const count = places.filter(Boolean).length;
+        place = 'Settings';
+        rows = ['This manual: ' + (underWay(book) ? 'Part read' : places[book] ? 'Read' : 'Unread'), 'Animation: Full', 'AL: Shown', 'AL’s comments: On',
+          'Forget what I’ve read: ' + (count ? count + (count > 1 ? ' manuals' : ' manual') : 'Nothing yet'), 'About eManuAL'];
+        item = rows[chosen = 0];
+      } else if (mode === 'titles' || mode === 'ask') {
+        place = mode === 'ask' ? 'Search this manual' : 'Search by title';
+        item = '“' + (mode === 'ask' ? words[book] : 'sid') + '” is being typed for you';
+      } else if (mode === 'hits') {
+        rows = snippets[book];
+        place = '“' + words[book] + '” is on ' + rows.length + (rows.length > 1 ? ' pages' : ' page');
+        item = rows[chosen = cursor];
+      } else if (mode === 'pages') {
+        place = 'Every page of ' + titles[book];
+        rows = pages[book].map(([name], n) => 'Page ' + (n + 1) + ', ' + name);
+        item = rows[chosen = cursor];
+      } else {
+        const n = middle(view.y);
+        const [name, picture, ...text] = pages[book][n];
+        place = titles[book];
+        item = 'Page ' + (n + 1) + ' of 8, ' + name;
+        look = {[FIT]: 'Fit width', [WHOLE]: 'Whole page', [CLOSE]: '200%'}[view.zoom];
+        lines = [picture && 'Picture: ' + picture, ...text];
+      }
+      const now = {place, item, look, say};
+      if (Object.keys(now).every(key => now[key] === told[key])) return;
+      const moved = place !== told.place;
+      const news = [moved && place, (moved || item !== told.item) && item, !moved && look !== told.look && look, say && say !== told.say && 'AL says: ' + say,
+        mode === 'read' && !told.reading && 'The full text of the page comes after the picture of the screen'];
+      tell([sentences([place, !rows && item]), say && 'AL says: ' + say, ...lines], rows, chosen, sentences(news));
+      told = {...now, reading: told.reading || mode === 'read'};
     }
 
     // Nothing is swapped in until all of the first screen has arrived
@@ -543,7 +623,7 @@
     if (!entries.some(entry => entry.isIntersecting)) return;
     near.disconnect();
     fetch('/assets/js/rom-and-al.json').then(answer => answer.json()).then(data => {
-      storage(data.rom);
+      storage(data.rom, data.words);
       reader(data.al);
     });
   }, {rootMargin: '1200px'});

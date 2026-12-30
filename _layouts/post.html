@@ -35,3 +35,4 @@ layout: default
   </section>
 </article>
 {% if page.script %}<script src="{{ page.script }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
+{% if content contains 'fp-zoom' %}<script src="/assets/js/enlarge.js?v={{ site.time | date: '%s' }}" defer></script>{% endif %}

@@ -7,8 +7,28 @@ layout: default
     <p class="project-kicker"><a href="/notebook">Notebook</a> <span aria-hidden="true">/</span> {{ page.date | date_to_string }}</p>
     <h1 class="project-title project-title-long"><span>{{ page.title }}</span></h1>
     {% if page.standfirst %}<p class="project-standfirst">{{ page.standfirst }}</p>{% endif %}
+    {% if page.header_art == 'rom-and-al' %}
+    {% capture estimate %}{% include reading-time.html %}{% endcapture %}
+    <div class="ra-hosts">
+      <div>
+        <p class="ra-bubble"><b>ROM</b> <span id="ra-progress">{{ content | strip_html | number_of_words }} words. Plenty of room.</span></p>
+        <button type="button" class="ra-frame" data-move="happy" aria-label="Animate ROM, the pink brain"></button>
+      </div>
+      <div>
+        <p class="ra-bubble"><b>AL</b> About {{ estimate | strip | replace: ' min read', ' minutes' }}. I’ve read it twice.</p>
+        <button type="button" class="ra-frame" data-move="read" aria-label="Watch AL fall asleep and leave his glasses on top"></button>
+      </div>
+      <button type="button" id="ra-motion" aria-label="Pause animations" hidden>
+        <svg width="20" height="20" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true" shape-rendering="crispEdges">
+          <path class="ra-pause" d="M2 1h2v8H2zM6 1h2v8H6z"/>
+          <path class="ra-play" d="M2 1h2v1h2v1h1v1h2v2H7v1H6v1H4v1H2z"/>
+        </svg>
+      </button>
+    </div>
+    {% else %}
     <p class="paper-where">{% include reading-time.html %}</p>
     {% if page.header_art == 'frog-hero.html' %}{% include frog-hero.html %}{% endif %}
+    {% endif %}
   </header>
   <section class="entry-content project-body">
     {{ content }}

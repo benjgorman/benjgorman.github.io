@@ -925,7 +925,7 @@ html:has(.frog-post) { overflow-x: hidden; }
   .ra-status { color: #393359; }
   .ra-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.2rem; }
   .ra-legend button { background: #302e41; color: white; border: 0; border-radius: .5rem; min-height: 44px; padding: .5rem .9rem; font: inherit; cursor: pointer; }
-  .ra-legend button:disabled { opacity: .5; cursor: default; }
+  .ra-legend button[aria-disabled="true"] { opacity: .5; cursor: default; }
   /* On a phone the controls go underneath, or they would be too small to press. */
   @container (max-width: 520px) {
     .ra-console { grid-template-columns: 1fr 1fr; gap: 4cqi 0; padding: 4cqi 4cqi 7cqi; }
@@ -947,6 +947,8 @@ html:has(.frog-post) { overflow-x: hidden; }
     box-shadow: inset 0 2px 3px #fffa,inset 0 -3px 3px #64617188,0 0 0 2px var(--edge),0 6px var(--rim),0 12px 15px #17152238;
   }
   .ra-shoulder { color: #3a3547; }
+  // The pale ring can't be seen against the pale case
+  .ra-shoulder:focus-visible, .ra-keys button:focus-visible { outline-color: #1b5fae; }
   .ra-keys button[data-key] { background: #813153; color: #f7e2eb; }
   .ra-display { aspect-ratio: 4/3; position: relative; }
   .ra-targets button { position: absolute; background: transparent; }

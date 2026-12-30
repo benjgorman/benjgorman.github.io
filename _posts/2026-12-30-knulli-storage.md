@@ -72,7 +72,7 @@ To add up the uncompressed BIN files in my PlayStation folder I used this.
 du -ch /userdata/roms/psx/*.bin | tail -1
 ```
 
-I had 7.43 GB across 17 discs. That’s how much space they occupied. To find out what you’d actually save, try converting one disc and compare the CHD with the total for **all** its tracks.
+I had 7.43 GB across 17 discs. Going from BIN to CHD does save loads of space, and you don’t need the BIN and CUE files afterwards. It varies from game to game, so try converting one disc and compare the CHD with the total for **all** its tracks. Check it plays before you delete anything.
 
 That command only counts files ending in lowercase `.bin` directly inside `psx`. If you keep each disc in its own folder, change the path to point inside it.
 
@@ -96,9 +96,9 @@ When you’re finished, type `exit` to close the SSH connection.
 
 ## Which games can I live without?
 
-Having got ChatGPT to help me work out how big all my games were, I gave it the list and asked which ones I should get rid of.
+Having got ChatGPT to help me work out how big all my games were, I gave it the list and asked it to look up the large ones with poor reviews.
 
-It wondered whether I really needed two NFL games. Fair enough. It also had quite a lot to say about my taste in Bond games.
+It wondered whether I really needed two NFL games. Fair enough. It wasn’t keen on one of my Bond games either. I agreed, and may have mentioned the “clunky shooting and awful aiming”.
 
 I’d now used my computer to find out what was on my handheld and asked it what I should keep. It did occur to me that some of this could probably be done on the handheld.
 
@@ -106,7 +106,7 @@ I’d now used my computer to find out what was on my handheld and asked it what
 
 There’s a Tools folder in KNULLI. I wondered how quickly I could put together something to go in there that would do these checks for me.
 
-I called it [memROMry](/projects/memromry). It shows you how much space you’re using for games, artwork, videos, saves and themes. You can look through the largest files or run a health check. Given my recent success copying games, I was quite keen on that last one.
+I built it with Claude Code and called it [memROMry](/projects/memromry). It shows you how much space you’re using for games, artwork, videos, saves and themes. You can look through the largest files or run a health check. Given my recent success copying games, I was quite keen on that last one.
 
 <figure>
 <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem">
@@ -134,6 +134,6 @@ Then it occurred to me that I spend quite a lot of time in games going through a
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.getElementById('memromry-demo').play().catch(function () {});
 </script>
 
-That conversation with ChatGPT gave me the idea for ROM’s suggestions. I did think he ought to give me a better reason for getting rid of a Bond game than “clunky shooting and awful aiming”. That could just as easily be me.
+That conversation with ChatGPT gave me the idea for ROM’s suggestions. I did think he ought to give you a better reason than “clunky shooting and awful aiming”. That could just as easily be me.
 
 [Meet ROM and download memROMry →](/projects/memromry)

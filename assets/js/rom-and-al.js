@@ -135,8 +135,8 @@
         'a' in moves && 'A Open', 'b' in moves && 'B Back', 'x' in moves && 'X Sort', !text && 'Y Rescan'
       ].filter(Boolean).join(' · '));
       enable(key => scan ? key === 'b' : key === 'y' || key in moves);
-      add.disabled = fill === 100;
-      remove.disabled = fill === 20;
+      add.setAttribute('aria-disabled', fill === 100);
+      remove.setAttribute('aria-disabled', fill === 20);
       if (!scan) Object.values(moves).forEach(next => picture(file(next)));
     }
     function press(key) {
@@ -152,6 +152,7 @@
       render();
     }
     function change(step) {
+      if (fill === (step > 0 ? 100 : 20)) return;
       clearTimeout(scan);
       fill = Math.max(20, Math.min(100, fill + step));
       scan = state = 0;

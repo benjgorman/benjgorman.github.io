@@ -45,6 +45,11 @@
   /* Google's badge, not to be recoloured, cropped or redrawn: its grey edge is part of it. */
   nav .play { padding: 0; border-radius: 0.35rem; }
   .play img { display: block; height: 2.5rem; width: auto; }
+  /* Every badge lifts a little under the pointer, and settles when pressed. It moves whole: Google's badge isn't to be recoloured. */
+  .play img { transition: transform 0.15s, filter 0.15s; }
+  @media (hover: hover) { .play:hover img { transform: translateY(-2px) scale(1.06); filter: drop-shadow(0 5px 7px rgb(0 0 0 / 0.35)); } }
+  .play:focus-visible img { transform: translateY(-2px) scale(1.06); }
+  .play:active img { transform: translateY(0) scale(0.98); filter: none; }
   /* On phones the three items fold into a menu that opens in the bar, pushing the page down rather than covering it (only with JavaScript; without it they stay in the bar). */
   .items { display: contents; }
   .stowaway { display: none; }
@@ -89,10 +94,10 @@
   .hills { display: block; width: 100%; height: 70px; position: relative; }
   .hills .back { fill: #B7CDAE; transition: fill 1.2s; } .hills .front { fill: #8FAF88; transition: fill 1.2s; }
   .done .hills .back { fill: #8A6C78; } .done .hills .front { fill: #75677B; }
-  .sun, .halo { position: absolute; left: 66%; border-radius: 50%; opacity: 0; transition: transform 1.6s, opacity 1.6s; }
-  .sun { width: 120px; height: 120px; margin-left: -60px; bottom: -46px; background: linear-gradient(#FEE8A4, #FDE38C); transform: translateY(100%); }
+  .sun, .halo { position: absolute; left: 66%; border-radius: 50%; opacity: 0; transition: opacity 1.2s; }
+  .sun { width: 120px; height: 120px; margin-left: -60px; bottom: -46px; background: linear-gradient(#FEE8A4, #FDE38C); }
   .halo { width: 240px; height: 240px; margin-left: -120px; bottom: -106px; background: radial-gradient(closest-side, rgb(255 207 138 / 0.85) 50%, rgb(255 207 138 / 0)); }
-  .done .sun { transform: none; opacity: 1; } .done .halo { opacity: 1; }
+  .done .sun, .done .halo { opacity: 1; }
   .sunwrap { position: absolute; inset: auto 0 0 0; height: 160px; overflow: hidden; }
   .water { position: relative; background: linear-gradient(#BADBD3, var(--pond) 30%, #7DB8B6); padding: 1.5rem 1rem 3.5rem; }
   .surface, .surface > * { position: absolute; inset: 0; pointer-events: none; }
@@ -113,8 +118,8 @@
   .water > :not(.surface) { position: relative; }
   .count { font-weight: 700; margin: 0 0 1rem; display: inline-block; background: var(--cream); border-radius: 99px; padding: 0.35rem 1.1rem; }
   .pads { display: grid; grid-template-columns: repeat(3, minmax(0, 13rem)); justify-content: center; gap: 0.5rem 2rem; }
-  /* On phones each column is as wide as its label, so the three fit on one line; they still wrap if the text is made larger. */
-  @media (max-width: 36rem) { .water { padding-inline: 0.5rem; } .pads { grid-template-columns: repeat(3, auto); justify-content: space-evenly; gap: 0.5rem 0.25rem; } }
+  /* On phones three equal columns, so the middle frog is in the middle whatever the labels say. */
+  @media (max-width: 36rem) { .water { padding-inline: 0.5rem; } .pads { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem 0.25rem; } }
   /* The middle spot sits lower, so the three are staggered rather than in a row. */
   .spot:nth-child(2) { margin-top: 3rem; }
   @media (max-width: 36rem) { .spot:nth-child(2) { margin-top: 2rem; } }
@@ -139,6 +144,10 @@
   @property --deep { syntax: '<number>'; inherits: false; initial-value: 1; }
   .holder img { --gap: 7px; -webkit-mask-image: linear-gradient(#000 var(--line), rgb(0 0 0 / var(--under)) var(--line) var(--end), rgb(0 0 0 / var(--deep)) var(--end)); mask-image: linear-gradient(#000 var(--line), rgb(0 0 0 / var(--under)) var(--line) var(--end), rgb(0 0 0 / var(--deep)) var(--end)); }
   .spot.done .holder img { --under: 0.25; --deep: 0; translate: calc(-50% + var(--shift)) calc(100% - var(--line) - var(--gap)); transition: --under 0.2s 0.5s, --deep 0.2s 0.5s; }
+  /* Left alone for 8 seconds, the middle frog becomes a Big Frog: bigger and straight-faced, on a pad that doesn't grow. */
+  .holder img { transform-origin: 50% 100%; }
+  .spot:not(.done) .holder img.big { scale: 1.7; animation: grow 1.4s ease-in-out; }
+  @keyframes grow { from { scale: 1; } }
   .scene img.front { clip-path: inset(50% 0 0 0); pointer-events: none; }
   @keyframes hop { 0% { clip-path: none; transform: none; } 45% { clip-path: none; transform: translateY(-55px) scale(1.05, 1.1); } 100% { transform: none; } }
   .label { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--cream); border-radius: 99px; padding: 0.5rem 1rem; font-weight: 700; font-size: 1rem; }
@@ -175,6 +184,38 @@
     .water { padding-top: 0.75rem; }
     .spot:nth-child(2) { margin-top: 1.5rem; }
   }
+
+  /* Finishing after dark in the UK brings out the app's moonlit night (pond-look.tsx, moon.tsx) instead of its sunset.
+     .moonlight only says which of the two it would be; nothing shows until .done is there too. */
+  .stars, .moon, .clouds.moonlit, .glints { opacity: 0; transition: opacity 1.2s; pointer-events: none; }
+  .stars { position: absolute; inset: 0 0 70px; z-index: -1; }
+  .stars i { position: absolute; background: #F3F0DC; border-radius: 50%; }
+  .moon { position: absolute; right: 14%; top: 0.25rem; width: 96px; height: 96px; }
+  .surface .glints { inset: 0 14% auto auto; width: 54px; height: 80px; margin-right: 21px; }
+  /* The app's shooting star (shooting-star.tsx): a bright head and a tapering trail, turned to point along its path. Moved by the script. */
+  .shooting { position: absolute; z-index: -1; width: 0; height: 0; opacity: 0; pointer-events: none; }
+  .shooting svg { position: absolute; overflow: visible; }
+  .shooting .trail { left: -90px; top: -4px; width: 90px; height: 8px; transform-origin: 100% 50%; }
+  .shooting .head { left: -7px; top: -7px; width: 14px; height: 14px; }
+  /* Narrower screens: a smaller moon, tucked into the corner above the logo, with its reflection still under it. */
+  @media (max-width: 60rem) {
+    .moon { right: 3%; top: 0; width: 62px; height: 62px; }
+    .surface .glints { right: 3%; width: 36px; height: 56px; margin-right: 13px; }
+  }
+  .words, .words .banner { transition: color 1.2s; }
+  .words .banner { color: var(--ink); }
+  .moonlight.done .sky::before { background: linear-gradient(#031733, #0A1E40 calc(100% - 205px), #1A4F80 calc(100% - 35px)); }
+  .moonlight.done .words { color: var(--cream); }
+  .moonlight.done :is(.stars, .moon, .clouds.moonlit, .glints) { opacity: 1; }
+  .moonlight.done :is(.clouds.sunset, .sun, .halo, .surface .reflection) { opacity: 0; }
+  /* Moonlight on water is faint: the streaks are there, not shining. */
+  .moonlight.done .surface .glints { opacity: 0.4; }
+  .moonlight.done .hills .back { fill: #0C2B4E; } .moonlight.done .hills .front { fill: #041838; }
+  .moonlight.done .surface .deep { background: linear-gradient(#0B2C52, #082547 33%, #051A35); }
+  .moonlight.done .surface .shore.sunset { background: linear-gradient(rgb(143 176 216 / 0.5), rgb(143 176 216 / 0)); }
+  .moonlight.done .surface .bands path { fill: #020F28; }
+  .moonlight.done .water > .enough-card { background: #0A1C3C; box-shadow: 0 0 0 1.5px #5B7AAE; }
+  .moonlight.done .enough-card svg { stroke: #F6CA42; }
 
   /* Big sections */
   section.feature { padding: 5rem 1.25rem; }
@@ -240,6 +281,21 @@
     <img src="/three-frogs/assets/frogs/cloud-sun.svg" alt="" style="left: 12%; top: 84%; width: 10%">
     <img src="/three-frogs/assets/frogs/cloud-sun.svg" alt="" style="left: 79%; top: 82%; width: 13%">
   </div>
+  <div class="stars" aria-hidden="true"><i style="left:5%;top:6.8%;width:2px;height:2px"></i><i style="left:11%;top:11.9%;width:2.5px;height:2.5px"></i><i style="left:4%;top:16.1%;width:1.5px;height:1.5px"></i><i style="left:23%;top:7.6%;width:2.5px;height:2.5px"></i><i style="left:29%;top:3.4%;width:1.5px;height:1.5px"></i><i style="left:53%;top:3.4%;width:2px;height:2px"></i><i style="left:55%;top:16.1%;width:2.5px;height:2.5px"></i><i style="left:96%;top:17.8%;width:2.5px;height:2.5px"></i><i style="left:27%;top:21.2%;width:1.5px;height:1.5px"></i><i style="left:36%;top:24.6%;width:2.5px;height:2.5px"></i><i style="left:59%;top:23.8%;width:2px;height:2px"></i><i style="left:61%;top:29.8%;width:1.5px;height:1.5px"></i><i style="left:92%;top:28.9%;width:2.5px;height:2.5px"></i><i style="left:47%;top:38.2%;width:2.5px;height:2.5px"></i><i style="left:4%;top:54.4%;width:1.5px;height:1.5px"></i><i style="left:92%;top:50.1%;width:2px;height:2px"></i><i style="left:97%;top:54.4%;width:1.5px;height:1.5px"></i><i style="left:24%;top:78.2%;width:2px;height:2px"></i><i style="left:34%;top:75.6%;width:2.5px;height:2.5px"></i><i style="left:51%;top:75.6%;width:2px;height:2px"></i><i style="left:65%;top:74.8%;width:2.5px;height:2.5px"></i><i style="left:82%;top:76.5%;width:2px;height:2px"></i></div>
+  <svg class="moon" viewBox="0 0 70 70" aria-hidden="true">
+    <radialGradient id="moonglow"><stop offset=".45" stop-color="#C9D8E8" stop-opacity=".55"/><stop offset="1" stop-color="#C9D8E8" stop-opacity="0"/></radialGradient>
+    <circle cx="35" cy="35" r="35" fill="url(#moonglow)"/><circle cx="35" cy="35" r="17" fill="#F3F0DC"/>
+    <path d="M24 28C26 24 31 24 32 27C33 30 29 32 26 31C24 30.5 23.5 29.5 24 28ZM35 25C38 22 43 24 43 28C43 31 40 33 37 32C35 31 34 27 35 25Z" fill="#CBD5DB"/>
+    <path d="M30 35C32 33 36 34 36 37C36 40 33 42 31 40C29.5 39 29 37 30 35Z" fill="#D4DCE0"/><circle cx="41" cy="38" r="2.2" fill="#D4DCE0"/><circle cx="27" cy="39" r="1.6" fill="#D4DCE0"/>
+  </svg>
+  <div class="clouds moonlit" aria-hidden="true">
+    <img src="/three-frogs/assets/frogs/cloud-moon.svg" alt="" style="left: 81%; top: 42%; width: 22%">
+    <img src="/three-frogs/assets/frogs/cloud-moon.svg" alt="" style="left: -5%; top: 78%; width: 20%">
+  </div>
+  <div class="shooting" aria-hidden="true">
+    <svg class="trail" viewBox="0 0 90 8"><linearGradient id="startrail"><stop offset="0" stop-color="#F3F0DC" stop-opacity="0"/><stop offset="1" stop-color="#F3F0DC" stop-opacity=".95"/></linearGradient><path d="M0 4L90 0V8Z" fill="url(#startrail)" opacity=".25"/><path d="M0 4L90 2.8V5.2Z" fill="url(#startrail)"/></svg>
+    <svg class="head" viewBox="0 0 14 14"><radialGradient id="starglow"><stop offset=".2" stop-color="#F3F0DC" stop-opacity=".7"/><stop offset="1" stop-color="#F3F0DC" stop-opacity="0"/></radialGradient><circle cx="7" cy="7" r="7" fill="url(#starglow)"/><circle cx="7" cy="7" r="1.8" fill="#F3F0DC"/></svg>
+  </div>
   <div class="words">
     <h1 class="logo"><span class="logo-art"><img src="/three-frogs/assets/logo.webp" width="1200" height="341" alt="Three Frogs"><svg class="smile" viewBox="0 0 1771 503" aria-hidden="true"><ellipse cx="1225" cy="260" rx="16" ry="21" fill="#8FB242"/><path d="M1198 251 Q1225 281 1252 251" fill="none" stroke="#294419" stroke-width="9" stroke-linecap="round"/></svg></span></h1>
     <p class="tagline"><strong>A reasonable amount of productivity.</strong></p>
@@ -262,6 +318,7 @@
     <div class="surface" aria-hidden="true">
       <div class="deep sunset"></div>
       <img class="reflection sunset" src="/three-frogs/assets/frogs/sun-reflection.svg" alt="">
+      <img class="glints" src="/three-frogs/assets/frogs/moon-reflection.svg" alt="">
       <svg class="bands" viewBox="0 0 400 90" preserveAspectRatio="none">
         <path d="M0 34C70 22 150 20 220 30S340 40 400 18L400 90L0 90Z" opacity="0.22"/>
         <path d="M0 58C80 50 170 70 260 62S370 52 400 58L400 90L0 90Z" opacity="0.26"/>
@@ -332,7 +389,7 @@
   const count = document.querySelector('.count');
 
   // The numbers are the app's waterline (shapes.ts) and the depth the frog fades out at, as percentages down each drawing, then --k and --shift.
-  const spots = [['Call Mum', 'call', 70.6, 98.5, 1.311, 11.85], ['Food shop', 'shop', 68.1, 98.4, 1.091, -4.17], ['Go for a run', 'run', 65.7, 94.9, 1.143, 6.25]].map(([name, frog, line, end, k, shift]) => {
+  const spots = [['Call Mum', 'call', 70.6, 98.5, 1.311, 11.85], ['Food shop', 'shop-smile', 65.7, 94.9, 1, 0], ['Go for a run', 'run', 65.7, 94.9, 1.143, 6.25]].map(([name, frog, line, end, k, shift]) => {
     const spot = document.createElement('div');
     spot.className = 'spot';
     spot.innerHTML = `<button type="button" aria-pressed="false">
@@ -344,12 +401,80 @@
     return spot;
   });
 
+  // Whether the sun is down in the UK now, worked out as the app does it (sun.ts, NOAA's approximation), for London.
+  // ?sky=day or ?sky=night on the address shows either at any time.
+  function isNight(now = new Date()) {
+    const forced = new URLSearchParams(location.search).get('sky');
+    if (forced === 'day' || forced === 'night') return forced === 'night';
+    const midnight = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+    const g = (2 * Math.PI / 365) * Math.round((midnight - Date.UTC(now.getUTCFullYear(), 0, 1)) / 86400000);
+    const eqTime = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+    const decl = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+    const lat = 51.5 * Math.PI / 180;
+    const half = Math.acos(Math.cos(90.833 * Math.PI / 180) / (Math.cos(lat) * Math.cos(decl)) - Math.tan(lat) * Math.tan(decl)) * 180 / Math.PI;
+    const minutes = (now - midnight) / 60000;
+    const noon = 720 + 4 * 0.13 - eqTime;
+    return minutes < noon - 4 * half || minutes >= noon + 4 * half;
+  }
+
+  // A shooting star 5 seconds into the night, then every 30, until the day starts again. None for anyone who asks for less motion.
+  const star = hero.querySelector('.shooting');
+  let starTimer, starFrame;
+  function shoot() {
+    const sky = hero.querySelector('.sky');
+    const w = sky.clientWidth, h = sky.clientHeight;
+    // On wide screens it crosses the open sky to the left of the words.
+    const [x1, y1, x2, y2] = w > 700 ? [0.32, 0.06, 0.06, 0.5] : [0.75, 0.03, 0.08, 0.22];
+    const dx = (x2 - x1) * w, dy = (y2 - y1) * h;
+    const distance = Math.hypot(dx, dy);
+    const trail = star.querySelector('.trail');
+    const part = (t, a, b) => Math.min(1, Math.max(0, (t - a) / (b - a)));
+    const out = (x) => 1 - (1 - x) ** 3;
+    const inOut = (x) => x * x * (3 - 2 * x);
+    let start;
+    const frame = (now) => {
+      start ??= now;
+      const t = Math.min(1, (now - start) / 1400);
+      star.style.left = `${x1 * w}px`;
+      star.style.top = `${y1 * h}px`;
+      star.style.transform = `rotate(${Math.atan2(dy, dx)}rad) translateX(${distance * out(part(t, 0, 0.85))}px)`;
+      star.style.opacity = t < 1 ? 1 - inOut(part(t, 0.7, 1)) : 0;
+      trail.style.transform = `scaleX(${out(part(t, 0, 0.3)) * (1 - inOut(part(t, 0.55, 1)))})`;
+      if (t < 1) starFrame = requestAnimationFrame(frame);
+    };
+    starFrame = requestAnimationFrame(frame);
+  }
+  function stars(on) {
+    clearTimeout(starTimer);
+    cancelAnimationFrame(starFrame);
+    star.style.opacity = 0;
+    if (!on || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const next = (wait) => { starTimer = setTimeout(() => { shoot(); next(30000); }, wait); };
+    next(5000);
+  }
+
+  // Nothing ticked after 8 seconds: the middle frog grows. Any tick before then, and it never does; ticking a Big Frog puts it back to a frog.
+  // It is drawn in the Big Frog's shape from the start, so only the mouth and the size change.
+  new Image().src = art('shop-big');
+  function bigFrog(spot, on) {
+    const img = spot.querySelector('.holder img');
+    if (on === img.classList.contains('big')) return;
+    img.classList.toggle('big', on);
+    img.src = art(on ? 'shop-big' : 'shop-smile');
+  }
+  const idle = setTimeout(() => bigFrog(spots[1], true), 8000);
+
   function toggle(spot, done = !spot.classList.contains('done')) {
+    clearTimeout(idle);
+    if (done) bigFrog(spot, false);
     spot.classList.toggle('done', done);
     spot.firstElementChild.setAttribute('aria-pressed', done);
     spot.querySelector('.box').textContent = done ? '✓' : '';
     const n = spots.filter((s) => s.classList.contains('done')).length;
+    // Left in place on a reset, so the night fades out as itself.
+    if (n === 3) hero.classList.toggle('moonlight', isNight());
     hero.classList.toggle('done', n === 3);
+    stars(n === 3 && hero.classList.contains('moonlight'));
     count.textContent = n === 3 ? 'You’ve done enough.' : `${n} of 3 frogs in the pond`;
   }
   document.querySelector('.enough button').addEventListener('click', () => {

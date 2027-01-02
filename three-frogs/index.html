@@ -136,7 +136,13 @@
   .enough { min-height: 6.5rem; padding-top: 1.25rem; }
   .enough div { visibility: hidden; opacity: 0; transition: opacity 0.6s 0.8s; }
   .done .enough div { visibility: visible; opacity: 1; }
-  .enough p { display: inline-block; margin: 0; background: #73575F; color: #F4EEDF; font-style: italic; font-weight: 700; border-radius: 99px; padding: 0.6rem 2rem; font-size: 1.35rem; }
+  .banner { display: inline-block; max-width: 100%; background: #73575F; color: #F4EEDF; border-radius: 2rem; padding: 0.9rem 2rem; }
+  .enough p { margin: 0; font-style: italic; font-weight: 700; font-size: 1.35rem; }
+  /* The invitation takes no room until the three are in, so the water is no deeper before then. */
+  .enough .invite { display: none; margin-top: 0.75rem; font-style: normal; font-weight: 400; font-size: 1.05rem; }
+  .banner .play { display: none; width: fit-content; margin: 0.6rem auto 0.1rem; border-radius: 0.35rem; }
+  .done .enough .invite, .done .banner .play { display: block; }
+  .banner .play:focus-visible { outline: 3px solid var(--cream); outline-offset: 3px; }
   .enough button { font: 700 1rem Nunito, sans-serif; display: block; margin: 0.5rem auto 0; min-height: 44px; background: none; border: 0; color: #fff; text-decoration: underline; cursor: pointer; }
 
   /* Big sections */
@@ -230,7 +236,13 @@
     </div>
     <p class="count" role="status">0 of 3 frogs in the pond</p>
     <div class="pads"></div>
-    <div class="enough"><div><p>You’ve done enough.</p><button type="button">Start the day again</button></div></div>
+    <div class="enough"><div>
+      <div class="banner">
+        <p>You’ve done enough.</p>
+        <p class="invite"><strong>Fancy a pond of your own?</strong><br>Free on Android.</p>
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.benjgorman.threefrogs"><img src="/three-frogs/assets/badges/Badge_GetItOnGP_enus_Digital_Fullcolor_GooglePlay.svg" width="239" height="71" alt="Get it on Google Play"></a>
+      </div>
+      <button type="button">Start the day again</button></div></div>
   </div>
 </div>
 
@@ -307,7 +319,9 @@
     spot.querySelector('.box').textContent = done ? '✓' : '';
     const n = spots.filter((s) => s.classList.contains('done')).length;
     hero.classList.toggle('done', n === 3);
-    count.textContent = `${n} of 3 frogs in the pond${n === 3 ? '. You’ve done enough.' : ''}`;
+    count.textContent = `${n} of 3 frogs in the pond`;
+    // The banner below says it on screen; this is so screen readers hear it too.
+    if (n === 3) count.insertAdjacentHTML('beforeend', '<span class="hidden">. You’ve done enough.</span>');
   }
   document.querySelector('.enough button').addEventListener('click', () => {
     spots.forEach((s) => toggle(s, false));
